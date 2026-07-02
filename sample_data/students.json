@@ -1,0 +1,156 @@
+[
+  {
+    "student_id": "demo_student_001",
+    "name": "Amir R.",
+    "age": 8,
+    "grade": "3rd",
+    "profile_summary": "Demo student with a relative communication profile of interest: fewer independent conversation initiations and longer response latency in session data.",
+    "focus_areas": [
+      "communication"
+    ],
+    "goals": [
+      {
+        "goal_id": "g1",
+        "domain": "communication",
+        "text": "Increase independent conversation initiations with peers to 3+ per session.",
+        "status": "in_progress"
+      },
+      {
+        "goal_id": "g2",
+        "domain": "communication",
+        "text": "Reduce average response latency during structured turn-taking.",
+        "status": "in_progress"
+      }
+    ],
+    "consent": {
+      "video": true,
+      "audio": true,
+      "healthkit": true,
+      "manual_notes": true,
+      "assessment_import": true,
+      "verified_by": "guardian"
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "name": "Bianca T.",
+    "age": 7,
+    "grade": "2nd",
+    "profile_summary": "Demo student with irregular sleep and routine, and parent/school notes of morning routine difficulty and transitions on low-sleep days.",
+    "focus_areas": [
+      "daily_living"
+    ],
+    "goals": [
+      {
+        "goal_id": "g1",
+        "domain": "daily_living",
+        "text": "Complete morning routine steps independently with a visual schedule.",
+        "status": "in_progress"
+      },
+      {
+        "goal_id": "g2",
+        "domain": "emotional_regulation",
+        "text": "Use a calming strategy during difficult transitions.",
+        "status": "in_progress"
+      }
+    ],
+    "consent": {
+      "video": true,
+      "audio": true,
+      "healthkit": true,
+      "manual_notes": true,
+      "assessment_import": true,
+      "verified_by": "guardian"
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "name": "Carlos M.",
+    "age": 9,
+    "grade": "4th",
+    "profile_summary": "Demo student with fewer peer-interaction events and parent notes about difficulty joining group play, alongside otherwise typical session data.",
+    "focus_areas": [
+      "socialization"
+    ],
+    "goals": [
+      {
+        "goal_id": "g1",
+        "domain": "socialization",
+        "text": "Join a peer play activity with adult prompting, fading to independent entry.",
+        "status": "in_progress"
+      },
+      {
+        "goal_id": "g2",
+        "domain": "socialization",
+        "text": "Initiate a greeting with a peer 2+ times per session.",
+        "status": "not_started"
+      }
+    ],
+    "consent": {
+      "video": true,
+      "audio": true,
+      "healthkit": true,
+      "manual_notes": true,
+      "assessment_import": true,
+      "verified_by": "guardian"
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "name": "Dara K.",
+    "age": 6,
+    "grade": "1st",
+    "profile_summary": "Demo student with hand-tracking repetitive-movement candidates and a relative fine-motor profile of interest; strong physical activity otherwise.",
+    "focus_areas": [
+      "motor"
+    ],
+    "goals": [
+      {
+        "goal_id": "g1",
+        "domain": "motor",
+        "text": "Improve pencil grasp and letter formation during writing tasks.",
+        "status": "in_progress"
+      },
+      {
+        "goal_id": "g2",
+        "domain": "motor",
+        "text": "Build tolerance for fine-motor manipulatives (beads, scissors).",
+        "status": "in_progress"
+      }
+    ],
+    "consent": {
+      "video": true,
+      "audio": true,
+      "healthkit": true,
+      "manual_notes": true,
+      "assessment_import": true,
+      "verified_by": "guardian"
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "name": "Ella P.",
+    "age": 10,
+    "grade": "5th",
+    "profile_summary": "Demo student with a stronger overall adaptive profile and very consistent routines; used as a comparison/reference profile in the cohort views.",
+    "focus_areas": [
+      "control"
+    ],
+    "goals": [
+      {
+        "goal_id": "g1",
+        "domain": "socialization",
+        "text": "Generalize peer-leadership skills to unstructured settings.",
+        "status": "in_progress"
+      }
+    ],
+    "consent": {
+      "video": true,
+      "audio": true,
+      "healthkit": true,
+      "manual_notes": true,
+      "assessment_import": true,
+      "verified_by": "guardian"
+    }
+  }
+]

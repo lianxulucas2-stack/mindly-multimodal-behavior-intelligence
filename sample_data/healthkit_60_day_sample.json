@@ -1,0 +1,8402 @@
+[
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-02",
+    "sleep": {
+      "duration_hours": 8.7,
+      "bedtime": "20:49",
+      "wake_time": "05:28",
+      "sleep_consistency_score": 0.79
+    },
+    "activity": {
+      "steps": 6547,
+      "exercise_minutes": 21,
+      "active_energy_kcal": 270
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 102,
+      "hrv_sdnn": 42.5,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.75
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-03",
+    "sleep": {
+      "duration_hours": 8.3,
+      "bedtime": "20:43",
+      "wake_time": "05:01",
+      "sleep_consistency_score": 0.84
+    },
+    "activity": {
+      "steps": 6014,
+      "exercise_minutes": 15,
+      "active_energy_kcal": 265
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 101,
+      "hrv_sdnn": 36.2,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.81
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-04",
+    "sleep": {
+      "duration_hours": 8.1,
+      "bedtime": "20:45",
+      "wake_time": "04:52",
+      "sleep_consistency_score": 0.83
+    },
+    "activity": {
+      "steps": 5759,
+      "exercise_minutes": 30,
+      "active_energy_kcal": 303
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 93,
+      "hrv_sdnn": 39.5,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.84
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-05",
+    "sleep": {
+      "duration_hours": 8.1,
+      "bedtime": "21:39",
+      "wake_time": "05:42",
+      "sleep_consistency_score": 0.79
+    },
+    "activity": {
+      "steps": 7045,
+      "exercise_minutes": 14,
+      "active_energy_kcal": 276
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 106,
+      "hrv_sdnn": 33.9,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.83
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-06",
+    "sleep": {
+      "duration_hours": 8.4,
+      "bedtime": "21:47",
+      "wake_time": "06:11",
+      "sleep_consistency_score": 0.62
+    },
+    "activity": {
+      "steps": 4381,
+      "exercise_minutes": 12,
+      "active_energy_kcal": 173
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 106,
+      "hrv_sdnn": 46.2,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.78
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-07",
+    "sleep": {
+      "duration_hours": 9.1,
+      "bedtime": "21:26",
+      "wake_time": "06:34",
+      "sleep_consistency_score": 0.43
+    },
+    "activity": {
+      "steps": 6311,
+      "exercise_minutes": 19,
+      "active_energy_kcal": 278
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 94,
+      "hrv_sdnn": 50.6,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.69
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-08",
+    "sleep": {
+      "duration_hours": 7.9,
+      "bedtime": "21:01",
+      "wake_time": "04:55",
+      "sleep_consistency_score": 0.56
+    },
+    "activity": {
+      "steps": 5075,
+      "exercise_minutes": 40,
+      "active_energy_kcal": 319
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 98,
+      "hrv_sdnn": 40.1,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.67
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-09",
+    "sleep": {
+      "duration_hours": 8.4,
+      "bedtime": "21:30",
+      "wake_time": "05:52",
+      "sleep_consistency_score": 0.53
+    },
+    "activity": {
+      "steps": 5949,
+      "exercise_minutes": 15,
+      "active_energy_kcal": 262
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 102,
+      "hrv_sdnn": 47.1,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.7
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-10",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "22:04",
+      "wake_time": "05:39",
+      "sleep_consistency_score": 0.52
+    },
+    "activity": {
+      "steps": 4603,
+      "exercise_minutes": 24,
+      "active_energy_kcal": 260
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 99,
+      "hrv_sdnn": 41.6,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.8
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-11",
+    "sleep": {
+      "duration_hours": 7.7,
+      "bedtime": "20:22",
+      "wake_time": "04:03",
+      "sleep_consistency_score": 0.33
+    },
+    "activity": {
+      "steps": 3787,
+      "exercise_minutes": 3,
+      "active_energy_kcal": 150
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 100,
+      "hrv_sdnn": 45.9,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.77
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-12",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "21:16",
+      "wake_time": "05:18",
+      "sleep_consistency_score": 0.37
+    },
+    "activity": {
+      "steps": 7048,
+      "exercise_minutes": 3,
+      "active_energy_kcal": 229
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 100,
+      "hrv_sdnn": 51.0,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.83
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-13",
+    "sleep": {
+      "duration_hours": 7.5,
+      "bedtime": "21:52",
+      "wake_time": "05:24",
+      "sleep_consistency_score": 0.31
+    },
+    "activity": {
+      "steps": 6315,
+      "exercise_minutes": 27,
+      "active_energy_kcal": 316
+    },
+    "heart": {
+      "resting_hr": 86,
+      "avg_hr": 103,
+      "hrv_sdnn": 46.2,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.76
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-14",
+    "sleep": {
+      "duration_hours": 7.4,
+      "bedtime": "20:00",
+      "wake_time": "03:26",
+      "sleep_consistency_score": 0.32
+    },
+    "activity": {
+      "steps": 6269,
+      "exercise_minutes": 23,
+      "active_energy_kcal": 321
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 98,
+      "hrv_sdnn": 47.9,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.89
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-15",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "21:12",
+      "wake_time": "05:10",
+      "sleep_consistency_score": 0.39
+    },
+    "activity": {
+      "steps": 5262,
+      "exercise_minutes": 28,
+      "active_energy_kcal": 244
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 103,
+      "hrv_sdnn": 35.4,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.92
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-16",
+    "sleep": {
+      "duration_hours": 7.3,
+      "bedtime": "20:29",
+      "wake_time": "03:46",
+      "sleep_consistency_score": 0.36
+    },
+    "activity": {
+      "steps": 7404,
+      "exercise_minutes": 26,
+      "active_energy_kcal": 358
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 99,
+      "hrv_sdnn": 33.8,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.65
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-17",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "20:33",
+      "wake_time": "04:07",
+      "sleep_consistency_score": 0.46
+    },
+    "activity": {
+      "steps": 4940,
+      "exercise_minutes": 15,
+      "active_energy_kcal": 194
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 100,
+      "hrv_sdnn": 45.8,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.79
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-18",
+    "sleep": {
+      "duration_hours": 8.4,
+      "bedtime": "21:48",
+      "wake_time": "06:11",
+      "sleep_consistency_score": 0.26
+    },
+    "activity": {
+      "steps": 6283,
+      "exercise_minutes": 9,
+      "active_energy_kcal": 224
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 105,
+      "hrv_sdnn": 40.4,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.69
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-19",
+    "sleep": {
+      "duration_hours": 8.6,
+      "bedtime": "21:03",
+      "wake_time": "05:38",
+      "sleep_consistency_score": 0.24
+    },
+    "activity": {
+      "steps": 7387,
+      "exercise_minutes": 34,
+      "active_energy_kcal": 392
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 96,
+      "hrv_sdnn": 44.1,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.8
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-20",
+    "sleep": {
+      "duration_hours": 8.1,
+      "bedtime": "20:39",
+      "wake_time": "04:45",
+      "sleep_consistency_score": 0.3
+    },
+    "activity": {
+      "steps": 4811,
+      "exercise_minutes": 16,
+      "active_energy_kcal": 226
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 102,
+      "hrv_sdnn": 45.2,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.88
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-21",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "20:57",
+      "wake_time": "04:34",
+      "sleep_consistency_score": 0.35
+    },
+    "activity": {
+      "steps": 6401,
+      "exercise_minutes": 25,
+      "active_energy_kcal": 308
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 105,
+      "hrv_sdnn": 42.7,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.89
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-22",
+    "sleep": {
+      "duration_hours": 8.3,
+      "bedtime": "21:00",
+      "wake_time": "05:18",
+      "sleep_consistency_score": 0.36
+    },
+    "activity": {
+      "steps": 7232,
+      "exercise_minutes": 27,
+      "active_energy_kcal": 343
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 101,
+      "hrv_sdnn": 36.4,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.78
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-23",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "20:50",
+      "wake_time": "04:40",
+      "sleep_consistency_score": 0.46
+    },
+    "activity": {
+      "steps": 7190,
+      "exercise_minutes": 23,
+      "active_energy_kcal": 339
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 102,
+      "hrv_sdnn": 48.6,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.8
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-24",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "21:14",
+      "wake_time": "05:14",
+      "sleep_consistency_score": 0.59
+    },
+    "activity": {
+      "steps": 5790,
+      "exercise_minutes": 23,
+      "active_energy_kcal": 289
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 102,
+      "hrv_sdnn": 44.4,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.81
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-25",
+    "sleep": {
+      "duration_hours": 7.2,
+      "bedtime": "21:07",
+      "wake_time": "04:17",
+      "sleep_consistency_score": 0.56
+    },
+    "activity": {
+      "steps": 5536,
+      "exercise_minutes": 10,
+      "active_energy_kcal": 240
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 94,
+      "hrv_sdnn": 48.9,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.81
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-26",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "22:01",
+      "wake_time": "05:37",
+      "sleep_consistency_score": 0.62
+    },
+    "activity": {
+      "steps": 6095,
+      "exercise_minutes": 28,
+      "active_energy_kcal": 316
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 106,
+      "hrv_sdnn": 33.1,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.53
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-27",
+    "sleep": {
+      "duration_hours": 7.7,
+      "bedtime": "22:03",
+      "wake_time": "05:47",
+      "sleep_consistency_score": 0.59
+    },
+    "activity": {
+      "steps": 7467,
+      "exercise_minutes": 14,
+      "active_energy_kcal": 279
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 108,
+      "hrv_sdnn": 34.8,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.71
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-28",
+    "sleep": {
+      "duration_hours": 8.7,
+      "bedtime": "21:15",
+      "wake_time": "05:59",
+      "sleep_consistency_score": 0.48
+    },
+    "activity": {
+      "steps": 4946,
+      "exercise_minutes": 16,
+      "active_energy_kcal": 216
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 96,
+      "hrv_sdnn": 45.8,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.76
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-29",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "20:59",
+      "wake_time": "04:59",
+      "sleep_consistency_score": 0.57
+    },
+    "activity": {
+      "steps": 4735,
+      "exercise_minutes": 42,
+      "active_energy_kcal": 301
+    },
+    "heart": {
+      "resting_hr": 86,
+      "avg_hr": 105,
+      "hrv_sdnn": 44.0,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.88
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-30",
+    "sleep": {
+      "duration_hours": 8.3,
+      "bedtime": "20:20",
+      "wake_time": "04:37",
+      "sleep_consistency_score": 0.54
+    },
+    "activity": {
+      "steps": 4340,
+      "exercise_minutes": 28,
+      "active_energy_kcal": 215
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 104,
+      "hrv_sdnn": 37.0,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.69
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-05-31",
+    "sleep": {
+      "duration_hours": 8.8,
+      "bedtime": "20:34",
+      "wake_time": "05:20",
+      "sleep_consistency_score": 0.48
+    },
+    "activity": {
+      "steps": 5255,
+      "exercise_minutes": 13,
+      "active_energy_kcal": 213
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 108,
+      "hrv_sdnn": 27.8,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.88
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-01",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "21:32",
+      "wake_time": "05:19",
+      "sleep_consistency_score": 0.63
+    },
+    "activity": {
+      "steps": 6513,
+      "exercise_minutes": 21,
+      "active_energy_kcal": 300
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 105,
+      "hrv_sdnn": 41.2,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.74
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-02",
+    "sleep": {
+      "duration_hours": 7.5,
+      "bedtime": "21:03",
+      "wake_time": "04:34",
+      "sleep_consistency_score": 0.59
+    },
+    "activity": {
+      "steps": 4801,
+      "exercise_minutes": 16,
+      "active_energy_kcal": 199
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 105,
+      "hrv_sdnn": 40.0,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.73
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-03",
+    "sleep": {
+      "duration_hours": 7.7,
+      "bedtime": "21:33",
+      "wake_time": "05:13",
+      "sleep_consistency_score": 0.6
+    },
+    "activity": {
+      "steps": 8393,
+      "exercise_minutes": 22,
+      "active_energy_kcal": 399
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 106,
+      "hrv_sdnn": 45.5,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.74
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-04",
+    "sleep": {
+      "duration_hours": 7.4,
+      "bedtime": "20:45",
+      "wake_time": "04:11",
+      "sleep_consistency_score": 0.64
+    },
+    "activity": {
+      "steps": 6143,
+      "exercise_minutes": 26,
+      "active_energy_kcal": 320
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 102,
+      "hrv_sdnn": 43.2,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.79
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-05",
+    "sleep": {
+      "duration_hours": 8.1,
+      "bedtime": "21:38",
+      "wake_time": "05:43",
+      "sleep_consistency_score": 0.6
+    },
+    "activity": {
+      "steps": 5451,
+      "exercise_minutes": 25,
+      "active_energy_kcal": 284
+    },
+    "heart": {
+      "resting_hr": 89,
+      "avg_hr": 106,
+      "hrv_sdnn": 44.3,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.65
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-06",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "20:02",
+      "wake_time": "04:12",
+      "sleep_consistency_score": 0.59
+    },
+    "activity": {
+      "steps": 4849,
+      "exercise_minutes": 42,
+      "active_energy_kcal": 327
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 105,
+      "hrv_sdnn": 40.7,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.86
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-07",
+    "sleep": {
+      "duration_hours": 7.4,
+      "bedtime": "21:06",
+      "wake_time": "04:30",
+      "sleep_consistency_score": 0.54
+    },
+    "activity": {
+      "steps": 6964,
+      "exercise_minutes": 29,
+      "active_energy_kcal": 353
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 107,
+      "hrv_sdnn": 48.8,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.71
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-08",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "21:21",
+      "wake_time": "04:58",
+      "sleep_consistency_score": 0.57
+    },
+    "activity": {
+      "steps": 5962,
+      "exercise_minutes": 11,
+      "active_energy_kcal": 240
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 97,
+      "hrv_sdnn": 39.2,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.73
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-09",
+    "sleep": {
+      "duration_hours": 7.9,
+      "bedtime": "20:53",
+      "wake_time": "04:46",
+      "sleep_consistency_score": 0.6
+    },
+    "activity": {
+      "steps": 5646,
+      "exercise_minutes": 17,
+      "active_energy_kcal": 273
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 99,
+      "hrv_sdnn": 42.0,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.72
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-10",
+    "sleep": {
+      "duration_hours": 7.4,
+      "bedtime": "21:12",
+      "wake_time": "04:37",
+      "sleep_consistency_score": 0.55
+    },
+    "activity": {
+      "steps": 7089,
+      "exercise_minutes": 33,
+      "active_energy_kcal": 370
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 98,
+      "hrv_sdnn": 37.4,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.69
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-11",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "21:04",
+      "wake_time": "05:05",
+      "sleep_consistency_score": 0.62
+    },
+    "activity": {
+      "steps": 6440,
+      "exercise_minutes": 23,
+      "active_energy_kcal": 303
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 98,
+      "hrv_sdnn": 47.7,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.85
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-12",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "20:56",
+      "wake_time": "04:32",
+      "sleep_consistency_score": 0.73
+    },
+    "activity": {
+      "steps": 4653,
+      "exercise_minutes": 27,
+      "active_energy_kcal": 275
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 101,
+      "hrv_sdnn": 47.4,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.72
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-13",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "21:11",
+      "wake_time": "04:58",
+      "sleep_consistency_score": 0.83
+    },
+    "activity": {
+      "steps": 3317,
+      "exercise_minutes": 13,
+      "active_energy_kcal": 163
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 102,
+      "hrv_sdnn": 41.7,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.67
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-14",
+    "sleep": {
+      "duration_hours": 8.4,
+      "bedtime": "20:51",
+      "wake_time": "05:17",
+      "sleep_consistency_score": 0.76
+    },
+    "activity": {
+      "steps": 7169,
+      "exercise_minutes": 34,
+      "active_energy_kcal": 357
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 98,
+      "hrv_sdnn": 37.6,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.83
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-15",
+    "sleep": {
+      "duration_hours": 7.9,
+      "bedtime": "20:33",
+      "wake_time": "04:25",
+      "sleep_consistency_score": 0.77
+    },
+    "activity": {
+      "steps": 7915,
+      "exercise_minutes": 33,
+      "active_energy_kcal": 404
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 109,
+      "hrv_sdnn": 46.2,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.84
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-16",
+    "sleep": {
+      "duration_hours": 7.4,
+      "bedtime": "20:54",
+      "wake_time": "04:18",
+      "sleep_consistency_score": 0.68
+    },
+    "activity": {
+      "steps": 6797,
+      "exercise_minutes": 40,
+      "active_energy_kcal": 391
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 108,
+      "hrv_sdnn": 39.1,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.7
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-17",
+    "sleep": {
+      "duration_hours": 7.7,
+      "bedtime": "21:34",
+      "wake_time": "05:14",
+      "sleep_consistency_score": 0.71
+    },
+    "activity": {
+      "steps": 7306,
+      "exercise_minutes": 35,
+      "active_energy_kcal": 338
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 99,
+      "hrv_sdnn": 41.8,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.77
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-18",
+    "sleep": {
+      "duration_hours": 8.3,
+      "bedtime": "20:39",
+      "wake_time": "04:58",
+      "sleep_consistency_score": 0.71
+    },
+    "activity": {
+      "steps": 6552,
+      "exercise_minutes": 13,
+      "active_energy_kcal": 236
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 103,
+      "hrv_sdnn": 60.3,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.68
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-19",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "20:20",
+      "wake_time": "04:17",
+      "sleep_consistency_score": 0.74
+    },
+    "activity": {
+      "steps": 7306,
+      "exercise_minutes": 27,
+      "active_energy_kcal": 378
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 99,
+      "hrv_sdnn": 36.3,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.79
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-20",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "21:32",
+      "wake_time": "05:18",
+      "sleep_consistency_score": 0.72
+    },
+    "activity": {
+      "steps": 3105,
+      "exercise_minutes": 24,
+      "active_energy_kcal": 211
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 99,
+      "hrv_sdnn": 45.7,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.73
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-21",
+    "sleep": {
+      "duration_hours": 8.7,
+      "bedtime": "21:07",
+      "wake_time": "05:48",
+      "sleep_consistency_score": 0.53
+    },
+    "activity": {
+      "steps": 6588,
+      "exercise_minutes": 21,
+      "active_energy_kcal": 296
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 93,
+      "hrv_sdnn": 41.1,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.71
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-22",
+    "sleep": {
+      "duration_hours": 7.7,
+      "bedtime": "20:57",
+      "wake_time": "04:36",
+      "sleep_consistency_score": 0.58
+    },
+    "activity": {
+      "steps": 4836,
+      "exercise_minutes": 26,
+      "active_energy_kcal": 272
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 97,
+      "hrv_sdnn": 38.9,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.71
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-23",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "20:42",
+      "wake_time": "04:41",
+      "sleep_consistency_score": 0.62
+    },
+    "activity": {
+      "steps": 7292,
+      "exercise_minutes": 13,
+      "active_energy_kcal": 294
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 95,
+      "hrv_sdnn": 47.7,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.82
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-24",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "21:25",
+      "wake_time": "05:37",
+      "sleep_consistency_score": 0.6
+    },
+    "activity": {
+      "steps": 3660,
+      "exercise_minutes": 32,
+      "active_energy_kcal": 224
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 101,
+      "hrv_sdnn": 42.8,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.66
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-25",
+    "sleep": {
+      "duration_hours": 8.5,
+      "bedtime": "20:45",
+      "wake_time": "05:14",
+      "sleep_consistency_score": 0.56
+    },
+    "activity": {
+      "steps": 5099,
+      "exercise_minutes": 23,
+      "active_energy_kcal": 225
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 110,
+      "hrv_sdnn": 35.5,
+      "elevated_hr_periods": 4
+    },
+    "routine": {
+      "routine_consistency_score": 0.68
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-26",
+    "sleep": {
+      "duration_hours": 8.3,
+      "bedtime": "21:08",
+      "wake_time": "05:27",
+      "sleep_consistency_score": 0.66
+    },
+    "activity": {
+      "steps": 7625,
+      "exercise_minutes": 21,
+      "active_energy_kcal": 329
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 97,
+      "hrv_sdnn": 45.4,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.74
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-27",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "20:57",
+      "wake_time": "04:35",
+      "sleep_consistency_score": 0.65
+    },
+    "activity": {
+      "steps": 7777,
+      "exercise_minutes": 8,
+      "active_energy_kcal": 292
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 99,
+      "hrv_sdnn": 49.7,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.84
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-28",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "20:23",
+      "wake_time": "04:25",
+      "sleep_consistency_score": 0.7
+    },
+    "activity": {
+      "steps": 6899,
+      "exercise_minutes": 17,
+      "active_energy_kcal": 287
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 102,
+      "hrv_sdnn": 34.9,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.72
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-29",
+    "sleep": {
+      "duration_hours": 8.6,
+      "bedtime": "20:00",
+      "wake_time": "04:38",
+      "sleep_consistency_score": 0.62
+    },
+    "activity": {
+      "steps": 6523,
+      "exercise_minutes": 36,
+      "active_energy_kcal": 374
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 107,
+      "hrv_sdnn": 40.5,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.7
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_001",
+    "date": "2026-06-30",
+    "sleep": {
+      "duration_hours": 9.5,
+      "bedtime": "20:45",
+      "wake_time": "06:16",
+      "sleep_consistency_score": 0.35
+    },
+    "activity": {
+      "steps": 4778,
+      "exercise_minutes": 16,
+      "active_energy_kcal": 197
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 108,
+      "hrv_sdnn": 38.0,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.84
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-02",
+    "sleep": {
+      "duration_hours": 7.7,
+      "bedtime": "22:01",
+      "wake_time": "05:42",
+      "sleep_consistency_score": 0.74
+    },
+    "activity": {
+      "steps": 6200,
+      "exercise_minutes": 14,
+      "active_energy_kcal": 242
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 102,
+      "hrv_sdnn": 41.8,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.41
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-03",
+    "sleep": {
+      "duration_hours": 5.6,
+      "bedtime": "20:53",
+      "wake_time": "02:28",
+      "sleep_consistency_score": 0.75
+    },
+    "activity": {
+      "steps": 3015,
+      "exercise_minutes": 0,
+      "active_energy_kcal": 107
+    },
+    "heart": {
+      "resting_hr": 88,
+      "avg_hr": 104,
+      "hrv_sdnn": 33.6,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.65
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-04",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "21:49",
+      "wake_time": "05:34",
+      "sleep_consistency_score": 0.05
+    },
+    "activity": {
+      "steps": 7358,
+      "exercise_minutes": 13,
+      "active_energy_kcal": 291
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 113,
+      "hrv_sdnn": 22.3,
+      "elevated_hr_periods": 6
+    },
+    "routine": {
+      "routine_consistency_score": 0.78
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-05",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "23:08",
+      "wake_time": "06:43",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 4213,
+      "exercise_minutes": 0,
+      "active_energy_kcal": 152
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 102,
+      "hrv_sdnn": 38.9,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.75
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-06",
+    "sleep": {
+      "duration_hours": 6.1,
+      "bedtime": "01:39",
+      "wake_time": "07:44",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 8386,
+      "exercise_minutes": 20,
+      "active_energy_kcal": 337
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 105,
+      "hrv_sdnn": 34.6,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.72
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-07",
+    "sleep": {
+      "duration_hours": 5.6,
+      "bedtime": "20:00",
+      "wake_time": "01:38",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 5154,
+      "exercise_minutes": 9,
+      "active_energy_kcal": 203
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 114,
+      "hrv_sdnn": 38.4,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.74
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-08",
+    "sleep": {
+      "duration_hours": 7.1,
+      "bedtime": "00:05",
+      "wake_time": "07:08",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 3332,
+      "exercise_minutes": 10,
+      "active_energy_kcal": 138
+    },
+    "heart": {
+      "resting_hr": 88,
+      "avg_hr": 119,
+      "hrv_sdnn": 24.3,
+      "elevated_hr_periods": 5
+    },
+    "routine": {
+      "routine_consistency_score": 0.68
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-09",
+    "sleep": {
+      "duration_hours": 6.0,
+      "bedtime": "21:44",
+      "wake_time": "03:46",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 5604,
+      "exercise_minutes": 27,
+      "active_energy_kcal": 296
+    },
+    "heart": {
+      "resting_hr": 86,
+      "avg_hr": 111,
+      "hrv_sdnn": 33.3,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.79
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-10",
+    "sleep": {
+      "duration_hours": 7.0,
+      "bedtime": "23:49",
+      "wake_time": "06:46",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 6159,
+      "exercise_minutes": 23,
+      "active_energy_kcal": 289
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 106,
+      "hrv_sdnn": 34.7,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.34
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-11",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "00:09",
+      "wake_time": "07:58",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 4717,
+      "exercise_minutes": 15,
+      "active_energy_kcal": 187
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 106,
+      "hrv_sdnn": 37.7,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.45
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-12",
+    "sleep": {
+      "duration_hours": 6.8,
+      "bedtime": "23:46",
+      "wake_time": "06:35",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 4567,
+      "exercise_minutes": 19,
+      "active_energy_kcal": 213
+    },
+    "heart": {
+      "resting_hr": 86,
+      "avg_hr": 107,
+      "hrv_sdnn": 28.0,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.52
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-13",
+    "sleep": {
+      "duration_hours": 6.0,
+      "bedtime": "22:30",
+      "wake_time": "04:28",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 5645,
+      "exercise_minutes": 12,
+      "active_energy_kcal": 262
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 107,
+      "hrv_sdnn": 21.4,
+      "elevated_hr_periods": 5
+    },
+    "routine": {
+      "routine_consistency_score": 0.46
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-14",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "23:30",
+      "wake_time": "07:29",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 5508,
+      "exercise_minutes": 13,
+      "active_energy_kcal": 215
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 103,
+      "hrv_sdnn": 32.8,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.46
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-15",
+    "sleep": {
+      "duration_hours": 5.4,
+      "bedtime": "22:28",
+      "wake_time": "03:50",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 1928,
+      "exercise_minutes": 25,
+      "active_energy_kcal": 141
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 100,
+      "hrv_sdnn": 38.3,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.37
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-16",
+    "sleep": {
+      "duration_hours": 7.7,
+      "bedtime": "21:16",
+      "wake_time": "04:58",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 7090,
+      "exercise_minutes": 4,
+      "active_energy_kcal": 220
+    },
+    "heart": {
+      "resting_hr": 86,
+      "avg_hr": 116,
+      "hrv_sdnn": 32.9,
+      "elevated_hr_periods": 5
+    },
+    "routine": {
+      "routine_consistency_score": 0.69
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-17",
+    "sleep": {
+      "duration_hours": 6.9,
+      "bedtime": "22:50",
+      "wake_time": "05:46",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 5792,
+      "exercise_minutes": 4,
+      "active_energy_kcal": 207
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 113,
+      "hrv_sdnn": 35.0,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.61
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-18",
+    "sleep": {
+      "duration_hours": 6.0,
+      "bedtime": "22:59",
+      "wake_time": "04:56",
+      "sleep_consistency_score": 0.01
+    },
+    "activity": {
+      "steps": 7641,
+      "exercise_minutes": 13,
+      "active_energy_kcal": 284
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 110,
+      "hrv_sdnn": 38.3,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.45
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-19",
+    "sleep": {
+      "duration_hours": 7.3,
+      "bedtime": "20:56",
+      "wake_time": "04:13",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 3311,
+      "exercise_minutes": 12,
+      "active_energy_kcal": 119
+    },
+    "heart": {
+      "resting_hr": 88,
+      "avg_hr": 107,
+      "hrv_sdnn": 35.4,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.44
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-20",
+    "sleep": {
+      "duration_hours": 6.9,
+      "bedtime": "21:52",
+      "wake_time": "04:48",
+      "sleep_consistency_score": 0.04
+    },
+    "activity": {
+      "steps": 3789,
+      "exercise_minutes": 12,
+      "active_energy_kcal": 171
+    },
+    "heart": {
+      "resting_hr": 87,
+      "avg_hr": 117,
+      "hrv_sdnn": 21.4,
+      "elevated_hr_periods": 4
+    },
+    "routine": {
+      "routine_consistency_score": 0.62
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-21",
+    "sleep": {
+      "duration_hours": 7.2,
+      "bedtime": "22:37",
+      "wake_time": "05:49",
+      "sleep_consistency_score": 0.43
+    },
+    "activity": {
+      "steps": 4449,
+      "exercise_minutes": 20,
+      "active_energy_kcal": 221
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 102,
+      "hrv_sdnn": 30.1,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.8
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-22",
+    "sleep": {
+      "duration_hours": 8.1,
+      "bedtime": "20:23",
+      "wake_time": "04:30",
+      "sleep_consistency_score": 0.41
+    },
+    "activity": {
+      "steps": 2145,
+      "exercise_minutes": 18,
+      "active_energy_kcal": 161
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 103,
+      "hrv_sdnn": 35.8,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.53
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-23",
+    "sleep": {
+      "duration_hours": 7.2,
+      "bedtime": "22:53",
+      "wake_time": "06:06",
+      "sleep_consistency_score": 0.45
+    },
+    "activity": {
+      "steps": 6722,
+      "exercise_minutes": 10,
+      "active_energy_kcal": 250
+    },
+    "heart": {
+      "resting_hr": 88,
+      "avg_hr": 109,
+      "hrv_sdnn": 32.5,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.52
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-24",
+    "sleep": {
+      "duration_hours": 6.5,
+      "bedtime": "20:28",
+      "wake_time": "02:58",
+      "sleep_consistency_score": 0.21
+    },
+    "activity": {
+      "steps": 1200,
+      "exercise_minutes": 22,
+      "active_energy_kcal": 131
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 100,
+      "hrv_sdnn": 33.7,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.64
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-25",
+    "sleep": {
+      "duration_hours": 7.1,
+      "bedtime": "22:05",
+      "wake_time": "05:12",
+      "sleep_consistency_score": 0.15
+    },
+    "activity": {
+      "steps": 4999,
+      "exercise_minutes": 25,
+      "active_energy_kcal": 301
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 104,
+      "hrv_sdnn": 34.7,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.42
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-26",
+    "sleep": {
+      "duration_hours": 8.1,
+      "bedtime": "21:32",
+      "wake_time": "05:36",
+      "sleep_consistency_score": 0.03
+    },
+    "activity": {
+      "steps": 4692,
+      "exercise_minutes": 21,
+      "active_energy_kcal": 239
+    },
+    "heart": {
+      "resting_hr": 89,
+      "avg_hr": 110,
+      "hrv_sdnn": 32.3,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.61
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-27",
+    "sleep": {
+      "duration_hours": 5.3,
+      "bedtime": "23:34",
+      "wake_time": "04:50",
+      "sleep_consistency_score": 0.05
+    },
+    "activity": {
+      "steps": 4721,
+      "exercise_minutes": 21,
+      "active_energy_kcal": 239
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 100,
+      "hrv_sdnn": 27.6,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.54
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-28",
+    "sleep": {
+      "duration_hours": 5.2,
+      "bedtime": "23:27",
+      "wake_time": "04:37",
+      "sleep_consistency_score": 0.04
+    },
+    "activity": {
+      "steps": 4890,
+      "exercise_minutes": 11,
+      "active_energy_kcal": 206
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 106,
+      "hrv_sdnn": 32.3,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.5
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-29",
+    "sleep": {
+      "duration_hours": 6.3,
+      "bedtime": "22:02",
+      "wake_time": "04:20",
+      "sleep_consistency_score": 0.18
+    },
+    "activity": {
+      "steps": 6558,
+      "exercise_minutes": 15,
+      "active_energy_kcal": 280
+    },
+    "heart": {
+      "resting_hr": 88,
+      "avg_hr": 123,
+      "hrv_sdnn": 24.6,
+      "elevated_hr_periods": 4
+    },
+    "routine": {
+      "routine_consistency_score": 0.61
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-30",
+    "sleep": {
+      "duration_hours": 6.2,
+      "bedtime": "23:04",
+      "wake_time": "05:15",
+      "sleep_consistency_score": 0.29
+    },
+    "activity": {
+      "steps": 4884,
+      "exercise_minutes": 10,
+      "active_energy_kcal": 180
+    },
+    "heart": {
+      "resting_hr": 86,
+      "avg_hr": 104,
+      "hrv_sdnn": 35.9,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.44
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-05-31",
+    "sleep": {
+      "duration_hours": 4.8,
+      "bedtime": "21:30",
+      "wake_time": "02:17",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 5674,
+      "exercise_minutes": 21,
+      "active_energy_kcal": 288
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 111,
+      "hrv_sdnn": 28.3,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.36
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-01",
+    "sleep": {
+      "duration_hours": 6.3,
+      "bedtime": "21:24",
+      "wake_time": "03:39",
+      "sleep_consistency_score": 0.13
+    },
+    "activity": {
+      "steps": 4762,
+      "exercise_minutes": 25,
+      "active_energy_kcal": 261
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 111,
+      "hrv_sdnn": 36.1,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.55
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-02",
+    "sleep": {
+      "duration_hours": 6.7,
+      "bedtime": "00:32",
+      "wake_time": "07:16",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 5240,
+      "exercise_minutes": 13,
+      "active_energy_kcal": 203
+    },
+    "heart": {
+      "resting_hr": 86,
+      "avg_hr": 111,
+      "hrv_sdnn": 34.8,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.5
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-03",
+    "sleep": {
+      "duration_hours": 7.0,
+      "bedtime": "23:24",
+      "wake_time": "06:23",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 4763,
+      "exercise_minutes": 14,
+      "active_energy_kcal": 233
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 103,
+      "hrv_sdnn": 37.7,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.42
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-04",
+    "sleep": {
+      "duration_hours": 7.5,
+      "bedtime": "22:27",
+      "wake_time": "05:58",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 5620,
+      "exercise_minutes": 5,
+      "active_energy_kcal": 166
+    },
+    "heart": {
+      "resting_hr": 86,
+      "avg_hr": 107,
+      "hrv_sdnn": 31.5,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.65
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-05",
+    "sleep": {
+      "duration_hours": 6.1,
+      "bedtime": "22:53",
+      "wake_time": "04:58",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 5310,
+      "exercise_minutes": 23,
+      "active_energy_kcal": 259
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 101,
+      "hrv_sdnn": 36.8,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.55
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-06",
+    "sleep": {
+      "duration_hours": 6.1,
+      "bedtime": "23:50",
+      "wake_time": "05:57",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 6038,
+      "exercise_minutes": 18,
+      "active_energy_kcal": 282
+    },
+    "heart": {
+      "resting_hr": 91,
+      "avg_hr": 115,
+      "hrv_sdnn": 30.5,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.61
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-07",
+    "sleep": {
+      "duration_hours": 6.5,
+      "bedtime": "21:43",
+      "wake_time": "04:14",
+      "sleep_consistency_score": 0.09
+    },
+    "activity": {
+      "steps": 3736,
+      "exercise_minutes": 6,
+      "active_energy_kcal": 121
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 105,
+      "hrv_sdnn": 29.7,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.5
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-08",
+    "sleep": {
+      "duration_hours": 7.0,
+      "bedtime": "00:04",
+      "wake_time": "07:02",
+      "sleep_consistency_score": 0.19
+    },
+    "activity": {
+      "steps": 4410,
+      "exercise_minutes": 14,
+      "active_energy_kcal": 197
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 99,
+      "hrv_sdnn": 29.3,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.26
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-09",
+    "sleep": {
+      "duration_hours": 6.6,
+      "bedtime": "23:06",
+      "wake_time": "05:43",
+      "sleep_consistency_score": 0.3
+    },
+    "activity": {
+      "steps": 5297,
+      "exercise_minutes": 19,
+      "active_energy_kcal": 246
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 105,
+      "hrv_sdnn": 31.7,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.53
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-10",
+    "sleep": {
+      "duration_hours": 6.9,
+      "bedtime": "21:06",
+      "wake_time": "04:00",
+      "sleep_consistency_score": 0.2
+    },
+    "activity": {
+      "steps": 3118,
+      "exercise_minutes": 23,
+      "active_energy_kcal": 180
+    },
+    "heart": {
+      "resting_hr": 86,
+      "avg_hr": 109,
+      "hrv_sdnn": 34.8,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.49
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-11",
+    "sleep": {
+      "duration_hours": 4.7,
+      "bedtime": "22:28",
+      "wake_time": "03:12",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 4433,
+      "exercise_minutes": 8,
+      "active_energy_kcal": 176
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 105,
+      "hrv_sdnn": 35.7,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.41
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-12",
+    "sleep": {
+      "duration_hours": 5.1,
+      "bedtime": "21:47",
+      "wake_time": "02:53",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 3100,
+      "exercise_minutes": 24,
+      "active_energy_kcal": 179
+    },
+    "heart": {
+      "resting_hr": 87,
+      "avg_hr": 113,
+      "hrv_sdnn": 31.7,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.65
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-13",
+    "sleep": {
+      "duration_hours": 6.3,
+      "bedtime": "23:16",
+      "wake_time": "05:34",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 6115,
+      "exercise_minutes": 13,
+      "active_energy_kcal": 241
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 100,
+      "hrv_sdnn": 24.3,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.57
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-14",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "22:52",
+      "wake_time": "06:28",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 3590,
+      "exercise_minutes": 9,
+      "active_energy_kcal": 143
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 110,
+      "hrv_sdnn": 31.9,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.23
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-15",
+    "sleep": {
+      "duration_hours": 5.8,
+      "bedtime": "23:37",
+      "wake_time": "05:26",
+      "sleep_consistency_score": 0.01
+    },
+    "activity": {
+      "steps": 4609,
+      "exercise_minutes": 4,
+      "active_energy_kcal": 158
+    },
+    "heart": {
+      "resting_hr": 87,
+      "avg_hr": 109,
+      "hrv_sdnn": 43.3,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.44
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-16",
+    "sleep": {
+      "duration_hours": 6.6,
+      "bedtime": "23:34",
+      "wake_time": "06:10",
+      "sleep_consistency_score": 0.1
+    },
+    "activity": {
+      "steps": 7895,
+      "exercise_minutes": 11,
+      "active_energy_kcal": 341
+    },
+    "heart": {
+      "resting_hr": 88,
+      "avg_hr": 107,
+      "hrv_sdnn": 46.0,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.61
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-17",
+    "sleep": {
+      "duration_hours": 8.1,
+      "bedtime": "22:18",
+      "wake_time": "06:23",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 3746,
+      "exercise_minutes": 0,
+      "active_energy_kcal": 114
+    },
+    "heart": {
+      "resting_hr": 87,
+      "avg_hr": 111,
+      "hrv_sdnn": 38.0,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.6
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-18",
+    "sleep": {
+      "duration_hours": 5.9,
+      "bedtime": "21:04",
+      "wake_time": "02:56",
+      "sleep_consistency_score": 0.01
+    },
+    "activity": {
+      "steps": 5097,
+      "exercise_minutes": 10,
+      "active_energy_kcal": 176
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 112,
+      "hrv_sdnn": 31.4,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.61
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-19",
+    "sleep": {
+      "duration_hours": 6.3,
+      "bedtime": "22:37",
+      "wake_time": "04:55",
+      "sleep_consistency_score": 0.08
+    },
+    "activity": {
+      "steps": 3917,
+      "exercise_minutes": 0,
+      "active_energy_kcal": 116
+    },
+    "heart": {
+      "resting_hr": 87,
+      "avg_hr": 113,
+      "hrv_sdnn": 24.8,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.6
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-20",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "21:09",
+      "wake_time": "05:07",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 4355,
+      "exercise_minutes": 3,
+      "active_energy_kcal": 138
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 103,
+      "hrv_sdnn": 34.1,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.37
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-21",
+    "sleep": {
+      "duration_hours": 6.1,
+      "bedtime": "20:00",
+      "wake_time": "02:04",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 6594,
+      "exercise_minutes": 14,
+      "active_energy_kcal": 267
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 108,
+      "hrv_sdnn": 30.4,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.62
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-22",
+    "sleep": {
+      "duration_hours": 6.2,
+      "bedtime": "22:32",
+      "wake_time": "04:45",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 3696,
+      "exercise_minutes": 38,
+      "active_energy_kcal": 283
+    },
+    "heart": {
+      "resting_hr": 88,
+      "avg_hr": 115,
+      "hrv_sdnn": 40.3,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.76
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-23",
+    "sleep": {
+      "duration_hours": 8.4,
+      "bedtime": "20:46",
+      "wake_time": "05:07",
+      "sleep_consistency_score": 0.0
+    },
+    "activity": {
+      "steps": 4539,
+      "exercise_minutes": 14,
+      "active_energy_kcal": 185
+    },
+    "heart": {
+      "resting_hr": 88,
+      "avg_hr": 110,
+      "hrv_sdnn": 33.9,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.54
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-24",
+    "sleep": {
+      "duration_hours": 6.3,
+      "bedtime": "21:36",
+      "wake_time": "03:51",
+      "sleep_consistency_score": 0.19
+    },
+    "activity": {
+      "steps": 6111,
+      "exercise_minutes": 26,
+      "active_energy_kcal": 306
+    },
+    "heart": {
+      "resting_hr": 87,
+      "avg_hr": 107,
+      "hrv_sdnn": 30.1,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.55
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-25",
+    "sleep": {
+      "duration_hours": 5.2,
+      "bedtime": "21:28",
+      "wake_time": "02:40",
+      "sleep_consistency_score": 0.06
+    },
+    "activity": {
+      "steps": 3099,
+      "exercise_minutes": 5,
+      "active_energy_kcal": 115
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 102,
+      "hrv_sdnn": 37.0,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.55
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-26",
+    "sleep": {
+      "duration_hours": 5.6,
+      "bedtime": "22:33",
+      "wake_time": "04:07",
+      "sleep_consistency_score": 0.11
+    },
+    "activity": {
+      "steps": 2363,
+      "exercise_minutes": 14,
+      "active_energy_kcal": 116
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 103,
+      "hrv_sdnn": 40.9,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.55
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-27",
+    "sleep": {
+      "duration_hours": 6.1,
+      "bedtime": "21:27",
+      "wake_time": "03:35",
+      "sleep_consistency_score": 0.18
+    },
+    "activity": {
+      "steps": 6804,
+      "exercise_minutes": 13,
+      "active_energy_kcal": 208
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 116,
+      "hrv_sdnn": 18.0,
+      "elevated_hr_periods": 5
+    },
+    "routine": {
+      "routine_consistency_score": 0.71
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-28",
+    "sleep": {
+      "duration_hours": 6.9,
+      "bedtime": "22:51",
+      "wake_time": "05:45",
+      "sleep_consistency_score": 0.19
+    },
+    "activity": {
+      "steps": 6704,
+      "exercise_minutes": 14,
+      "active_energy_kcal": 292
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 99,
+      "hrv_sdnn": 35.7,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.58
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-29",
+    "sleep": {
+      "duration_hours": 7.4,
+      "bedtime": "21:58",
+      "wake_time": "05:24",
+      "sleep_consistency_score": 0.12
+    },
+    "activity": {
+      "steps": 4372,
+      "exercise_minutes": 15,
+      "active_energy_kcal": 216
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 105,
+      "hrv_sdnn": 42.1,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.6
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_002",
+    "date": "2026-06-30",
+    "sleep": {
+      "duration_hours": 6.4,
+      "bedtime": "22:44",
+      "wake_time": "05:09",
+      "sleep_consistency_score": 0.21
+    },
+    "activity": {
+      "steps": 6883,
+      "exercise_minutes": 15,
+      "active_energy_kcal": 264
+    },
+    "heart": {
+      "resting_hr": 86,
+      "avg_hr": 102,
+      "hrv_sdnn": 38.6,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.57
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-02",
+    "sleep": {
+      "duration_hours": 7.2,
+      "bedtime": "21:25",
+      "wake_time": "04:38",
+      "sleep_consistency_score": 0.8
+    },
+    "activity": {
+      "steps": 8671,
+      "exercise_minutes": 28,
+      "active_energy_kcal": 408
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 103,
+      "hrv_sdnn": 41.5,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.89
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-03",
+    "sleep": {
+      "duration_hours": 8.4,
+      "bedtime": "21:00",
+      "wake_time": "05:23",
+      "sleep_consistency_score": 0.8
+    },
+    "activity": {
+      "steps": 5621,
+      "exercise_minutes": 9,
+      "active_energy_kcal": 221
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 100,
+      "hrv_sdnn": 42.3,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.71
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-04",
+    "sleep": {
+      "duration_hours": 7.7,
+      "bedtime": "21:39",
+      "wake_time": "05:23",
+      "sleep_consistency_score": 0.8
+    },
+    "activity": {
+      "steps": 6005,
+      "exercise_minutes": 34,
+      "active_energy_kcal": 361
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 102,
+      "hrv_sdnn": 51.9,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.72
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-05",
+    "sleep": {
+      "duration_hours": 7.5,
+      "bedtime": "21:17",
+      "wake_time": "04:49",
+      "sleep_consistency_score": 0.78
+    },
+    "activity": {
+      "steps": 5607,
+      "exercise_minutes": 31,
+      "active_energy_kcal": 349
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 90,
+      "hrv_sdnn": 45.6,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.74
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-06",
+    "sleep": {
+      "duration_hours": 8.6,
+      "bedtime": "20:39",
+      "wake_time": "05:17",
+      "sleep_consistency_score": 0.71
+    },
+    "activity": {
+      "steps": 9228,
+      "exercise_minutes": 28,
+      "active_energy_kcal": 419
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 93,
+      "hrv_sdnn": 52.4,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.56
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-07",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "21:43",
+      "wake_time": "05:56",
+      "sleep_consistency_score": 0.62
+    },
+    "activity": {
+      "steps": 5358,
+      "exercise_minutes": 12,
+      "active_energy_kcal": 209
+    },
+    "heart": {
+      "resting_hr": 76,
+      "avg_hr": 96,
+      "hrv_sdnn": 43.4,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.82
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-08",
+    "sleep": {
+      "duration_hours": 8.4,
+      "bedtime": "20:46",
+      "wake_time": "05:07",
+      "sleep_consistency_score": 0.61
+    },
+    "activity": {
+      "steps": 6195,
+      "exercise_minutes": 32,
+      "active_energy_kcal": 343
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 104,
+      "hrv_sdnn": 49.3,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.67
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-09",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "21:11",
+      "wake_time": "05:12",
+      "sleep_consistency_score": 0.69
+    },
+    "activity": {
+      "steps": 8194,
+      "exercise_minutes": 30,
+      "active_energy_kcal": 383
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 101,
+      "hrv_sdnn": 42.8,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.66
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-10",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "21:00",
+      "wake_time": "04:33",
+      "sleep_consistency_score": 0.62
+    },
+    "activity": {
+      "steps": 6212,
+      "exercise_minutes": 22,
+      "active_energy_kcal": 295
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 99,
+      "hrv_sdnn": 50.4,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.83
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-11",
+    "sleep": {
+      "duration_hours": 8.4,
+      "bedtime": "21:31",
+      "wake_time": "05:53",
+      "sleep_consistency_score": 0.58
+    },
+    "activity": {
+      "steps": 6396,
+      "exercise_minutes": 33,
+      "active_energy_kcal": 356
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 104,
+      "hrv_sdnn": 47.6,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.65
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-12",
+    "sleep": {
+      "duration_hours": 7.7,
+      "bedtime": "20:44",
+      "wake_time": "04:27",
+      "sleep_consistency_score": 0.62
+    },
+    "activity": {
+      "steps": 8053,
+      "exercise_minutes": 23,
+      "active_energy_kcal": 383
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 89,
+      "hrv_sdnn": 45.3,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.65
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-13",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "21:15",
+      "wake_time": "05:24",
+      "sleep_consistency_score": 0.58
+    },
+    "activity": {
+      "steps": 7715,
+      "exercise_minutes": 22,
+      "active_energy_kcal": 331
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 101,
+      "hrv_sdnn": 49.7,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.83
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-14",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "21:00",
+      "wake_time": "04:57",
+      "sleep_consistency_score": 0.62
+    },
+    "activity": {
+      "steps": 6109,
+      "exercise_minutes": 33,
+      "active_energy_kcal": 336
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 97,
+      "hrv_sdnn": 37.8,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.75
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-15",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "21:13",
+      "wake_time": "04:58",
+      "sleep_consistency_score": 0.64
+    },
+    "activity": {
+      "steps": 5050,
+      "exercise_minutes": 37,
+      "active_energy_kcal": 299
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 91,
+      "hrv_sdnn": 55.3,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.74
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-16",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "20:57",
+      "wake_time": "04:42",
+      "sleep_consistency_score": 0.64
+    },
+    "activity": {
+      "steps": 6087,
+      "exercise_minutes": 36,
+      "active_energy_kcal": 331
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 105,
+      "hrv_sdnn": 48.2,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.95
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-17",
+    "sleep": {
+      "duration_hours": 7.7,
+      "bedtime": "21:25",
+      "wake_time": "05:04",
+      "sleep_consistency_score": 0.62
+    },
+    "activity": {
+      "steps": 5249,
+      "exercise_minutes": 3,
+      "active_energy_kcal": 208
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 95,
+      "hrv_sdnn": 45.6,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.75
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-18",
+    "sleep": {
+      "duration_hours": 7.4,
+      "bedtime": "20:54",
+      "wake_time": "04:20",
+      "sleep_consistency_score": 0.69
+    },
+    "activity": {
+      "steps": 7205,
+      "exercise_minutes": 16,
+      "active_energy_kcal": 327
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 102,
+      "hrv_sdnn": 47.3,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.69
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-19",
+    "sleep": {
+      "duration_hours": 7.4,
+      "bedtime": "21:02",
+      "wake_time": "04:28",
+      "sleep_consistency_score": 0.69
+    },
+    "activity": {
+      "steps": 8362,
+      "exercise_minutes": 22,
+      "active_energy_kcal": 351
+    },
+    "heart": {
+      "resting_hr": 74,
+      "avg_hr": 90,
+      "hrv_sdnn": 46.5,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.61
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-20",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "21:02",
+      "wake_time": "04:40",
+      "sleep_consistency_score": 0.8
+    },
+    "activity": {
+      "steps": 4987,
+      "exercise_minutes": 37,
+      "active_energy_kcal": 306
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 99,
+      "hrv_sdnn": 45.7,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.81
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-21",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "20:54",
+      "wake_time": "05:08",
+      "sleep_consistency_score": 0.74
+    },
+    "activity": {
+      "steps": 3509,
+      "exercise_minutes": 56,
+      "active_energy_kcal": 340
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 93,
+      "hrv_sdnn": 45.5,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.71
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-22",
+    "sleep": {
+      "duration_hours": 8.3,
+      "bedtime": "20:53",
+      "wake_time": "05:09",
+      "sleep_consistency_score": 0.74
+    },
+    "activity": {
+      "steps": 6491,
+      "exercise_minutes": 19,
+      "active_energy_kcal": 280
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 99,
+      "hrv_sdnn": 39.8,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.81
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-23",
+    "sleep": {
+      "duration_hours": 8.6,
+      "bedtime": "20:20",
+      "wake_time": "04:54",
+      "sleep_consistency_score": 0.7
+    },
+    "activity": {
+      "steps": 6096,
+      "exercise_minutes": 13,
+      "active_energy_kcal": 232
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 114,
+      "hrv_sdnn": 33.0,
+      "elevated_hr_periods": 6
+    },
+    "routine": {
+      "routine_consistency_score": 0.7
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-24",
+    "sleep": {
+      "duration_hours": 7.4,
+      "bedtime": "21:30",
+      "wake_time": "04:52",
+      "sleep_consistency_score": 0.74
+    },
+    "activity": {
+      "steps": 4508,
+      "exercise_minutes": 37,
+      "active_energy_kcal": 278
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 97,
+      "hrv_sdnn": 52.8,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.78
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-25",
+    "sleep": {
+      "duration_hours": 7.0,
+      "bedtime": "21:32",
+      "wake_time": "04:30",
+      "sleep_consistency_score": 0.73
+    },
+    "activity": {
+      "steps": 5728,
+      "exercise_minutes": 37,
+      "active_energy_kcal": 323
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 103,
+      "hrv_sdnn": 42.4,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.7
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-26",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "20:20",
+      "wake_time": "04:19",
+      "sleep_consistency_score": 0.77
+    },
+    "activity": {
+      "steps": 9612,
+      "exercise_minutes": 37,
+      "active_energy_kcal": 476
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 97,
+      "hrv_sdnn": 47.7,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.65
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-27",
+    "sleep": {
+      "duration_hours": 8.5,
+      "bedtime": "20:57",
+      "wake_time": "05:28",
+      "sleep_consistency_score": 0.62
+    },
+    "activity": {
+      "steps": 6817,
+      "exercise_minutes": 45,
+      "active_energy_kcal": 416
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 108,
+      "hrv_sdnn": 46.9,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.75
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-28",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "21:09",
+      "wake_time": "05:21",
+      "sleep_consistency_score": 0.66
+    },
+    "activity": {
+      "steps": 5400,
+      "exercise_minutes": 47,
+      "active_energy_kcal": 377
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 104,
+      "hrv_sdnn": 36.8,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.65
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-29",
+    "sleep": {
+      "duration_hours": 6.9,
+      "bedtime": "21:03",
+      "wake_time": "03:59",
+      "sleep_consistency_score": 0.52
+    },
+    "activity": {
+      "steps": 6061,
+      "exercise_minutes": 16,
+      "active_energy_kcal": 286
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 101,
+      "hrv_sdnn": 47.9,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.62
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-30",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "20:40",
+      "wake_time": "04:26",
+      "sleep_consistency_score": 0.63
+    },
+    "activity": {
+      "steps": 3503,
+      "exercise_minutes": 30,
+      "active_energy_kcal": 285
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 99,
+      "hrv_sdnn": 45.9,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.74
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-05-31",
+    "sleep": {
+      "duration_hours": 7.1,
+      "bedtime": "20:34",
+      "wake_time": "03:39",
+      "sleep_consistency_score": 0.46
+    },
+    "activity": {
+      "steps": 8761,
+      "exercise_minutes": 38,
+      "active_energy_kcal": 435
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 99,
+      "hrv_sdnn": 39.0,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.73
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-01",
+    "sleep": {
+      "duration_hours": 7.9,
+      "bedtime": "20:58",
+      "wake_time": "04:51",
+      "sleep_consistency_score": 0.53
+    },
+    "activity": {
+      "steps": 6598,
+      "exercise_minutes": 37,
+      "active_energy_kcal": 377
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 110,
+      "hrv_sdnn": 42.0,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.68
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-02",
+    "sleep": {
+      "duration_hours": 8.1,
+      "bedtime": "21:41",
+      "wake_time": "05:47",
+      "sleep_consistency_score": 0.43
+    },
+    "activity": {
+      "steps": 4652,
+      "exercise_minutes": 9,
+      "active_energy_kcal": 175
+    },
+    "heart": {
+      "resting_hr": 76,
+      "avg_hr": 95,
+      "hrv_sdnn": 38.9,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.74
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-03",
+    "sleep": {
+      "duration_hours": 8.3,
+      "bedtime": "21:34",
+      "wake_time": "05:50",
+      "sleep_consistency_score": 0.39
+    },
+    "activity": {
+      "steps": 4123,
+      "exercise_minutes": 35,
+      "active_energy_kcal": 281
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 97,
+      "hrv_sdnn": 46.3,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.69
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-04",
+    "sleep": {
+      "duration_hours": 7.5,
+      "bedtime": "21:01",
+      "wake_time": "04:29",
+      "sleep_consistency_score": 0.41
+    },
+    "activity": {
+      "steps": 6499,
+      "exercise_minutes": 36,
+      "active_energy_kcal": 338
+    },
+    "heart": {
+      "resting_hr": 75,
+      "avg_hr": 99,
+      "hrv_sdnn": 47.4,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.67
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-05",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "21:39",
+      "wake_time": "05:15",
+      "sleep_consistency_score": 0.43
+    },
+    "activity": {
+      "steps": 6685,
+      "exercise_minutes": 22,
+      "active_energy_kcal": 303
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 105,
+      "hrv_sdnn": 42.7,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.69
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-06",
+    "sleep": {
+      "duration_hours": 7.2,
+      "bedtime": "20:36",
+      "wake_time": "03:46",
+      "sleep_consistency_score": 0.38
+    },
+    "activity": {
+      "steps": 5119,
+      "exercise_minutes": 22,
+      "active_energy_kcal": 271
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 104,
+      "hrv_sdnn": 43.2,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.79
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-07",
+    "sleep": {
+      "duration_hours": 7.9,
+      "bedtime": "21:21",
+      "wake_time": "05:16",
+      "sleep_consistency_score": 0.47
+    },
+    "activity": {
+      "steps": 6859,
+      "exercise_minutes": 15,
+      "active_energy_kcal": 272
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 108,
+      "hrv_sdnn": 42.6,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.72
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-08",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "21:49",
+      "wake_time": "05:50",
+      "sleep_consistency_score": 0.46
+    },
+    "activity": {
+      "steps": 7228,
+      "exercise_minutes": 20,
+      "active_energy_kcal": 302
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 112,
+      "hrv_sdnn": 42.4,
+      "elevated_hr_periods": 4
+    },
+    "routine": {
+      "routine_consistency_score": 0.65
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-09",
+    "sleep": {
+      "duration_hours": 7.3,
+      "bedtime": "21:17",
+      "wake_time": "04:35",
+      "sleep_consistency_score": 0.42
+    },
+    "activity": {
+      "steps": 7219,
+      "exercise_minutes": 7,
+      "active_energy_kcal": 250
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 101,
+      "hrv_sdnn": 39.5,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.74
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-10",
+    "sleep": {
+      "duration_hours": 6.9,
+      "bedtime": "21:21",
+      "wake_time": "04:15",
+      "sleep_consistency_score": 0.37
+    },
+    "activity": {
+      "steps": 8638,
+      "exercise_minutes": 26,
+      "active_energy_kcal": 376
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 95,
+      "hrv_sdnn": 40.9,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.62
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-11",
+    "sleep": {
+      "duration_hours": 7.7,
+      "bedtime": "21:14",
+      "wake_time": "04:57",
+      "sleep_consistency_score": 0.47
+    },
+    "activity": {
+      "steps": 6123,
+      "exercise_minutes": 31,
+      "active_energy_kcal": 338
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 108,
+      "hrv_sdnn": 44.7,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.67
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-12",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "21:08",
+      "wake_time": "05:19",
+      "sleep_consistency_score": 0.43
+    },
+    "activity": {
+      "steps": 7548,
+      "exercise_minutes": 39,
+      "active_energy_kcal": 437
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 99,
+      "hrv_sdnn": 44.2,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.7
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-13",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "21:34",
+      "wake_time": "05:11",
+      "sleep_consistency_score": 0.58
+    },
+    "activity": {
+      "steps": 5820,
+      "exercise_minutes": 33,
+      "active_energy_kcal": 327
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 101,
+      "hrv_sdnn": 41.8,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.71
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-14",
+    "sleep": {
+      "duration_hours": 7.5,
+      "bedtime": "21:51",
+      "wake_time": "05:20",
+      "sleep_consistency_score": 0.57
+    },
+    "activity": {
+      "steps": 5832,
+      "exercise_minutes": 30,
+      "active_energy_kcal": 298
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 97,
+      "hrv_sdnn": 46.9,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.77
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-15",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "21:01",
+      "wake_time": "05:10",
+      "sleep_consistency_score": 0.69
+    },
+    "activity": {
+      "steps": 6522,
+      "exercise_minutes": 37,
+      "active_energy_kcal": 355
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 94,
+      "hrv_sdnn": 44.8,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.88
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-16",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "20:52",
+      "wake_time": "04:26",
+      "sleep_consistency_score": 0.7
+    },
+    "activity": {
+      "steps": 8721,
+      "exercise_minutes": 25,
+      "active_energy_kcal": 391
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 99,
+      "hrv_sdnn": 39.5,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.64
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-17",
+    "sleep": {
+      "duration_hours": 8.4,
+      "bedtime": "21:04",
+      "wake_time": "05:28",
+      "sleep_consistency_score": 0.67
+    },
+    "activity": {
+      "steps": 7629,
+      "exercise_minutes": 46,
+      "active_energy_kcal": 432
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 106,
+      "hrv_sdnn": 46.5,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.77
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-18",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "20:50",
+      "wake_time": "04:59",
+      "sleep_consistency_score": 0.7
+    },
+    "activity": {
+      "steps": 6513,
+      "exercise_minutes": 25,
+      "active_energy_kcal": 304
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 101,
+      "hrv_sdnn": 38.5,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.66
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-19",
+    "sleep": {
+      "duration_hours": 8.3,
+      "bedtime": "20:58",
+      "wake_time": "05:17",
+      "sleep_consistency_score": 0.68
+    },
+    "activity": {
+      "steps": 6569,
+      "exercise_minutes": 27,
+      "active_energy_kcal": 303
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 108,
+      "hrv_sdnn": 36.0,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.56
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-20",
+    "sleep": {
+      "duration_hours": 8.1,
+      "bedtime": "21:42",
+      "wake_time": "05:45",
+      "sleep_consistency_score": 0.64
+    },
+    "activity": {
+      "steps": 7177,
+      "exercise_minutes": 39,
+      "active_energy_kcal": 387
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 101,
+      "hrv_sdnn": 39.5,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.7
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-21",
+    "sleep": {
+      "duration_hours": 7.2,
+      "bedtime": "21:27",
+      "wake_time": "04:38",
+      "sleep_consistency_score": 0.59
+    },
+    "activity": {
+      "steps": 8253,
+      "exercise_minutes": 36,
+      "active_energy_kcal": 412
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 104,
+      "hrv_sdnn": 36.0,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.65
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-22",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "20:57",
+      "wake_time": "04:33",
+      "sleep_consistency_score": 0.65
+    },
+    "activity": {
+      "steps": 7064,
+      "exercise_minutes": 27,
+      "active_energy_kcal": 336
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 103,
+      "hrv_sdnn": 36.3,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.69
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-23",
+    "sleep": {
+      "duration_hours": 7.7,
+      "bedtime": "22:07",
+      "wake_time": "05:49",
+      "sleep_consistency_score": 0.67
+    },
+    "activity": {
+      "steps": 3557,
+      "exercise_minutes": 11,
+      "active_energy_kcal": 169
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 106,
+      "hrv_sdnn": 37.5,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.73
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-24",
+    "sleep": {
+      "duration_hours": 7.3,
+      "bedtime": "20:52",
+      "wake_time": "04:12",
+      "sleep_consistency_score": 0.54
+    },
+    "activity": {
+      "steps": 6409,
+      "exercise_minutes": 46,
+      "active_energy_kcal": 377
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 98,
+      "hrv_sdnn": 42.5,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.7
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-25",
+    "sleep": {
+      "duration_hours": 7.7,
+      "bedtime": "21:33",
+      "wake_time": "05:17",
+      "sleep_consistency_score": 0.59
+    },
+    "activity": {
+      "steps": 5855,
+      "exercise_minutes": 28,
+      "active_energy_kcal": 297
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 101,
+      "hrv_sdnn": 36.3,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.7
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-26",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "21:48",
+      "wake_time": "05:38",
+      "sleep_consistency_score": 0.59
+    },
+    "activity": {
+      "steps": 5375,
+      "exercise_minutes": 11,
+      "active_energy_kcal": 227
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 93,
+      "hrv_sdnn": 42.4,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.74
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-27",
+    "sleep": {
+      "duration_hours": 8.1,
+      "bedtime": "20:57",
+      "wake_time": "05:00",
+      "sleep_consistency_score": 0.56
+    },
+    "activity": {
+      "steps": 7764,
+      "exercise_minutes": 42,
+      "active_energy_kcal": 448
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 100,
+      "hrv_sdnn": 40.6,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.71
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-28",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "20:37",
+      "wake_time": "04:11",
+      "sleep_consistency_score": 0.56
+    },
+    "activity": {
+      "steps": 7001,
+      "exercise_minutes": 30,
+      "active_energy_kcal": 363
+    },
+    "heart": {
+      "resting_hr": 76,
+      "avg_hr": 97,
+      "hrv_sdnn": 39.5,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.64
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-29",
+    "sleep": {
+      "duration_hours": 8.5,
+      "bedtime": "21:05",
+      "wake_time": "05:34",
+      "sleep_consistency_score": 0.5
+    },
+    "activity": {
+      "steps": 6595,
+      "exercise_minutes": 27,
+      "active_energy_kcal": 349
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 99,
+      "hrv_sdnn": 48.2,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.6
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_003",
+    "date": "2026-06-30",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "20:59",
+      "wake_time": "04:48",
+      "sleep_consistency_score": 0.63
+    },
+    "activity": {
+      "steps": 5385,
+      "exercise_minutes": 21,
+      "active_energy_kcal": 262
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 98,
+      "hrv_sdnn": 45.4,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.6
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-02",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "21:23",
+      "wake_time": "05:13",
+      "sleep_consistency_score": 0.87
+    },
+    "activity": {
+      "steps": 8098,
+      "exercise_minutes": 43,
+      "active_energy_kcal": 457
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 109,
+      "hrv_sdnn": 40.4,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.83
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-03",
+    "sleep": {
+      "duration_hours": 8.1,
+      "bedtime": "20:58",
+      "wake_time": "05:06",
+      "sleep_consistency_score": 0.85
+    },
+    "activity": {
+      "steps": 8848,
+      "exercise_minutes": 23,
+      "active_energy_kcal": 357
+    },
+    "heart": {
+      "resting_hr": 86,
+      "avg_hr": 106,
+      "hrv_sdnn": 39.0,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.71
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-04",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "21:06",
+      "wake_time": "04:40",
+      "sleep_consistency_score": 0.82
+    },
+    "activity": {
+      "steps": 7743,
+      "exercise_minutes": 22,
+      "active_energy_kcal": 329
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 100,
+      "hrv_sdnn": 41.2,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.81
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-05",
+    "sleep": {
+      "duration_hours": 7.3,
+      "bedtime": "21:51",
+      "wake_time": "05:08",
+      "sleep_consistency_score": 0.79
+    },
+    "activity": {
+      "steps": 6881,
+      "exercise_minutes": 35,
+      "active_energy_kcal": 359
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 107,
+      "hrv_sdnn": 49.4,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.79
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-06",
+    "sleep": {
+      "duration_hours": 8.1,
+      "bedtime": "21:09",
+      "wake_time": "05:13",
+      "sleep_consistency_score": 0.84
+    },
+    "activity": {
+      "steps": 8743,
+      "exercise_minutes": 17,
+      "active_energy_kcal": 370
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 98,
+      "hrv_sdnn": 45.5,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.55
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-07",
+    "sleep": {
+      "duration_hours": 7.3,
+      "bedtime": "21:28",
+      "wake_time": "04:44",
+      "sleep_consistency_score": 0.79
+    },
+    "activity": {
+      "steps": 7768,
+      "exercise_minutes": 50,
+      "active_energy_kcal": 427
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 109,
+      "hrv_sdnn": 50.4,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.73
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-08",
+    "sleep": {
+      "duration_hours": 8.5,
+      "bedtime": "21:10",
+      "wake_time": "05:39",
+      "sleep_consistency_score": 0.68
+    },
+    "activity": {
+      "steps": 9512,
+      "exercise_minutes": 28,
+      "active_energy_kcal": 395
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 97,
+      "hrv_sdnn": 47.2,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.63
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-09",
+    "sleep": {
+      "duration_hours": 8.4,
+      "bedtime": "21:02",
+      "wake_time": "05:24",
+      "sleep_consistency_score": 0.69
+    },
+    "activity": {
+      "steps": 8009,
+      "exercise_minutes": 40,
+      "active_energy_kcal": 429
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 100,
+      "hrv_sdnn": 43.5,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.91
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-10",
+    "sleep": {
+      "duration_hours": 8.1,
+      "bedtime": "21:02",
+      "wake_time": "05:08",
+      "sleep_consistency_score": 0.73
+    },
+    "activity": {
+      "steps": 8607,
+      "exercise_minutes": 33,
+      "active_energy_kcal": 418
+    },
+    "heart": {
+      "resting_hr": 88,
+      "avg_hr": 102,
+      "hrv_sdnn": 37.6,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.73
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-11",
+    "sleep": {
+      "duration_hours": 7.9,
+      "bedtime": "20:51",
+      "wake_time": "04:47",
+      "sleep_consistency_score": 0.77
+    },
+    "activity": {
+      "steps": 6820,
+      "exercise_minutes": 44,
+      "active_energy_kcal": 410
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 107,
+      "hrv_sdnn": 41.5,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.73
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-12",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "21:38",
+      "wake_time": "05:36",
+      "sleep_consistency_score": 0.76
+    },
+    "activity": {
+      "steps": 6663,
+      "exercise_minutes": 21,
+      "active_energy_kcal": 315
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 108,
+      "hrv_sdnn": 39.3,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.78
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-13",
+    "sleep": {
+      "duration_hours": 7.7,
+      "bedtime": "21:12",
+      "wake_time": "04:55",
+      "sleep_consistency_score": 0.75
+    },
+    "activity": {
+      "steps": 7380,
+      "exercise_minutes": 59,
+      "active_energy_kcal": 476
+    },
+    "heart": {
+      "resting_hr": 87,
+      "avg_hr": 118,
+      "hrv_sdnn": 40.8,
+      "elevated_hr_periods": 4
+    },
+    "routine": {
+      "routine_consistency_score": 0.82
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-14",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "21:05",
+      "wake_time": "04:55",
+      "sleep_consistency_score": 0.78
+    },
+    "activity": {
+      "steps": 7707,
+      "exercise_minutes": 40,
+      "active_energy_kcal": 416
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 103,
+      "hrv_sdnn": 47.4,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.69
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-15",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "20:43",
+      "wake_time": "04:28",
+      "sleep_consistency_score": 0.7
+    },
+    "activity": {
+      "steps": 6762,
+      "exercise_minutes": 50,
+      "active_energy_kcal": 382
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 108,
+      "hrv_sdnn": 39.8,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.61
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-16",
+    "sleep": {
+      "duration_hours": 8.4,
+      "bedtime": "21:19",
+      "wake_time": "05:43",
+      "sleep_consistency_score": 0.62
+    },
+    "activity": {
+      "steps": 7676,
+      "exercise_minutes": 41,
+      "active_energy_kcal": 422
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 109,
+      "hrv_sdnn": 44.1,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.68
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-17",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "21:41",
+      "wake_time": "05:52",
+      "sleep_consistency_score": 0.61
+    },
+    "activity": {
+      "steps": 7199,
+      "exercise_minutes": 34,
+      "active_energy_kcal": 353
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 100,
+      "hrv_sdnn": 48.4,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.58
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-18",
+    "sleep": {
+      "duration_hours": 7.7,
+      "bedtime": "21:03",
+      "wake_time": "04:47",
+      "sleep_consistency_score": 0.63
+    },
+    "activity": {
+      "steps": 8571,
+      "exercise_minutes": 49,
+      "active_energy_kcal": 508
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 99,
+      "hrv_sdnn": 49.5,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.63
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-19",
+    "sleep": {
+      "duration_hours": 8.1,
+      "bedtime": "20:54",
+      "wake_time": "04:59",
+      "sleep_consistency_score": 0.63
+    },
+    "activity": {
+      "steps": 5831,
+      "exercise_minutes": 38,
+      "active_energy_kcal": 364
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 107,
+      "hrv_sdnn": 50.5,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.81
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-20",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "21:06",
+      "wake_time": "04:55",
+      "sleep_consistency_score": 0.64
+    },
+    "activity": {
+      "steps": 4162,
+      "exercise_minutes": 28,
+      "active_energy_kcal": 248
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 106,
+      "hrv_sdnn": 47.3,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.81
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-21",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "21:46",
+      "wake_time": "06:00",
+      "sleep_consistency_score": 0.57
+    },
+    "activity": {
+      "steps": 9598,
+      "exercise_minutes": 40,
+      "active_energy_kcal": 498
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 102,
+      "hrv_sdnn": 54.8,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.68
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-22",
+    "sleep": {
+      "duration_hours": 8.1,
+      "bedtime": "21:12",
+      "wake_time": "05:19",
+      "sleep_consistency_score": 0.67
+    },
+    "activity": {
+      "steps": 7772,
+      "exercise_minutes": 38,
+      "active_energy_kcal": 423
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 101,
+      "hrv_sdnn": 45.0,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.68
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-23",
+    "sleep": {
+      "duration_hours": 7.9,
+      "bedtime": "21:40",
+      "wake_time": "05:33",
+      "sleep_consistency_score": 0.69
+    },
+    "activity": {
+      "steps": 6661,
+      "exercise_minutes": 48,
+      "active_energy_kcal": 425
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 103,
+      "hrv_sdnn": 39.7,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.6
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-24",
+    "sleep": {
+      "duration_hours": 8.5,
+      "bedtime": "20:48",
+      "wake_time": "05:20",
+      "sleep_consistency_score": 0.62
+    },
+    "activity": {
+      "steps": 5783,
+      "exercise_minutes": 42,
+      "active_energy_kcal": 336
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 104,
+      "hrv_sdnn": 34.2,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.66
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-25",
+    "sleep": {
+      "duration_hours": 7.0,
+      "bedtime": "20:46",
+      "wake_time": "03:47",
+      "sleep_consistency_score": 0.34
+    },
+    "activity": {
+      "steps": 6539,
+      "exercise_minutes": 42,
+      "active_energy_kcal": 404
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 110,
+      "hrv_sdnn": 38.2,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.73
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-26",
+    "sleep": {
+      "duration_hours": 7.1,
+      "bedtime": "21:06",
+      "wake_time": "04:09",
+      "sleep_consistency_score": 0.34
+    },
+    "activity": {
+      "steps": 6699,
+      "exercise_minutes": 15,
+      "active_energy_kcal": 262
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 99,
+      "hrv_sdnn": 48.5,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.67
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-27",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "20:49",
+      "wake_time": "05:01",
+      "sleep_consistency_score": 0.41
+    },
+    "activity": {
+      "steps": 8227,
+      "exercise_minutes": 14,
+      "active_energy_kcal": 350
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 96,
+      "hrv_sdnn": 46.5,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.87
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-28",
+    "sleep": {
+      "duration_hours": 7.0,
+      "bedtime": "21:41",
+      "wake_time": "04:40",
+      "sleep_consistency_score": 0.45
+    },
+    "activity": {
+      "steps": 11072,
+      "exercise_minutes": 42,
+      "active_energy_kcal": 527
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 98,
+      "hrv_sdnn": 48.7,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.69
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-29",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "21:10",
+      "wake_time": "04:57",
+      "sleep_consistency_score": 0.55
+    },
+    "activity": {
+      "steps": 7655,
+      "exercise_minutes": 30,
+      "active_energy_kcal": 354
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 100,
+      "hrv_sdnn": 43.4,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.54
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-30",
+    "sleep": {
+      "duration_hours": 7.5,
+      "bedtime": "21:03",
+      "wake_time": "04:31",
+      "sleep_consistency_score": 0.56
+    },
+    "activity": {
+      "steps": 5982,
+      "exercise_minutes": 5,
+      "active_energy_kcal": 217
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 104,
+      "hrv_sdnn": 50.8,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.65
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-05-31",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "20:56",
+      "wake_time": "04:45",
+      "sleep_consistency_score": 0.68
+    },
+    "activity": {
+      "steps": 5422,
+      "exercise_minutes": 32,
+      "active_energy_kcal": 305
+    },
+    "heart": {
+      "resting_hr": 86,
+      "avg_hr": 108,
+      "hrv_sdnn": 48.3,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.76
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-01",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "21:20",
+      "wake_time": "04:53",
+      "sleep_consistency_score": 0.74
+    },
+    "activity": {
+      "steps": 8471,
+      "exercise_minutes": 27,
+      "active_energy_kcal": 408
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 113,
+      "hrv_sdnn": 40.0,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.82
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-02",
+    "sleep": {
+      "duration_hours": 7.1,
+      "bedtime": "21:17",
+      "wake_time": "04:25",
+      "sleep_consistency_score": 0.76
+    },
+    "activity": {
+      "steps": 6171,
+      "exercise_minutes": 25,
+      "active_energy_kcal": 318
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 102,
+      "hrv_sdnn": 40.9,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.63
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-03",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "21:11",
+      "wake_time": "05:22",
+      "sleep_consistency_score": 0.73
+    },
+    "activity": {
+      "steps": 4271,
+      "exercise_minutes": 44,
+      "active_energy_kcal": 328
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 95,
+      "hrv_sdnn": 32.9,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.68
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-04",
+    "sleep": {
+      "duration_hours": 7.9,
+      "bedtime": "20:57",
+      "wake_time": "04:53",
+      "sleep_consistency_score": 0.76
+    },
+    "activity": {
+      "steps": 10303,
+      "exercise_minutes": 26,
+      "active_energy_kcal": 450
+    },
+    "heart": {
+      "resting_hr": 88,
+      "avg_hr": 106,
+      "hrv_sdnn": 55.3,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.77
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-05",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "21:29",
+      "wake_time": "05:28",
+      "sleep_consistency_score": 0.73
+    },
+    "activity": {
+      "steps": 6962,
+      "exercise_minutes": 54,
+      "active_energy_kcal": 448
+    },
+    "heart": {
+      "resting_hr": 87,
+      "avg_hr": 106,
+      "hrv_sdnn": 37.3,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.71
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-06",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "20:51",
+      "wake_time": "04:53",
+      "sleep_consistency_score": 0.72
+    },
+    "activity": {
+      "steps": 9033,
+      "exercise_minutes": 53,
+      "active_energy_kcal": 497
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 106,
+      "hrv_sdnn": 46.5,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.74
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-07",
+    "sleep": {
+      "duration_hours": 7.9,
+      "bedtime": "21:37",
+      "wake_time": "05:31",
+      "sleep_consistency_score": 0.72
+    },
+    "activity": {
+      "steps": 4207,
+      "exercise_minutes": 31,
+      "active_energy_kcal": 241
+    },
+    "heart": {
+      "resting_hr": 88,
+      "avg_hr": 110,
+      "hrv_sdnn": 36.7,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.78
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-08",
+    "sleep": {
+      "duration_hours": 7.1,
+      "bedtime": "21:04",
+      "wake_time": "04:08",
+      "sleep_consistency_score": 0.55
+    },
+    "activity": {
+      "steps": 8974,
+      "exercise_minutes": 11,
+      "active_energy_kcal": 340
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 101,
+      "hrv_sdnn": 44.7,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.57
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-09",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "22:15",
+      "wake_time": "06:04",
+      "sleep_consistency_score": 0.51
+    },
+    "activity": {
+      "steps": 8908,
+      "exercise_minutes": 35,
+      "active_energy_kcal": 455
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 104,
+      "hrv_sdnn": 47.2,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.73
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-10",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "21:07",
+      "wake_time": "05:21",
+      "sleep_consistency_score": 0.47
+    },
+    "activity": {
+      "steps": 7901,
+      "exercise_minutes": 44,
+      "active_energy_kcal": 468
+    },
+    "heart": {
+      "resting_hr": 87,
+      "avg_hr": 107,
+      "hrv_sdnn": 40.3,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.7
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-11",
+    "sleep": {
+      "duration_hours": 6.3,
+      "bedtime": "21:12",
+      "wake_time": "03:29",
+      "sleep_consistency_score": 0.15
+    },
+    "activity": {
+      "steps": 10849,
+      "exercise_minutes": 44,
+      "active_energy_kcal": 531
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 99,
+      "hrv_sdnn": 44.3,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.69
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-12",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "20:07",
+      "wake_time": "04:04",
+      "sleep_consistency_score": 0.35
+    },
+    "activity": {
+      "steps": 6772,
+      "exercise_minutes": 57,
+      "active_energy_kcal": 427
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 96,
+      "hrv_sdnn": 41.0,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.71
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-13",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "21:35",
+      "wake_time": "05:10",
+      "sleep_consistency_score": 0.32
+    },
+    "activity": {
+      "steps": 8953,
+      "exercise_minutes": 33,
+      "active_energy_kcal": 406
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 96,
+      "hrv_sdnn": 44.5,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.75
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-14",
+    "sleep": {
+      "duration_hours": 7.8,
+      "bedtime": "21:36",
+      "wake_time": "05:26",
+      "sleep_consistency_score": 0.35
+    },
+    "activity": {
+      "steps": 8139,
+      "exercise_minutes": 29,
+      "active_energy_kcal": 369
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 105,
+      "hrv_sdnn": 37.2,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.66
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-15",
+    "sleep": {
+      "duration_hours": 7.4,
+      "bedtime": "20:49",
+      "wake_time": "04:13",
+      "sleep_consistency_score": 0.29
+    },
+    "activity": {
+      "steps": 8112,
+      "exercise_minutes": 25,
+      "active_energy_kcal": 382
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 101,
+      "hrv_sdnn": 45.1,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.76
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-16",
+    "sleep": {
+      "duration_hours": 7.4,
+      "bedtime": "20:28",
+      "wake_time": "03:51",
+      "sleep_consistency_score": 0.45
+    },
+    "activity": {
+      "steps": 7250,
+      "exercise_minutes": 43,
+      "active_energy_kcal": 386
+    },
+    "heart": {
+      "resting_hr": 86,
+      "avg_hr": 110,
+      "hrv_sdnn": 39.3,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.85
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-17",
+    "sleep": {
+      "duration_hours": 6.7,
+      "bedtime": "21:03",
+      "wake_time": "03:45",
+      "sleep_consistency_score": 0.36
+    },
+    "activity": {
+      "steps": 5504,
+      "exercise_minutes": 44,
+      "active_energy_kcal": 360
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 105,
+      "hrv_sdnn": 46.7,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.61
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-18",
+    "sleep": {
+      "duration_hours": 8.7,
+      "bedtime": "20:36",
+      "wake_time": "05:18",
+      "sleep_consistency_score": 0.48
+    },
+    "activity": {
+      "steps": 4900,
+      "exercise_minutes": 32,
+      "active_energy_kcal": 310
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 108,
+      "hrv_sdnn": 39.5,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.88
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-19",
+    "sleep": {
+      "duration_hours": 7.2,
+      "bedtime": "20:32",
+      "wake_time": "03:42",
+      "sleep_consistency_score": 0.48
+    },
+    "activity": {
+      "steps": 6500,
+      "exercise_minutes": 50,
+      "active_energy_kcal": 413
+    },
+    "heart": {
+      "resting_hr": 83,
+      "avg_hr": 103,
+      "hrv_sdnn": 33.4,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.72
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-20",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "20:53",
+      "wake_time": "05:07",
+      "sleep_consistency_score": 0.52
+    },
+    "activity": {
+      "steps": 8392,
+      "exercise_minutes": 34,
+      "active_energy_kcal": 417
+    },
+    "heart": {
+      "resting_hr": 85,
+      "avg_hr": 110,
+      "hrv_sdnn": 37.5,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.76
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-21",
+    "sleep": {
+      "duration_hours": 7.2,
+      "bedtime": "20:58",
+      "wake_time": "04:12",
+      "sleep_consistency_score": 0.52
+    },
+    "activity": {
+      "steps": 8559,
+      "exercise_minutes": 14,
+      "active_energy_kcal": 350
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 105,
+      "hrv_sdnn": 38.5,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.65
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-22",
+    "sleep": {
+      "duration_hours": 8.0,
+      "bedtime": "21:25",
+      "wake_time": "05:22",
+      "sleep_consistency_score": 0.58
+    },
+    "activity": {
+      "steps": 6608,
+      "exercise_minutes": 32,
+      "active_energy_kcal": 329
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 101,
+      "hrv_sdnn": 40.8,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.68
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-23",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "20:58",
+      "wake_time": "05:08",
+      "sleep_consistency_score": 0.55
+    },
+    "activity": {
+      "steps": 3698,
+      "exercise_minutes": 41,
+      "active_energy_kcal": 288
+    },
+    "heart": {
+      "resting_hr": 86,
+      "avg_hr": 108,
+      "hrv_sdnn": 46.8,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.85
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-24",
+    "sleep": {
+      "duration_hours": 7.9,
+      "bedtime": "21:02",
+      "wake_time": "04:54",
+      "sleep_consistency_score": 0.58
+    },
+    "activity": {
+      "steps": 8054,
+      "exercise_minutes": 31,
+      "active_energy_kcal": 384
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 103,
+      "hrv_sdnn": 39.5,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.74
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-25",
+    "sleep": {
+      "duration_hours": 7.5,
+      "bedtime": "21:09",
+      "wake_time": "04:39",
+      "sleep_consistency_score": 0.54
+    },
+    "activity": {
+      "steps": 6040,
+      "exercise_minutes": 31,
+      "active_energy_kcal": 334
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 102,
+      "hrv_sdnn": 38.6,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.48
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-26",
+    "sleep": {
+      "duration_hours": 8.3,
+      "bedtime": "21:57",
+      "wake_time": "06:15",
+      "sleep_consistency_score": 0.44
+    },
+    "activity": {
+      "steps": 10353,
+      "exercise_minutes": 26,
+      "active_energy_kcal": 464
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 103,
+      "hrv_sdnn": 48.0,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.66
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-27",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "21:08",
+      "wake_time": "05:17",
+      "sleep_consistency_score": 0.45
+    },
+    "activity": {
+      "steps": 9672,
+      "exercise_minutes": 49,
+      "active_energy_kcal": 534
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 109,
+      "hrv_sdnn": 41.2,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.63
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-28",
+    "sleep": {
+      "duration_hours": 7.7,
+      "bedtime": "21:16",
+      "wake_time": "04:56",
+      "sleep_consistency_score": 0.57
+    },
+    "activity": {
+      "steps": 5975,
+      "exercise_minutes": 44,
+      "active_energy_kcal": 385
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 103,
+      "hrv_sdnn": 42.7,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.74
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-29",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "21:08",
+      "wake_time": "04:44",
+      "sleep_consistency_score": 0.56
+    },
+    "activity": {
+      "steps": 5740,
+      "exercise_minutes": 44,
+      "active_energy_kcal": 365
+    },
+    "heart": {
+      "resting_hr": 84,
+      "avg_hr": 102,
+      "hrv_sdnn": 39.3,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.55
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_004",
+    "date": "2026-06-30",
+    "sleep": {
+      "duration_hours": 7.6,
+      "bedtime": "20:50",
+      "wake_time": "04:24",
+      "sleep_consistency_score": 0.5
+    },
+    "activity": {
+      "steps": 6237,
+      "exercise_minutes": 24,
+      "active_energy_kcal": 310
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 112,
+      "hrv_sdnn": 31.9,
+      "elevated_hr_periods": 4
+    },
+    "routine": {
+      "routine_consistency_score": 0.77
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-02",
+    "sleep": {
+      "duration_hours": 9.3,
+      "bedtime": "20:47",
+      "wake_time": "06:07",
+      "sleep_consistency_score": 0.83
+    },
+    "activity": {
+      "steps": 7925,
+      "exercise_minutes": 24,
+      "active_energy_kcal": 345
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 98,
+      "hrv_sdnn": 48.9,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.88
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-03",
+    "sleep": {
+      "duration_hours": 9.4,
+      "bedtime": "20:53",
+      "wake_time": "06:15",
+      "sleep_consistency_score": 0.83
+    },
+    "activity": {
+      "steps": 9084,
+      "exercise_minutes": 46,
+      "active_energy_kcal": 483
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 94,
+      "hrv_sdnn": 53.4,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.86
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-04",
+    "sleep": {
+      "duration_hours": 9.4,
+      "bedtime": "20:40",
+      "wake_time": "06:04",
+      "sleep_consistency_score": 0.9
+    },
+    "activity": {
+      "steps": 7765,
+      "exercise_minutes": 39,
+      "active_energy_kcal": 410
+    },
+    "heart": {
+      "resting_hr": 75,
+      "avg_hr": 88,
+      "hrv_sdnn": 53.3,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.91
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-05",
+    "sleep": {
+      "duration_hours": 8.9,
+      "bedtime": "20:24",
+      "wake_time": "05:18",
+      "sleep_consistency_score": 0.75
+    },
+    "activity": {
+      "steps": 7337,
+      "exercise_minutes": 47,
+      "active_energy_kcal": 439
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 98,
+      "hrv_sdnn": 48.6,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.93
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-06",
+    "sleep": {
+      "duration_hours": 9.0,
+      "bedtime": "20:53",
+      "wake_time": "05:50",
+      "sleep_consistency_score": 0.76
+    },
+    "activity": {
+      "steps": 8741,
+      "exercise_minutes": 54,
+      "active_energy_kcal": 521
+    },
+    "heart": {
+      "resting_hr": 75,
+      "avg_hr": 91,
+      "hrv_sdnn": 51.3,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.89
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-07",
+    "sleep": {
+      "duration_hours": 9.5,
+      "bedtime": "20:36",
+      "wake_time": "06:07",
+      "sleep_consistency_score": 0.7
+    },
+    "activity": {
+      "steps": 7992,
+      "exercise_minutes": 45,
+      "active_energy_kcal": 410
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 96,
+      "hrv_sdnn": 49.6,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.92
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-08",
+    "sleep": {
+      "duration_hours": 9.4,
+      "bedtime": "20:47",
+      "wake_time": "06:11",
+      "sleep_consistency_score": 0.71
+    },
+    "activity": {
+      "steps": 6840,
+      "exercise_minutes": 44,
+      "active_energy_kcal": 411
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 102,
+      "hrv_sdnn": 56.7,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.92
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-09",
+    "sleep": {
+      "duration_hours": 8.7,
+      "bedtime": "20:46",
+      "wake_time": "05:26",
+      "sleep_consistency_score": 0.72
+    },
+    "activity": {
+      "steps": 7104,
+      "exercise_minutes": 36,
+      "active_energy_kcal": 386
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 97,
+      "hrv_sdnn": 50.1,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.9
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-10",
+    "sleep": {
+      "duration_hours": 9.0,
+      "bedtime": "20:29",
+      "wake_time": "05:28",
+      "sleep_consistency_score": 0.78
+    },
+    "activity": {
+      "steps": 7714,
+      "exercise_minutes": 36,
+      "active_energy_kcal": 410
+    },
+    "heart": {
+      "resting_hr": 76,
+      "avg_hr": 96,
+      "hrv_sdnn": 57.9,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.83
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-11",
+    "sleep": {
+      "duration_hours": 9.2,
+      "bedtime": "20:33",
+      "wake_time": "05:46",
+      "sleep_consistency_score": 0.75
+    },
+    "activity": {
+      "steps": 6066,
+      "exercise_minutes": 38,
+      "active_energy_kcal": 361
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 98,
+      "hrv_sdnn": 51.9,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.92
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-12",
+    "sleep": {
+      "duration_hours": 8.8,
+      "bedtime": "20:50",
+      "wake_time": "05:39",
+      "sleep_consistency_score": 0.79
+    },
+    "activity": {
+      "steps": 6460,
+      "exercise_minutes": 35,
+      "active_energy_kcal": 366
+    },
+    "heart": {
+      "resting_hr": 73,
+      "avg_hr": 92,
+      "hrv_sdnn": 53.3,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.91
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-13",
+    "sleep": {
+      "duration_hours": 8.7,
+      "bedtime": "20:38",
+      "wake_time": "05:21",
+      "sleep_consistency_score": 0.76
+    },
+    "activity": {
+      "steps": 6657,
+      "exercise_minutes": 56,
+      "active_energy_kcal": 430
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 99,
+      "hrv_sdnn": 43.2,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.86
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-14",
+    "sleep": {
+      "duration_hours": 9.4,
+      "bedtime": "20:55",
+      "wake_time": "06:18",
+      "sleep_consistency_score": 0.71
+    },
+    "activity": {
+      "steps": 9899,
+      "exercise_minutes": 24,
+      "active_energy_kcal": 429
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 103,
+      "hrv_sdnn": 52.9,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.9
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-15",
+    "sleep": {
+      "duration_hours": 9.1,
+      "bedtime": "20:30",
+      "wake_time": "05:36",
+      "sleep_consistency_score": 0.75
+    },
+    "activity": {
+      "steps": 8566,
+      "exercise_minutes": 56,
+      "active_energy_kcal": 531
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 92,
+      "hrv_sdnn": 55.3,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.9
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-16",
+    "sleep": {
+      "duration_hours": 9.3,
+      "bedtime": "21:21",
+      "wake_time": "06:39",
+      "sleep_consistency_score": 0.64
+    },
+    "activity": {
+      "steps": 6635,
+      "exercise_minutes": 46,
+      "active_energy_kcal": 396
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 106,
+      "hrv_sdnn": 45.9,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.89
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-17",
+    "sleep": {
+      "duration_hours": 9.2,
+      "bedtime": "21:00",
+      "wake_time": "06:11",
+      "sleep_consistency_score": 0.65
+    },
+    "activity": {
+      "steps": 7993,
+      "exercise_minutes": 35,
+      "active_energy_kcal": 390
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 98,
+      "hrv_sdnn": 50.3,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.97
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-18",
+    "sleep": {
+      "duration_hours": 8.7,
+      "bedtime": "20:56",
+      "wake_time": "05:38",
+      "sleep_consistency_score": 0.64
+    },
+    "activity": {
+      "steps": 7171,
+      "exercise_minutes": 50,
+      "active_energy_kcal": 432
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 98,
+      "hrv_sdnn": 56.4,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.85
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-19",
+    "sleep": {
+      "duration_hours": 9.0,
+      "bedtime": "21:08",
+      "wake_time": "06:09",
+      "sleep_consistency_score": 0.67
+    },
+    "activity": {
+      "steps": 7418,
+      "exercise_minutes": 34,
+      "active_energy_kcal": 402
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 96,
+      "hrv_sdnn": 54.5,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.84
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-20",
+    "sleep": {
+      "duration_hours": 9.1,
+      "bedtime": "21:11",
+      "wake_time": "06:14",
+      "sleep_consistency_score": 0.73
+    },
+    "activity": {
+      "steps": 7561,
+      "exercise_minutes": 45,
+      "active_energy_kcal": 434
+    },
+    "heart": {
+      "resting_hr": 75,
+      "avg_hr": 91,
+      "hrv_sdnn": 57.0,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.89
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-21",
+    "sleep": {
+      "duration_hours": 8.7,
+      "bedtime": "20:50",
+      "wake_time": "05:32",
+      "sleep_consistency_score": 0.68
+    },
+    "activity": {
+      "steps": 6874,
+      "exercise_minutes": 67,
+      "active_energy_kcal": 503
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 93,
+      "hrv_sdnn": 45.0,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.93
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-22",
+    "sleep": {
+      "duration_hours": 9.6,
+      "bedtime": "20:33",
+      "wake_time": "06:09",
+      "sleep_consistency_score": 0.65
+    },
+    "activity": {
+      "steps": 8441,
+      "exercise_minutes": 29,
+      "active_energy_kcal": 386
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 94,
+      "hrv_sdnn": 57.0,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.88
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-23",
+    "sleep": {
+      "duration_hours": 9.0,
+      "bedtime": "20:46",
+      "wake_time": "05:48",
+      "sleep_consistency_score": 0.82
+    },
+    "activity": {
+      "steps": 8849,
+      "exercise_minutes": 44,
+      "active_energy_kcal": 463
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 94,
+      "hrv_sdnn": 48.1,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.88
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-24",
+    "sleep": {
+      "duration_hours": 9.0,
+      "bedtime": "20:33",
+      "wake_time": "05:35",
+      "sleep_consistency_score": 0.82
+    },
+    "activity": {
+      "steps": 6911,
+      "exercise_minutes": 34,
+      "active_energy_kcal": 349
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 92,
+      "hrv_sdnn": 50.7,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.92
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-25",
+    "sleep": {
+      "duration_hours": 8.3,
+      "bedtime": "20:50",
+      "wake_time": "05:05",
+      "sleep_consistency_score": 0.62
+    },
+    "activity": {
+      "steps": 8229,
+      "exercise_minutes": 48,
+      "active_energy_kcal": 441
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 98,
+      "hrv_sdnn": 51.4,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.88
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-26",
+    "sleep": {
+      "duration_hours": 9.4,
+      "bedtime": "20:43",
+      "wake_time": "06:09",
+      "sleep_consistency_score": 0.66
+    },
+    "activity": {
+      "steps": 7139,
+      "exercise_minutes": 44,
+      "active_energy_kcal": 429
+    },
+    "heart": {
+      "resting_hr": 82,
+      "avg_hr": 98,
+      "hrv_sdnn": 44.2,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.85
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-27",
+    "sleep": {
+      "duration_hours": 9.2,
+      "bedtime": "20:20",
+      "wake_time": "05:33",
+      "sleep_consistency_score": 0.71
+    },
+    "activity": {
+      "steps": 9029,
+      "exercise_minutes": 44,
+      "active_energy_kcal": 480
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 97,
+      "hrv_sdnn": 46.7,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.99
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-28",
+    "sleep": {
+      "duration_hours": 8.9,
+      "bedtime": "20:40",
+      "wake_time": "05:32",
+      "sleep_consistency_score": 0.72
+    },
+    "activity": {
+      "steps": 7478,
+      "exercise_minutes": 64,
+      "active_energy_kcal": 517
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 94,
+      "hrv_sdnn": 52.6,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.9
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-29",
+    "sleep": {
+      "duration_hours": 9.6,
+      "bedtime": "20:34",
+      "wake_time": "06:12",
+      "sleep_consistency_score": 0.64
+    },
+    "activity": {
+      "steps": 9506,
+      "exercise_minutes": 45,
+      "active_energy_kcal": 463
+    },
+    "heart": {
+      "resting_hr": 74,
+      "avg_hr": 95,
+      "hrv_sdnn": 49.9,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.9
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-30",
+    "sleep": {
+      "duration_hours": 8.8,
+      "bedtime": "20:22",
+      "wake_time": "05:07",
+      "sleep_consistency_score": 0.69
+    },
+    "activity": {
+      "steps": 6987,
+      "exercise_minutes": 38,
+      "active_energy_kcal": 367
+    },
+    "heart": {
+      "resting_hr": 75,
+      "avg_hr": 101,
+      "hrv_sdnn": 45.2,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.97
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-05-31",
+    "sleep": {
+      "duration_hours": 9.2,
+      "bedtime": "20:36",
+      "wake_time": "05:49",
+      "sleep_consistency_score": 0.69
+    },
+    "activity": {
+      "steps": 7880,
+      "exercise_minutes": 27,
+      "active_energy_kcal": 367
+    },
+    "heart": {
+      "resting_hr": 76,
+      "avg_hr": 101,
+      "hrv_sdnn": 53.5,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.88
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-01",
+    "sleep": {
+      "duration_hours": 8.9,
+      "bedtime": "20:48",
+      "wake_time": "05:42",
+      "sleep_consistency_score": 0.72
+    },
+    "activity": {
+      "steps": 8839,
+      "exercise_minutes": 17,
+      "active_energy_kcal": 381
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 102,
+      "hrv_sdnn": 51.5,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.93
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-02",
+    "sleep": {
+      "duration_hours": 8.9,
+      "bedtime": "20:38",
+      "wake_time": "05:31",
+      "sleep_consistency_score": 0.71
+    },
+    "activity": {
+      "steps": 8409,
+      "exercise_minutes": 23,
+      "active_energy_kcal": 360
+    },
+    "heart": {
+      "resting_hr": 76,
+      "avg_hr": 93,
+      "hrv_sdnn": 48.9,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.9
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-03",
+    "sleep": {
+      "duration_hours": 9.1,
+      "bedtime": "20:53",
+      "wake_time": "06:01",
+      "sleep_consistency_score": 0.71
+    },
+    "activity": {
+      "steps": 7876,
+      "exercise_minutes": 31,
+      "active_energy_kcal": 384
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 94,
+      "hrv_sdnn": 40.5,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.89
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-04",
+    "sleep": {
+      "duration_hours": 8.3,
+      "bedtime": "20:31",
+      "wake_time": "04:49",
+      "sleep_consistency_score": 0.57
+    },
+    "activity": {
+      "steps": 8960,
+      "exercise_minutes": 49,
+      "active_energy_kcal": 495
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 96,
+      "hrv_sdnn": 47.5,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.88
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-05",
+    "sleep": {
+      "duration_hours": 9.1,
+      "bedtime": "20:42",
+      "wake_time": "05:45",
+      "sleep_consistency_score": 0.69
+    },
+    "activity": {
+      "steps": 8541,
+      "exercise_minutes": 54,
+      "active_energy_kcal": 523
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 97,
+      "hrv_sdnn": 56.7,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.89
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-06",
+    "sleep": {
+      "duration_hours": 9.3,
+      "bedtime": "20:48",
+      "wake_time": "06:08",
+      "sleep_consistency_score": 0.63
+    },
+    "activity": {
+      "steps": 10745,
+      "exercise_minutes": 49,
+      "active_energy_kcal": 551
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 98,
+      "hrv_sdnn": 53.0,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.87
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-07",
+    "sleep": {
+      "duration_hours": 9.1,
+      "bedtime": "20:50",
+      "wake_time": "05:54",
+      "sleep_consistency_score": 0.66
+    },
+    "activity": {
+      "steps": 7296,
+      "exercise_minutes": 55,
+      "active_energy_kcal": 457
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 98,
+      "hrv_sdnn": 47.2,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.82
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-08",
+    "sleep": {
+      "duration_hours": 8.2,
+      "bedtime": "20:39",
+      "wake_time": "04:52",
+      "sleep_consistency_score": 0.57
+    },
+    "activity": {
+      "steps": 7593,
+      "exercise_minutes": 50,
+      "active_energy_kcal": 470
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 105,
+      "hrv_sdnn": 55.8,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.92
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-09",
+    "sleep": {
+      "duration_hours": 8.9,
+      "bedtime": "20:30",
+      "wake_time": "05:22",
+      "sleep_consistency_score": 0.65
+    },
+    "activity": {
+      "steps": 8410,
+      "exercise_minutes": 59,
+      "active_energy_kcal": 517
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 101,
+      "hrv_sdnn": 54.3,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.88
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-10",
+    "sleep": {
+      "duration_hours": 8.8,
+      "bedtime": "20:19",
+      "wake_time": "05:07",
+      "sleep_consistency_score": 0.65
+    },
+    "activity": {
+      "steps": 7064,
+      "exercise_minutes": 42,
+      "active_energy_kcal": 444
+    },
+    "heart": {
+      "resting_hr": 76,
+      "avg_hr": 97,
+      "hrv_sdnn": 51.2,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.9
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-11",
+    "sleep": {
+      "duration_hours": 9.4,
+      "bedtime": "20:46",
+      "wake_time": "06:08",
+      "sleep_consistency_score": 0.64
+    },
+    "activity": {
+      "steps": 7344,
+      "exercise_minutes": 48,
+      "active_energy_kcal": 424
+    },
+    "heart": {
+      "resting_hr": 74,
+      "avg_hr": 94,
+      "hrv_sdnn": 46.9,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.93
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-12",
+    "sleep": {
+      "duration_hours": 9.3,
+      "bedtime": "20:39",
+      "wake_time": "05:54",
+      "sleep_consistency_score": 0.65
+    },
+    "activity": {
+      "steps": 6694,
+      "exercise_minutes": 24,
+      "active_energy_kcal": 332
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 95,
+      "hrv_sdnn": 50.3,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.87
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-13",
+    "sleep": {
+      "duration_hours": 8.3,
+      "bedtime": "21:08",
+      "wake_time": "05:26",
+      "sleep_consistency_score": 0.6
+    },
+    "activity": {
+      "steps": 7365,
+      "exercise_minutes": 45,
+      "active_energy_kcal": 419
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 96,
+      "hrv_sdnn": 54.3,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.91
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-14",
+    "sleep": {
+      "duration_hours": 9.5,
+      "bedtime": "20:55",
+      "wake_time": "06:26",
+      "sleep_consistency_score": 0.54
+    },
+    "activity": {
+      "steps": 7366,
+      "exercise_minutes": 49,
+      "active_energy_kcal": 439
+    },
+    "heart": {
+      "resting_hr": 75,
+      "avg_hr": 91,
+      "hrv_sdnn": 50.3,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.96
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-15",
+    "sleep": {
+      "duration_hours": 9.2,
+      "bedtime": "20:58",
+      "wake_time": "06:11",
+      "sleep_consistency_score": 0.64
+    },
+    "activity": {
+      "steps": 6521,
+      "exercise_minutes": 28,
+      "active_energy_kcal": 308
+    },
+    "heart": {
+      "resting_hr": 71,
+      "avg_hr": 87,
+      "hrv_sdnn": 48.4,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.87
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-16",
+    "sleep": {
+      "duration_hours": 8.6,
+      "bedtime": "20:51",
+      "wake_time": "05:29",
+      "sleep_consistency_score": 0.63
+    },
+    "activity": {
+      "steps": 10137,
+      "exercise_minutes": 30,
+      "active_energy_kcal": 437
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 94,
+      "hrv_sdnn": 42.5,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.83
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-17",
+    "sleep": {
+      "duration_hours": 8.9,
+      "bedtime": "20:36",
+      "wake_time": "05:28",
+      "sleep_consistency_score": 0.73
+    },
+    "activity": {
+      "steps": 7552,
+      "exercise_minutes": 44,
+      "active_energy_kcal": 432
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 96,
+      "hrv_sdnn": 43.2,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.86
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-18",
+    "sleep": {
+      "duration_hours": 9.5,
+      "bedtime": "20:33",
+      "wake_time": "06:01",
+      "sleep_consistency_score": 0.69
+    },
+    "activity": {
+      "steps": 8567,
+      "exercise_minutes": 61,
+      "active_energy_kcal": 522
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 104,
+      "hrv_sdnn": 35.4,
+      "elevated_hr_periods": 3
+    },
+    "routine": {
+      "routine_consistency_score": 0.93
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-19",
+    "sleep": {
+      "duration_hours": 8.5,
+      "bedtime": "20:52",
+      "wake_time": "05:24",
+      "sleep_consistency_score": 0.68
+    },
+    "activity": {
+      "steps": 9435,
+      "exercise_minutes": 54,
+      "active_energy_kcal": 526
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 100,
+      "hrv_sdnn": 44.9,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.91
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-20",
+    "sleep": {
+      "duration_hours": 9.1,
+      "bedtime": "20:39",
+      "wake_time": "05:47",
+      "sleep_consistency_score": 0.72
+    },
+    "activity": {
+      "steps": 8332,
+      "exercise_minutes": 36,
+      "active_energy_kcal": 416
+    },
+    "heart": {
+      "resting_hr": 81,
+      "avg_hr": 93,
+      "hrv_sdnn": 52.7,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.82
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-21",
+    "sleep": {
+      "duration_hours": 9.3,
+      "bedtime": "20:47",
+      "wake_time": "06:07",
+      "sleep_consistency_score": 0.76
+    },
+    "activity": {
+      "steps": 8521,
+      "exercise_minutes": 41,
+      "active_energy_kcal": 429
+    },
+    "heart": {
+      "resting_hr": 74,
+      "avg_hr": 92,
+      "hrv_sdnn": 47.8,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.94
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-22",
+    "sleep": {
+      "duration_hours": 9.6,
+      "bedtime": "20:48",
+      "wake_time": "06:26",
+      "sleep_consistency_score": 0.66
+    },
+    "activity": {
+      "steps": 7870,
+      "exercise_minutes": 49,
+      "active_energy_kcal": 458
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 95,
+      "hrv_sdnn": 52.5,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.96
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-23",
+    "sleep": {
+      "duration_hours": 9.1,
+      "bedtime": "20:31",
+      "wake_time": "05:35",
+      "sleep_consistency_score": 0.73
+    },
+    "activity": {
+      "steps": 7213,
+      "exercise_minutes": 50,
+      "active_energy_kcal": 454
+    },
+    "heart": {
+      "resting_hr": 75,
+      "avg_hr": 91,
+      "hrv_sdnn": 51.6,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.9
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-24",
+    "sleep": {
+      "duration_hours": 9.0,
+      "bedtime": "21:09",
+      "wake_time": "06:10",
+      "sleep_consistency_score": 0.74
+    },
+    "activity": {
+      "steps": 6880,
+      "exercise_minutes": 42,
+      "active_energy_kcal": 406
+    },
+    "heart": {
+      "resting_hr": 80,
+      "avg_hr": 101,
+      "hrv_sdnn": 46.0,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.86
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-25",
+    "sleep": {
+      "duration_hours": 9.0,
+      "bedtime": "21:02",
+      "wake_time": "06:04",
+      "sleep_consistency_score": 0.74
+    },
+    "activity": {
+      "steps": 8445,
+      "exercise_minutes": 42,
+      "active_energy_kcal": 457
+    },
+    "heart": {
+      "resting_hr": 76,
+      "avg_hr": 94,
+      "hrv_sdnn": 41.6,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.91
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-26",
+    "sleep": {
+      "duration_hours": 9.0,
+      "bedtime": "21:11",
+      "wake_time": "06:08",
+      "sleep_consistency_score": 0.78
+    },
+    "activity": {
+      "steps": 7031,
+      "exercise_minutes": 36,
+      "active_energy_kcal": 363
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 92,
+      "hrv_sdnn": 53.8,
+      "elevated_hr_periods": 0
+    },
+    "routine": {
+      "routine_consistency_score": 0.86
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-27",
+    "sleep": {
+      "duration_hours": 8.7,
+      "bedtime": "20:55",
+      "wake_time": "05:36",
+      "sleep_consistency_score": 0.75
+    },
+    "activity": {
+      "steps": 6823,
+      "exercise_minutes": 34,
+      "active_energy_kcal": 366
+    },
+    "heart": {
+      "resting_hr": 74,
+      "avg_hr": 95,
+      "hrv_sdnn": 57.5,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.97
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-28",
+    "sleep": {
+      "duration_hours": 9.0,
+      "bedtime": "20:34",
+      "wake_time": "05:32",
+      "sleep_consistency_score": 0.77
+    },
+    "activity": {
+      "steps": 9713,
+      "exercise_minutes": 35,
+      "active_energy_kcal": 430
+    },
+    "heart": {
+      "resting_hr": 79,
+      "avg_hr": 100,
+      "hrv_sdnn": 47.7,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.93
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-29",
+    "sleep": {
+      "duration_hours": 9.4,
+      "bedtime": "20:25",
+      "wake_time": "05:47",
+      "sleep_consistency_score": 0.8
+    },
+    "activity": {
+      "steps": 8106,
+      "exercise_minutes": 57,
+      "active_energy_kcal": 503
+    },
+    "heart": {
+      "resting_hr": 77,
+      "avg_hr": 99,
+      "hrv_sdnn": 54.6,
+      "elevated_hr_periods": 1
+    },
+    "routine": {
+      "routine_consistency_score": 0.91
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  },
+  {
+    "student_id": "demo_student_005",
+    "date": "2026-06-30",
+    "sleep": {
+      "duration_hours": 9.2,
+      "bedtime": "20:28",
+      "wake_time": "05:37",
+      "sleep_consistency_score": 0.82
+    },
+    "activity": {
+      "steps": 7835,
+      "exercise_minutes": 46,
+      "active_energy_kcal": 425
+    },
+    "heart": {
+      "resting_hr": 78,
+      "avg_hr": 99,
+      "hrv_sdnn": 50.5,
+      "elevated_hr_periods": 2
+    },
+    "routine": {
+      "routine_consistency_score": 0.87
+    },
+    "metadata": {
+      "source": "MockHealthDataGenerator",
+      "consent_verified": true
+    }
+  }
+]

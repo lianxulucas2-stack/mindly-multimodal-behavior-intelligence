@@ -1,0 +1,11 @@
+# Optional real-model providers. NOT required for mock mode.
+#
+#   MINDLY_STT_PROVIDER=whisper      -> openai-whisper
+#   MINDLY_LLM_PROVIDER=anthropic    -> anthropic
+#   MINDLY_POSE_PROVIDER=mediapipe   -> mediapipe + opencv-python
+#   MINDLY_HANDS_PROVIDER=mediapipe  -> mediapipe + opencv-python
+
+anthropic>=0.69.0
+openai-whisper>=20240930
+mediapipe>=0.10.18
+opencv-python>=4.10.0.84

@@ -1,0 +1,5752 @@
+[
+  {
+    "session_id": "sess_001_2026-05-04",
+    "student_id": "demo_student_001",
+    "date": "2026-05-04",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "off-task movement",
+        "start_min": 0.0,
+        "end_min": 9.0
+      },
+      {
+        "label": "transition",
+        "start_min": 9.0,
+        "end_min": 12.5
+      },
+      {
+        "label": "transition",
+        "start_min": 12.5,
+        "end_min": 18.8
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 18.8,
+        "end_min": 26.4
+      },
+      {
+        "label": "playing",
+        "start_min": 26.4,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.42,
+    "face_detected_ratio": 0.84,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.5,
+      "fine_motor_activity_ratio": 0.36,
+      "toward_partner_ratio": 0.72
+    }
+  },
+  {
+    "session_id": "sess_001_2026-05-06",
+    "student_id": "demo_student_001",
+    "date": "2026-05-06",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "writing",
+        "start_min": 0.0,
+        "end_min": 3.2
+      },
+      {
+        "label": "seated",
+        "start_min": 3.2,
+        "end_min": 11.9
+      },
+      {
+        "label": "seated",
+        "start_min": 11.9,
+        "end_min": 17.0
+      },
+      {
+        "label": "writing",
+        "start_min": 17.0,
+        "end_min": 23.9
+      },
+      {
+        "label": "walking",
+        "start_min": 23.9,
+        "end_min": 29.8
+      }
+    ],
+    "movement_intensity": 0.52,
+    "face_detected_ratio": 0.92,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.1,
+      "fine_motor_activity_ratio": 0.42,
+      "toward_partner_ratio": 0.32
+    }
+  },
+  {
+    "session_id": "sess_001_2026-05-08",
+    "student_id": "demo_student_001",
+    "date": "2026-05-08",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 4.1
+      },
+      {
+        "label": "playing",
+        "start_min": 4.1,
+        "end_min": 12.0
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 12.0,
+        "end_min": 16.0
+      },
+      {
+        "label": "playing",
+        "start_min": 16.0,
+        "end_min": 22.7
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 22.7,
+        "end_min": 27.9
+      },
+      {
+        "label": "playing",
+        "start_min": 27.9,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.64,
+    "face_detected_ratio": 0.65,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.5,
+      "fine_motor_activity_ratio": 0.4,
+      "toward_partner_ratio": 0.55
+    }
+  },
+  {
+    "session_id": "sess_001_2026-05-11",
+    "student_id": "demo_student_001",
+    "date": "2026-05-11",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "off-task movement",
+        "start_min": 0.0,
+        "end_min": 7.3
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 7.3,
+        "end_min": 11.6
+      },
+      {
+        "label": "walking",
+        "start_min": 11.6,
+        "end_min": 14.6
+      },
+      {
+        "label": "playing",
+        "start_min": 14.6,
+        "end_min": 19.7
+      },
+      {
+        "label": "walking",
+        "start_min": 19.7,
+        "end_min": 22.7
+      },
+      {
+        "label": "playing",
+        "start_min": 22.7,
+        "end_min": 26.7
+      },
+      {
+        "label": "walking",
+        "start_min": 26.7,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.67,
+    "face_detected_ratio": 0.81,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.5,
+      "fine_motor_activity_ratio": 0.4,
+      "toward_partner_ratio": 0.65
+    }
+  },
+  {
+    "session_id": "sess_001_2026-05-13",
+    "student_id": "demo_student_001",
+    "date": "2026-05-13",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 7.5
+      },
+      {
+        "label": "seated",
+        "start_min": 7.5,
+        "end_min": 15.7
+      },
+      {
+        "label": "transition",
+        "start_min": 15.7,
+        "end_min": 24.6
+      },
+      {
+        "label": "seated",
+        "start_min": 24.6,
+        "end_min": 27.6
+      },
+      {
+        "label": "seated",
+        "start_min": 27.6,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.58,
+    "face_detected_ratio": 0.81,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.2,
+      "fine_motor_activity_ratio": 0.29,
+      "toward_partner_ratio": 0.61
+    }
+  },
+  {
+    "session_id": "sess_001_2026-05-15",
+    "student_id": "demo_student_001",
+    "date": "2026-05-15",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 8.7
+      },
+      {
+        "label": "walking",
+        "start_min": 8.7,
+        "end_min": 14.2
+      },
+      {
+        "label": "walking",
+        "start_min": 14.2,
+        "end_min": 22.0
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 22.0,
+        "end_min": 27.0
+      },
+      {
+        "label": "walking",
+        "start_min": 27.0,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.62,
+    "face_detected_ratio": 0.62,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.3,
+      "fine_motor_activity_ratio": 0.28,
+      "toward_partner_ratio": 0.38
+    }
+  },
+  {
+    "session_id": "sess_001_2026-05-18",
+    "student_id": "demo_student_001",
+    "date": "2026-05-18",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 6.3
+      },
+      {
+        "label": "seated",
+        "start_min": 6.3,
+        "end_min": 14.1
+      },
+      {
+        "label": "playing",
+        "start_min": 14.1,
+        "end_min": 19.7
+      },
+      {
+        "label": "seated",
+        "start_min": 19.7,
+        "end_min": 27.4
+      },
+      {
+        "label": "writing",
+        "start_min": 27.4,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.56,
+    "face_detected_ratio": 0.79,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 0.9,
+      "fine_motor_activity_ratio": 0.31,
+      "toward_partner_ratio": 0.54
+    }
+  },
+  {
+    "session_id": "sess_001_2026-05-20",
+    "student_id": "demo_student_001",
+    "date": "2026-05-20",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 7.0
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 7.0,
+        "end_min": 14.9
+      },
+      {
+        "label": "writing",
+        "start_min": 14.9,
+        "end_min": 18.9
+      },
+      {
+        "label": "seated",
+        "start_min": 18.9,
+        "end_min": 26.2
+      },
+      {
+        "label": "writing",
+        "start_min": 26.2,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.49,
+    "face_detected_ratio": 0.81,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.7,
+      "fine_motor_activity_ratio": 0.48,
+      "toward_partner_ratio": 0.52
+    }
+  },
+  {
+    "session_id": "sess_001_2026-05-22",
+    "student_id": "demo_student_001",
+    "date": "2026-05-22",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "writing",
+        "start_min": 0.0,
+        "end_min": 6.4
+      },
+      {
+        "label": "walking",
+        "start_min": 6.4,
+        "end_min": 14.4
+      },
+      {
+        "label": "transition",
+        "start_min": 14.4,
+        "end_min": 20.0
+      },
+      {
+        "label": "walking",
+        "start_min": 20.0,
+        "end_min": 28.4
+      },
+      {
+        "label": "transition",
+        "start_min": 28.4,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.48,
+    "face_detected_ratio": 0.68,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.8,
+      "fine_motor_activity_ratio": 0.31,
+      "toward_partner_ratio": 0.52
+    }
+  },
+  {
+    "session_id": "sess_001_2026-05-25",
+    "student_id": "demo_student_001",
+    "date": "2026-05-25",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 6.1
+      },
+      {
+        "label": "writing",
+        "start_min": 6.1,
+        "end_min": 14.1
+      },
+      {
+        "label": "playing",
+        "start_min": 14.1,
+        "end_min": 23.0
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 23.0,
+        "end_min": 27.2
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 27.2,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.6,
+    "face_detected_ratio": 0.83,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.1,
+      "fine_motor_activity_ratio": 0.33,
+      "toward_partner_ratio": 0.57
+    }
+  },
+  {
+    "session_id": "sess_001_2026-05-27",
+    "student_id": "demo_student_001",
+    "date": "2026-05-27",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 4.0
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 4.0,
+        "end_min": 7.1
+      },
+      {
+        "label": "writing",
+        "start_min": 7.1,
+        "end_min": 15.4
+      },
+      {
+        "label": "playing",
+        "start_min": 15.4,
+        "end_min": 23.0
+      },
+      {
+        "label": "transition",
+        "start_min": 23.0,
+        "end_min": 28.1
+      },
+      {
+        "label": "walking",
+        "start_min": 28.1,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.62,
+    "face_detected_ratio": 0.75,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.3,
+      "fine_motor_activity_ratio": 0.6,
+      "toward_partner_ratio": 0.66
+    }
+  },
+  {
+    "session_id": "sess_001_2026-05-29",
+    "student_id": "demo_student_001",
+    "date": "2026-05-29",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 5.8
+      },
+      {
+        "label": "walking",
+        "start_min": 5.8,
+        "end_min": 9.6
+      },
+      {
+        "label": "walking",
+        "start_min": 9.6,
+        "end_min": 17.2
+      },
+      {
+        "label": "playing",
+        "start_min": 17.2,
+        "end_min": 25.5
+      },
+      {
+        "label": "transition",
+        "start_min": 25.5,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.63,
+    "face_detected_ratio": 0.78,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.3,
+      "fine_motor_activity_ratio": 0.62,
+      "toward_partner_ratio": 0.63
+    }
+  },
+  {
+    "session_id": "sess_001_2026-06-01",
+    "student_id": "demo_student_001",
+    "date": "2026-06-01",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 7.2
+      },
+      {
+        "label": "seated",
+        "start_min": 7.2,
+        "end_min": 12.0
+      },
+      {
+        "label": "walking",
+        "start_min": 12.0,
+        "end_min": 20.0
+      },
+      {
+        "label": "playing",
+        "start_min": 20.0,
+        "end_min": 26.0
+      },
+      {
+        "label": "seated",
+        "start_min": 26.0,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.51,
+    "face_detected_ratio": 0.74,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.6,
+      "fine_motor_activity_ratio": 0.41,
+      "toward_partner_ratio": 0.55
+    }
+  },
+  {
+    "session_id": "sess_001_2026-06-03",
+    "student_id": "demo_student_001",
+    "date": "2026-06-03",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "writing",
+        "start_min": 0.0,
+        "end_min": 4.5
+      },
+      {
+        "label": "seated",
+        "start_min": 4.5,
+        "end_min": 9.4
+      },
+      {
+        "label": "transition",
+        "start_min": 9.4,
+        "end_min": 12.4
+      },
+      {
+        "label": "writing",
+        "start_min": 12.4,
+        "end_min": 15.6
+      },
+      {
+        "label": "transition",
+        "start_min": 15.6,
+        "end_min": 23.4
+      },
+      {
+        "label": "transition",
+        "start_min": 23.4,
+        "end_min": 28.3
+      },
+      {
+        "label": "playing",
+        "start_min": 28.3,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.43,
+    "face_detected_ratio": 0.76,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.0,
+      "fine_motor_activity_ratio": 0.26,
+      "toward_partner_ratio": 0.73
+    }
+  },
+  {
+    "session_id": "sess_001_2026-06-05",
+    "student_id": "demo_student_001",
+    "date": "2026-06-05",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 4.0
+      },
+      {
+        "label": "transition",
+        "start_min": 4.0,
+        "end_min": 8.8
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 8.8,
+        "end_min": 13.4
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 13.4,
+        "end_min": 18.5
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 18.5,
+        "end_min": 26.1
+      },
+      {
+        "label": "transition",
+        "start_min": 26.1,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.64,
+    "face_detected_ratio": 0.71,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.7,
+      "fine_motor_activity_ratio": 0.53,
+      "toward_partner_ratio": 0.59
+    }
+  },
+  {
+    "session_id": "sess_001_2026-06-08",
+    "student_id": "demo_student_001",
+    "date": "2026-06-08",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 7.6
+      },
+      {
+        "label": "playing",
+        "start_min": 7.6,
+        "end_min": 13.5
+      },
+      {
+        "label": "seated",
+        "start_min": 13.5,
+        "end_min": 18.7
+      },
+      {
+        "label": "playing",
+        "start_min": 18.7,
+        "end_min": 25.3
+      },
+      {
+        "label": "writing",
+        "start_min": 25.3,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.7,
+    "face_detected_ratio": 0.6,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 0.8,
+      "fine_motor_activity_ratio": 0.63,
+      "toward_partner_ratio": 0.66
+    }
+  },
+  {
+    "session_id": "sess_001_2026-06-10",
+    "student_id": "demo_student_001",
+    "date": "2026-06-10",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 8.8
+      },
+      {
+        "label": "transition",
+        "start_min": 8.8,
+        "end_min": 13.0
+      },
+      {
+        "label": "walking",
+        "start_min": 13.0,
+        "end_min": 20.1
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 20.1,
+        "end_min": 23.4
+      },
+      {
+        "label": "transition",
+        "start_min": 23.4,
+        "end_min": 28.7
+      },
+      {
+        "label": "seated",
+        "start_min": 28.7,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.55,
+    "face_detected_ratio": 0.82,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.3,
+      "fine_motor_activity_ratio": 0.54,
+      "toward_partner_ratio": 0.59
+    }
+  },
+  {
+    "session_id": "sess_001_2026-06-12",
+    "student_id": "demo_student_001",
+    "date": "2026-06-12",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 8.4
+      },
+      {
+        "label": "seated",
+        "start_min": 8.4,
+        "end_min": 15.8
+      },
+      {
+        "label": "seated",
+        "start_min": 15.8,
+        "end_min": 24.0
+      },
+      {
+        "label": "seated",
+        "start_min": 24.0,
+        "end_min": 28.8
+      },
+      {
+        "label": "playing",
+        "start_min": 28.8,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.54,
+    "face_detected_ratio": 0.66,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.3,
+      "fine_motor_activity_ratio": 0.52,
+      "toward_partner_ratio": 0.45
+    }
+  },
+  {
+    "session_id": "sess_001_2026-06-15",
+    "student_id": "demo_student_001",
+    "date": "2026-06-15",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "writing",
+        "start_min": 0.0,
+        "end_min": 3.7
+      },
+      {
+        "label": "transition",
+        "start_min": 3.7,
+        "end_min": 9.7
+      },
+      {
+        "label": "walking",
+        "start_min": 9.7,
+        "end_min": 14.3
+      },
+      {
+        "label": "playing",
+        "start_min": 14.3,
+        "end_min": 17.8
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 17.8,
+        "end_min": 26.3
+      },
+      {
+        "label": "transition",
+        "start_min": 26.3,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.56,
+    "face_detected_ratio": 0.8,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 0.8,
+      "fine_motor_activity_ratio": 0.27,
+      "toward_partner_ratio": 0.51
+    }
+  },
+  {
+    "session_id": "sess_001_2026-06-17",
+    "student_id": "demo_student_001",
+    "date": "2026-06-17",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 9.0
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 9.0,
+        "end_min": 17.8
+      },
+      {
+        "label": "seated",
+        "start_min": 17.8,
+        "end_min": 21.7
+      },
+      {
+        "label": "seated",
+        "start_min": 21.7,
+        "end_min": 28.9
+      },
+      {
+        "label": "writing",
+        "start_min": 28.9,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.45,
+    "face_detected_ratio": 0.6,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.6,
+      "fine_motor_activity_ratio": 0.63,
+      "toward_partner_ratio": 0.38
+    }
+  },
+  {
+    "session_id": "sess_001_2026-06-19",
+    "student_id": "demo_student_001",
+    "date": "2026-06-19",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "off-task movement",
+        "start_min": 0.0,
+        "end_min": 6.6
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 6.6,
+        "end_min": 14.4
+      },
+      {
+        "label": "seated",
+        "start_min": 14.4,
+        "end_min": 21.3
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 21.3,
+        "end_min": 26.0
+      },
+      {
+        "label": "playing",
+        "start_min": 26.0,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.62,
+    "face_detected_ratio": 0.85,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.8,
+      "fine_motor_activity_ratio": 0.41,
+      "toward_partner_ratio": 0.39
+    }
+  },
+  {
+    "session_id": "sess_001_2026-06-22",
+    "student_id": "demo_student_001",
+    "date": "2026-06-22",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 5.6
+      },
+      {
+        "label": "playing",
+        "start_min": 5.6,
+        "end_min": 14.2
+      },
+      {
+        "label": "transition",
+        "start_min": 14.2,
+        "end_min": 20.4
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 20.4,
+        "end_min": 26.9
+      },
+      {
+        "label": "writing",
+        "start_min": 26.9,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.48,
+    "face_detected_ratio": 0.87,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.3,
+      "fine_motor_activity_ratio": 0.44,
+      "toward_partner_ratio": 0.54
+    }
+  },
+  {
+    "session_id": "sess_001_2026-06-24",
+    "student_id": "demo_student_001",
+    "date": "2026-06-24",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 4.0
+      },
+      {
+        "label": "writing",
+        "start_min": 4.0,
+        "end_min": 10.3
+      },
+      {
+        "label": "walking",
+        "start_min": 10.3,
+        "end_min": 18.1
+      },
+      {
+        "label": "transition",
+        "start_min": 18.1,
+        "end_min": 26.6
+      },
+      {
+        "label": "seated",
+        "start_min": 26.6,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.43,
+    "face_detected_ratio": 0.78,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 0.6,
+      "fine_motor_activity_ratio": 0.53,
+      "toward_partner_ratio": 0.55
+    }
+  },
+  {
+    "session_id": "sess_001_2026-06-26",
+    "student_id": "demo_student_001",
+    "date": "2026-06-26",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 4.3
+      },
+      {
+        "label": "transition",
+        "start_min": 4.3,
+        "end_min": 10.1
+      },
+      {
+        "label": "writing",
+        "start_min": 10.1,
+        "end_min": 18.7
+      },
+      {
+        "label": "walking",
+        "start_min": 18.7,
+        "end_min": 23.9
+      },
+      {
+        "label": "walking",
+        "start_min": 23.9,
+        "end_min": 29.5
+      }
+    ],
+    "movement_intensity": 0.59,
+    "face_detected_ratio": 0.89,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 4.0,
+      "fine_motor_activity_ratio": 0.31,
+      "toward_partner_ratio": 0.46
+    }
+  },
+  {
+    "session_id": "sess_001_2026-06-29",
+    "student_id": "demo_student_001",
+    "date": "2026-06-29",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 4.4
+      },
+      {
+        "label": "playing",
+        "start_min": 4.4,
+        "end_min": 8.1
+      },
+      {
+        "label": "playing",
+        "start_min": 8.1,
+        "end_min": 12.1
+      },
+      {
+        "label": "writing",
+        "start_min": 12.1,
+        "end_min": 16.5
+      },
+      {
+        "label": "walking",
+        "start_min": 16.5,
+        "end_min": 23.0
+      },
+      {
+        "label": "walking",
+        "start_min": 23.0,
+        "end_min": 27.4
+      },
+      {
+        "label": "walking",
+        "start_min": 27.4,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.49,
+    "face_detected_ratio": 0.93,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 4.0,
+      "fine_motor_activity_ratio": 0.47,
+      "toward_partner_ratio": 0.56
+    }
+  },
+  {
+    "session_id": "sess_002_2026-05-04",
+    "student_id": "demo_student_002",
+    "date": "2026-05-04",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "off-task movement",
+        "start_min": 0.0,
+        "end_min": 6.9
+      },
+      {
+        "label": "walking",
+        "start_min": 6.9,
+        "end_min": 13.1
+      },
+      {
+        "label": "playing",
+        "start_min": 13.1,
+        "end_min": 18.3
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 18.3,
+        "end_min": 27.3
+      },
+      {
+        "label": "playing",
+        "start_min": 27.3,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.71,
+    "face_detected_ratio": 0.83,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.1,
+      "fine_motor_activity_ratio": 0.6,
+      "toward_partner_ratio": 0.3
+    }
+  },
+  {
+    "session_id": "sess_002_2026-05-06",
+    "student_id": "demo_student_002",
+    "date": "2026-05-06",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 8.7
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 8.7,
+        "end_min": 12.9
+      },
+      {
+        "label": "transition",
+        "start_min": 12.9,
+        "end_min": 16.3
+      },
+      {
+        "label": "writing",
+        "start_min": 16.3,
+        "end_min": 20.1
+      },
+      {
+        "label": "walking",
+        "start_min": 20.1,
+        "end_min": 23.8
+      },
+      {
+        "label": "walking",
+        "start_min": 23.8,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.73,
+    "face_detected_ratio": 0.92,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.5,
+      "fine_motor_activity_ratio": 0.58,
+      "toward_partner_ratio": 0.58
+    }
+  },
+  {
+    "session_id": "sess_002_2026-05-08",
+    "student_id": "demo_student_002",
+    "date": "2026-05-08",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "off-task movement",
+        "start_min": 0.0,
+        "end_min": 8.1
+      },
+      {
+        "label": "seated",
+        "start_min": 8.1,
+        "end_min": 13.7
+      },
+      {
+        "label": "walking",
+        "start_min": 13.7,
+        "end_min": 18.0
+      },
+      {
+        "label": "walking",
+        "start_min": 18.0,
+        "end_min": 23.7
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 23.7,
+        "end_min": 29.5
+      }
+    ],
+    "movement_intensity": 0.74,
+    "face_detected_ratio": 0.82,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.1,
+      "fine_motor_activity_ratio": 0.41,
+      "toward_partner_ratio": 0.69
+    }
+  },
+  {
+    "session_id": "sess_002_2026-05-11",
+    "student_id": "demo_student_002",
+    "date": "2026-05-11",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 4.0
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 4.0,
+        "end_min": 12.0
+      },
+      {
+        "label": "walking",
+        "start_min": 12.0,
+        "end_min": 18.2
+      },
+      {
+        "label": "walking",
+        "start_min": 18.2,
+        "end_min": 22.5
+      },
+      {
+        "label": "transition",
+        "start_min": 22.5,
+        "end_min": 26.3
+      },
+      {
+        "label": "playing",
+        "start_min": 26.3,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.78,
+    "face_detected_ratio": 0.77,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.8,
+      "fine_motor_activity_ratio": 0.69,
+      "toward_partner_ratio": 0.54
+    }
+  },
+  {
+    "session_id": "sess_002_2026-05-13",
+    "student_id": "demo_student_002",
+    "date": "2026-05-13",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 3.0
+      },
+      {
+        "label": "playing",
+        "start_min": 3.0,
+        "end_min": 7.3
+      },
+      {
+        "label": "walking",
+        "start_min": 7.3,
+        "end_min": 13.4
+      },
+      {
+        "label": "playing",
+        "start_min": 13.4,
+        "end_min": 18.7
+      },
+      {
+        "label": "walking",
+        "start_min": 18.7,
+        "end_min": 23.6
+      },
+      {
+        "label": "playing",
+        "start_min": 23.6,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.72,
+    "face_detected_ratio": 0.82,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.2,
+      "fine_motor_activity_ratio": 0.28,
+      "toward_partner_ratio": 0.62
+    }
+  },
+  {
+    "session_id": "sess_002_2026-05-15",
+    "student_id": "demo_student_002",
+    "date": "2026-05-15",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "off-task movement",
+        "start_min": 0.0,
+        "end_min": 8.8
+      },
+      {
+        "label": "writing",
+        "start_min": 8.8,
+        "end_min": 16.2
+      },
+      {
+        "label": "playing",
+        "start_min": 16.2,
+        "end_min": 24.2
+      },
+      {
+        "label": "writing",
+        "start_min": 24.2,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.5,
+    "face_detected_ratio": 0.9,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.5,
+      "fine_motor_activity_ratio": 0.52,
+      "toward_partner_ratio": 0.78
+    }
+  },
+  {
+    "session_id": "sess_002_2026-05-18",
+    "student_id": "demo_student_002",
+    "date": "2026-05-18",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 7.4
+      },
+      {
+        "label": "writing",
+        "start_min": 7.4,
+        "end_min": 13.8
+      },
+      {
+        "label": "seated",
+        "start_min": 13.8,
+        "end_min": 22.2
+      },
+      {
+        "label": "writing",
+        "start_min": 22.2,
+        "end_min": 26.4
+      },
+      {
+        "label": "seated",
+        "start_min": 26.4,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.57,
+    "face_detected_ratio": 0.86,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.7,
+      "fine_motor_activity_ratio": 0.66,
+      "toward_partner_ratio": 0.61
+    }
+  },
+  {
+    "session_id": "sess_002_2026-05-20",
+    "student_id": "demo_student_002",
+    "date": "2026-05-20",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 4.0
+      },
+      {
+        "label": "playing",
+        "start_min": 4.0,
+        "end_min": 11.2
+      },
+      {
+        "label": "transition",
+        "start_min": 11.2,
+        "end_min": 17.9
+      },
+      {
+        "label": "playing",
+        "start_min": 17.9,
+        "end_min": 21.0
+      },
+      {
+        "label": "seated",
+        "start_min": 21.0,
+        "end_min": 26.2
+      },
+      {
+        "label": "transition",
+        "start_min": 26.2,
+        "end_min": 29.6
+      }
+    ],
+    "movement_intensity": 0.61,
+    "face_detected_ratio": 0.92,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.2,
+      "fine_motor_activity_ratio": 0.57,
+      "toward_partner_ratio": 0.37
+    }
+  },
+  {
+    "session_id": "sess_002_2026-05-22",
+    "student_id": "demo_student_002",
+    "date": "2026-05-22",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 5.3
+      },
+      {
+        "label": "walking",
+        "start_min": 5.3,
+        "end_min": 12.3
+      },
+      {
+        "label": "walking",
+        "start_min": 12.3,
+        "end_min": 18.7
+      },
+      {
+        "label": "walking",
+        "start_min": 18.7,
+        "end_min": 27.0
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 27.0,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.73,
+    "face_detected_ratio": 0.69,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.8,
+      "fine_motor_activity_ratio": 0.31,
+      "toward_partner_ratio": 0.31
+    }
+  },
+  {
+    "session_id": "sess_002_2026-05-25",
+    "student_id": "demo_student_002",
+    "date": "2026-05-25",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 5.8
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 5.8,
+        "end_min": 10.9
+      },
+      {
+        "label": "playing",
+        "start_min": 10.9,
+        "end_min": 19.7
+      },
+      {
+        "label": "transition",
+        "start_min": 19.7,
+        "end_min": 25.7
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 25.7,
+        "end_min": 28.9
+      },
+      {
+        "label": "seated",
+        "start_min": 28.9,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.78,
+    "face_detected_ratio": 0.78,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.8,
+      "fine_motor_activity_ratio": 0.56,
+      "toward_partner_ratio": 0.72
+    }
+  },
+  {
+    "session_id": "sess_002_2026-05-27",
+    "student_id": "demo_student_002",
+    "date": "2026-05-27",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "off-task movement",
+        "start_min": 0.0,
+        "end_min": 8.5
+      },
+      {
+        "label": "walking",
+        "start_min": 8.5,
+        "end_min": 16.3
+      },
+      {
+        "label": "transition",
+        "start_min": 16.3,
+        "end_min": 25.1
+      },
+      {
+        "label": "walking",
+        "start_min": 25.1,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.75,
+    "face_detected_ratio": 0.72,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.9,
+      "fine_motor_activity_ratio": 0.25,
+      "toward_partner_ratio": 0.7
+    }
+  },
+  {
+    "session_id": "sess_002_2026-05-29",
+    "student_id": "demo_student_002",
+    "date": "2026-05-29",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "off-task movement",
+        "start_min": 0.0,
+        "end_min": 4.5
+      },
+      {
+        "label": "writing",
+        "start_min": 4.5,
+        "end_min": 10.0
+      },
+      {
+        "label": "playing",
+        "start_min": 10.0,
+        "end_min": 13.9
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 13.9,
+        "end_min": 20.0
+      },
+      {
+        "label": "transition",
+        "start_min": 20.0,
+        "end_min": 25.0
+      },
+      {
+        "label": "transition",
+        "start_min": 25.0,
+        "end_min": 29.7
+      }
+    ],
+    "movement_intensity": 0.7,
+    "face_detected_ratio": 0.75,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.9,
+      "fine_motor_activity_ratio": 0.31,
+      "toward_partner_ratio": 0.59
+    }
+  },
+  {
+    "session_id": "sess_002_2026-06-01",
+    "student_id": "demo_student_002",
+    "date": "2026-06-01",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 5.5
+      },
+      {
+        "label": "playing",
+        "start_min": 5.5,
+        "end_min": 9.2
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 9.2,
+        "end_min": 16.4
+      },
+      {
+        "label": "walking",
+        "start_min": 16.4,
+        "end_min": 19.9
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 19.9,
+        "end_min": 23.7
+      },
+      {
+        "label": "transition",
+        "start_min": 23.7,
+        "end_min": 28.2
+      },
+      {
+        "label": "walking",
+        "start_min": 28.2,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.65,
+    "face_detected_ratio": 0.88,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 0.8,
+      "fine_motor_activity_ratio": 0.53,
+      "toward_partner_ratio": 0.69
+    }
+  },
+  {
+    "session_id": "sess_002_2026-06-03",
+    "student_id": "demo_student_002",
+    "date": "2026-06-03",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "off-task movement",
+        "start_min": 0.0,
+        "end_min": 3.2
+      },
+      {
+        "label": "playing",
+        "start_min": 3.2,
+        "end_min": 8.1
+      },
+      {
+        "label": "walking",
+        "start_min": 8.1,
+        "end_min": 11.9
+      },
+      {
+        "label": "transition",
+        "start_min": 11.9,
+        "end_min": 17.5
+      },
+      {
+        "label": "transition",
+        "start_min": 17.5,
+        "end_min": 24.0
+      },
+      {
+        "label": "playing",
+        "start_min": 24.0,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.52,
+    "face_detected_ratio": 0.89,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 0.6,
+      "fine_motor_activity_ratio": 0.6,
+      "toward_partner_ratio": 0.66
+    }
+  },
+  {
+    "session_id": "sess_002_2026-06-05",
+    "student_id": "demo_student_002",
+    "date": "2026-06-05",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "off-task movement",
+        "start_min": 0.0,
+        "end_min": 4.6
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 4.6,
+        "end_min": 13.0
+      },
+      {
+        "label": "walking",
+        "start_min": 13.0,
+        "end_min": 21.2
+      },
+      {
+        "label": "playing",
+        "start_min": 21.2,
+        "end_min": 29.9
+      }
+    ],
+    "movement_intensity": 0.66,
+    "face_detected_ratio": 0.73,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.8,
+      "fine_motor_activity_ratio": 0.56,
+      "toward_partner_ratio": 0.69
+    }
+  },
+  {
+    "session_id": "sess_002_2026-06-08",
+    "student_id": "demo_student_002",
+    "date": "2026-06-08",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 7.8
+      },
+      {
+        "label": "walking",
+        "start_min": 7.8,
+        "end_min": 13.4
+      },
+      {
+        "label": "walking",
+        "start_min": 13.4,
+        "end_min": 22.2
+      },
+      {
+        "label": "walking",
+        "start_min": 22.2,
+        "end_min": 27.8
+      },
+      {
+        "label": "playing",
+        "start_min": 27.8,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.79,
+    "face_detected_ratio": 0.89,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.9,
+      "fine_motor_activity_ratio": 0.31,
+      "toward_partner_ratio": 0.61
+    }
+  },
+  {
+    "session_id": "sess_002_2026-06-10",
+    "student_id": "demo_student_002",
+    "date": "2026-06-10",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "off-task movement",
+        "start_min": 0.0,
+        "end_min": 7.9
+      },
+      {
+        "label": "transition",
+        "start_min": 7.9,
+        "end_min": 12.9
+      },
+      {
+        "label": "playing",
+        "start_min": 12.9,
+        "end_min": 17.6
+      },
+      {
+        "label": "playing",
+        "start_min": 17.6,
+        "end_min": 23.4
+      },
+      {
+        "label": "seated",
+        "start_min": 23.4,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.7,
+    "face_detected_ratio": 0.87,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.5,
+      "fine_motor_activity_ratio": 0.55,
+      "toward_partner_ratio": 0.67
+    }
+  },
+  {
+    "session_id": "sess_002_2026-06-12",
+    "student_id": "demo_student_002",
+    "date": "2026-06-12",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 8.2
+      },
+      {
+        "label": "playing",
+        "start_min": 8.2,
+        "end_min": 16.3
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 16.3,
+        "end_min": 24.5
+      },
+      {
+        "label": "playing",
+        "start_min": 24.5,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.79,
+    "face_detected_ratio": 0.62,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 0.8,
+      "fine_motor_activity_ratio": 0.64,
+      "toward_partner_ratio": 0.4
+    }
+  },
+  {
+    "session_id": "sess_002_2026-06-15",
+    "student_id": "demo_student_002",
+    "date": "2026-06-15",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 8.6
+      },
+      {
+        "label": "playing",
+        "start_min": 8.6,
+        "end_min": 17.5
+      },
+      {
+        "label": "walking",
+        "start_min": 17.5,
+        "end_min": 21.4
+      },
+      {
+        "label": "playing",
+        "start_min": 21.4,
+        "end_min": 29.6
+      }
+    ],
+    "movement_intensity": 0.53,
+    "face_detected_ratio": 0.69,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.1,
+      "fine_motor_activity_ratio": 0.61,
+      "toward_partner_ratio": 0.32
+    }
+  },
+  {
+    "session_id": "sess_002_2026-06-17",
+    "student_id": "demo_student_002",
+    "date": "2026-06-17",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 5.7
+      },
+      {
+        "label": "walking",
+        "start_min": 5.7,
+        "end_min": 11.6
+      },
+      {
+        "label": "seated",
+        "start_min": 11.6,
+        "end_min": 19.9
+      },
+      {
+        "label": "walking",
+        "start_min": 19.9,
+        "end_min": 27.3
+      },
+      {
+        "label": "seated",
+        "start_min": 27.3,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.63,
+    "face_detected_ratio": 0.68,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.3,
+      "fine_motor_activity_ratio": 0.68,
+      "toward_partner_ratio": 0.64
+    }
+  },
+  {
+    "session_id": "sess_002_2026-06-19",
+    "student_id": "demo_student_002",
+    "date": "2026-06-19",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "writing",
+        "start_min": 0.0,
+        "end_min": 3.2
+      },
+      {
+        "label": "playing",
+        "start_min": 3.2,
+        "end_min": 10.0
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 10.0,
+        "end_min": 13.1
+      },
+      {
+        "label": "walking",
+        "start_min": 13.1,
+        "end_min": 17.6
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 17.6,
+        "end_min": 26.5
+      },
+      {
+        "label": "transition",
+        "start_min": 26.5,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.6,
+    "face_detected_ratio": 0.93,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.4,
+      "fine_motor_activity_ratio": 0.55,
+      "toward_partner_ratio": 0.59
+    }
+  },
+  {
+    "session_id": "sess_002_2026-06-22",
+    "student_id": "demo_student_002",
+    "date": "2026-06-22",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 7.2
+      },
+      {
+        "label": "walking",
+        "start_min": 7.2,
+        "end_min": 14.0
+      },
+      {
+        "label": "transition",
+        "start_min": 14.0,
+        "end_min": 17.3
+      },
+      {
+        "label": "playing",
+        "start_min": 17.3,
+        "end_min": 21.5
+      },
+      {
+        "label": "transition",
+        "start_min": 21.5,
+        "end_min": 26.1
+      },
+      {
+        "label": "playing",
+        "start_min": 26.1,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.55,
+    "face_detected_ratio": 0.76,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.6,
+      "fine_motor_activity_ratio": 0.61,
+      "toward_partner_ratio": 0.7
+    }
+  },
+  {
+    "session_id": "sess_002_2026-06-24",
+    "student_id": "demo_student_002",
+    "date": "2026-06-24",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 5.3
+      },
+      {
+        "label": "playing",
+        "start_min": 5.3,
+        "end_min": 13.7
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 13.7,
+        "end_min": 22.4
+      },
+      {
+        "label": "transition",
+        "start_min": 22.4,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.76,
+    "face_detected_ratio": 0.73,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.5,
+      "fine_motor_activity_ratio": 0.56,
+      "toward_partner_ratio": 0.67
+    }
+  },
+  {
+    "session_id": "sess_002_2026-06-26",
+    "student_id": "demo_student_002",
+    "date": "2026-06-26",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 8.8
+      },
+      {
+        "label": "seated",
+        "start_min": 8.8,
+        "end_min": 13.1
+      },
+      {
+        "label": "seated",
+        "start_min": 13.1,
+        "end_min": 16.2
+      },
+      {
+        "label": "walking",
+        "start_min": 16.2,
+        "end_min": 21.3
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 21.3,
+        "end_min": 28.1
+      },
+      {
+        "label": "seated",
+        "start_min": 28.1,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.65,
+    "face_detected_ratio": 0.68,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.2,
+      "fine_motor_activity_ratio": 0.37,
+      "toward_partner_ratio": 0.5
+    }
+  },
+  {
+    "session_id": "sess_002_2026-06-29",
+    "student_id": "demo_student_002",
+    "date": "2026-06-29",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 4.8
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 4.8,
+        "end_min": 9.4
+      },
+      {
+        "label": "walking",
+        "start_min": 9.4,
+        "end_min": 13.8
+      },
+      {
+        "label": "walking",
+        "start_min": 13.8,
+        "end_min": 18.3
+      },
+      {
+        "label": "playing",
+        "start_min": 18.3,
+        "end_min": 25.4
+      },
+      {
+        "label": "playing",
+        "start_min": 25.4,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.76,
+    "face_detected_ratio": 0.84,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.4,
+      "fine_motor_activity_ratio": 0.34,
+      "toward_partner_ratio": 0.49
+    }
+  },
+  {
+    "session_id": "sess_003_2026-05-04",
+    "student_id": "demo_student_003",
+    "date": "2026-05-04",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 3.0
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 3.0,
+        "end_min": 7.4
+      },
+      {
+        "label": "transition",
+        "start_min": 7.4,
+        "end_min": 15.7
+      },
+      {
+        "label": "seated",
+        "start_min": 15.7,
+        "end_min": 24.6
+      },
+      {
+        "label": "writing",
+        "start_min": 24.6,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.59,
+    "face_detected_ratio": 0.68,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.6,
+      "fine_motor_activity_ratio": 0.57,
+      "toward_partner_ratio": 0.74
+    }
+  },
+  {
+    "session_id": "sess_003_2026-05-06",
+    "student_id": "demo_student_003",
+    "date": "2026-05-06",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 3.4
+      },
+      {
+        "label": "playing",
+        "start_min": 3.4,
+        "end_min": 9.3
+      },
+      {
+        "label": "playing",
+        "start_min": 9.3,
+        "end_min": 15.1
+      },
+      {
+        "label": "seated",
+        "start_min": 15.1,
+        "end_min": 19.6
+      },
+      {
+        "label": "walking",
+        "start_min": 19.6,
+        "end_min": 26.0
+      },
+      {
+        "label": "seated",
+        "start_min": 26.0,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.42,
+    "face_detected_ratio": 0.78,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.0,
+      "fine_motor_activity_ratio": 0.24,
+      "toward_partner_ratio": 0.41
+    }
+  },
+  {
+    "session_id": "sess_003_2026-05-08",
+    "student_id": "demo_student_003",
+    "date": "2026-05-08",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 6.0
+      },
+      {
+        "label": "walking",
+        "start_min": 6.0,
+        "end_min": 14.3
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 14.3,
+        "end_min": 21.0
+      },
+      {
+        "label": "seated",
+        "start_min": 21.0,
+        "end_min": 24.2
+      },
+      {
+        "label": "playing",
+        "start_min": 24.2,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.43,
+    "face_detected_ratio": 0.63,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 4.0,
+      "fine_motor_activity_ratio": 0.37,
+      "toward_partner_ratio": 0.67
+    }
+  },
+  {
+    "session_id": "sess_003_2026-05-11",
+    "student_id": "demo_student_003",
+    "date": "2026-05-11",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 8.7
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 8.7,
+        "end_min": 13.9
+      },
+      {
+        "label": "playing",
+        "start_min": 13.9,
+        "end_min": 22.0
+      },
+      {
+        "label": "playing",
+        "start_min": 22.0,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.64,
+    "face_detected_ratio": 0.77,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.2,
+      "fine_motor_activity_ratio": 0.48,
+      "toward_partner_ratio": 0.72
+    }
+  },
+  {
+    "session_id": "sess_003_2026-05-13",
+    "student_id": "demo_student_003",
+    "date": "2026-05-13",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "off-task movement",
+        "start_min": 0.0,
+        "end_min": 3.9
+      },
+      {
+        "label": "seated",
+        "start_min": 3.9,
+        "end_min": 12.5
+      },
+      {
+        "label": "walking",
+        "start_min": 12.5,
+        "end_min": 18.5
+      },
+      {
+        "label": "walking",
+        "start_min": 18.5,
+        "end_min": 25.7
+      },
+      {
+        "label": "writing",
+        "start_min": 25.7,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.69,
+    "face_detected_ratio": 0.71,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.2,
+      "fine_motor_activity_ratio": 0.69,
+      "toward_partner_ratio": 0.75
+    }
+  },
+  {
+    "session_id": "sess_003_2026-05-15",
+    "student_id": "demo_student_003",
+    "date": "2026-05-15",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 4.2
+      },
+      {
+        "label": "walking",
+        "start_min": 4.2,
+        "end_min": 11.9
+      },
+      {
+        "label": "transition",
+        "start_min": 11.9,
+        "end_min": 20.5
+      },
+      {
+        "label": "seated",
+        "start_min": 20.5,
+        "end_min": 25.6
+      },
+      {
+        "label": "walking",
+        "start_min": 25.6,
+        "end_min": 29.4
+      }
+    ],
+    "movement_intensity": 0.49,
+    "face_detected_ratio": 0.72,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.5,
+      "fine_motor_activity_ratio": 0.38,
+      "toward_partner_ratio": 0.45
+    }
+  },
+  {
+    "session_id": "sess_003_2026-05-18",
+    "student_id": "demo_student_003",
+    "date": "2026-05-18",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 8.8
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 8.8,
+        "end_min": 12.2
+      },
+      {
+        "label": "playing",
+        "start_min": 12.2,
+        "end_min": 21.0
+      },
+      {
+        "label": "playing",
+        "start_min": 21.0,
+        "end_min": 24.6
+      },
+      {
+        "label": "walking",
+        "start_min": 24.6,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.62,
+    "face_detected_ratio": 0.78,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.0,
+      "fine_motor_activity_ratio": 0.32,
+      "toward_partner_ratio": 0.56
+    }
+  },
+  {
+    "session_id": "sess_003_2026-05-20",
+    "student_id": "demo_student_003",
+    "date": "2026-05-20",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 4.9
+      },
+      {
+        "label": "transition",
+        "start_min": 4.9,
+        "end_min": 10.4
+      },
+      {
+        "label": "walking",
+        "start_min": 10.4,
+        "end_min": 14.7
+      },
+      {
+        "label": "playing",
+        "start_min": 14.7,
+        "end_min": 21.6
+      },
+      {
+        "label": "walking",
+        "start_min": 21.6,
+        "end_min": 28.0
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 28.0,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.64,
+    "face_detected_ratio": 0.84,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.7,
+      "fine_motor_activity_ratio": 0.58,
+      "toward_partner_ratio": 0.52
+    }
+  },
+  {
+    "session_id": "sess_003_2026-05-22",
+    "student_id": "demo_student_003",
+    "date": "2026-05-22",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 4.3
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 4.3,
+        "end_min": 11.9
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 11.9,
+        "end_min": 19.9
+      },
+      {
+        "label": "playing",
+        "start_min": 19.9,
+        "end_min": 24.2
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 24.2,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.68,
+    "face_detected_ratio": 0.64,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.1,
+      "fine_motor_activity_ratio": 0.55,
+      "toward_partner_ratio": 0.33
+    }
+  },
+  {
+    "session_id": "sess_003_2026-05-25",
+    "student_id": "demo_student_003",
+    "date": "2026-05-25",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 5.9
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 5.9,
+        "end_min": 11.3
+      },
+      {
+        "label": "transition",
+        "start_min": 11.3,
+        "end_min": 18.8
+      },
+      {
+        "label": "playing",
+        "start_min": 18.8,
+        "end_min": 27.5
+      },
+      {
+        "label": "writing",
+        "start_min": 27.5,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.59,
+    "face_detected_ratio": 0.92,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.0,
+      "fine_motor_activity_ratio": 0.7,
+      "toward_partner_ratio": 0.74
+    }
+  },
+  {
+    "session_id": "sess_003_2026-05-27",
+    "student_id": "demo_student_003",
+    "date": "2026-05-27",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 6.1
+      },
+      {
+        "label": "walking",
+        "start_min": 6.1,
+        "end_min": 10.1
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 10.1,
+        "end_min": 18.9
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 18.9,
+        "end_min": 22.9
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 22.9,
+        "end_min": 26.3
+      },
+      {
+        "label": "seated",
+        "start_min": 26.3,
+        "end_min": 29.4
+      }
+    ],
+    "movement_intensity": 0.63,
+    "face_detected_ratio": 0.75,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.7,
+      "fine_motor_activity_ratio": 0.52,
+      "toward_partner_ratio": 0.34
+    }
+  },
+  {
+    "session_id": "sess_003_2026-05-29",
+    "student_id": "demo_student_003",
+    "date": "2026-05-29",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 4.4
+      },
+      {
+        "label": "seated",
+        "start_min": 4.4,
+        "end_min": 13.1
+      },
+      {
+        "label": "seated",
+        "start_min": 13.1,
+        "end_min": 16.6
+      },
+      {
+        "label": "writing",
+        "start_min": 16.6,
+        "end_min": 22.2
+      },
+      {
+        "label": "transition",
+        "start_min": 22.2,
+        "end_min": 26.8
+      },
+      {
+        "label": "writing",
+        "start_min": 26.8,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.52,
+    "face_detected_ratio": 0.69,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.0,
+      "fine_motor_activity_ratio": 0.54,
+      "toward_partner_ratio": 0.68
+    }
+  },
+  {
+    "session_id": "sess_003_2026-06-01",
+    "student_id": "demo_student_003",
+    "date": "2026-06-01",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 8.4
+      },
+      {
+        "label": "transition",
+        "start_min": 8.4,
+        "end_min": 14.3
+      },
+      {
+        "label": "seated",
+        "start_min": 14.3,
+        "end_min": 17.7
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 17.7,
+        "end_min": 23.5
+      },
+      {
+        "label": "transition",
+        "start_min": 23.5,
+        "end_min": 28.3
+      },
+      {
+        "label": "playing",
+        "start_min": 28.3,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.66,
+    "face_detected_ratio": 0.85,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.7,
+      "fine_motor_activity_ratio": 0.68,
+      "toward_partner_ratio": 0.3
+    }
+  },
+  {
+    "session_id": "sess_003_2026-06-03",
+    "student_id": "demo_student_003",
+    "date": "2026-06-03",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 7.5
+      },
+      {
+        "label": "transition",
+        "start_min": 7.5,
+        "end_min": 13.3
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 13.3,
+        "end_min": 19.9
+      },
+      {
+        "label": "playing",
+        "start_min": 19.9,
+        "end_min": 27.5
+      },
+      {
+        "label": "seated",
+        "start_min": 27.5,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.43,
+    "face_detected_ratio": 0.83,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.6,
+      "fine_motor_activity_ratio": 0.44,
+      "toward_partner_ratio": 0.38
+    }
+  },
+  {
+    "session_id": "sess_003_2026-06-05",
+    "student_id": "demo_student_003",
+    "date": "2026-06-05",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 4.7
+      },
+      {
+        "label": "writing",
+        "start_min": 4.7,
+        "end_min": 9.9
+      },
+      {
+        "label": "walking",
+        "start_min": 9.9,
+        "end_min": 16.7
+      },
+      {
+        "label": "playing",
+        "start_min": 16.7,
+        "end_min": 23.5
+      },
+      {
+        "label": "transition",
+        "start_min": 23.5,
+        "end_min": 26.9
+      },
+      {
+        "label": "transition",
+        "start_min": 26.9,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.66,
+    "face_detected_ratio": 0.77,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.0,
+      "fine_motor_activity_ratio": 0.64,
+      "toward_partner_ratio": 0.5
+    }
+  },
+  {
+    "session_id": "sess_003_2026-06-08",
+    "student_id": "demo_student_003",
+    "date": "2026-06-08",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 3.5
+      },
+      {
+        "label": "transition",
+        "start_min": 3.5,
+        "end_min": 10.0
+      },
+      {
+        "label": "playing",
+        "start_min": 10.0,
+        "end_min": 14.9
+      },
+      {
+        "label": "transition",
+        "start_min": 14.9,
+        "end_min": 20.1
+      },
+      {
+        "label": "seated",
+        "start_min": 20.1,
+        "end_min": 29.1
+      }
+    ],
+    "movement_intensity": 0.41,
+    "face_detected_ratio": 0.82,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 0.8,
+      "fine_motor_activity_ratio": 0.57,
+      "toward_partner_ratio": 0.5
+    }
+  },
+  {
+    "session_id": "sess_003_2026-06-10",
+    "student_id": "demo_student_003",
+    "date": "2026-06-10",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 6.9
+      },
+      {
+        "label": "walking",
+        "start_min": 6.9,
+        "end_min": 12.9
+      },
+      {
+        "label": "playing",
+        "start_min": 12.9,
+        "end_min": 21.1
+      },
+      {
+        "label": "transition",
+        "start_min": 21.1,
+        "end_min": 27.4
+      },
+      {
+        "label": "transition",
+        "start_min": 27.4,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.64,
+    "face_detected_ratio": 0.72,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.6,
+      "fine_motor_activity_ratio": 0.43,
+      "toward_partner_ratio": 0.48
+    }
+  },
+  {
+    "session_id": "sess_003_2026-06-12",
+    "student_id": "demo_student_003",
+    "date": "2026-06-12",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 4.6
+      },
+      {
+        "label": "playing",
+        "start_min": 4.6,
+        "end_min": 12.7
+      },
+      {
+        "label": "playing",
+        "start_min": 12.7,
+        "end_min": 21.5
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 21.5,
+        "end_min": 27.0
+      },
+      {
+        "label": "walking",
+        "start_min": 27.0,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.61,
+    "face_detected_ratio": 0.69,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.3,
+      "fine_motor_activity_ratio": 0.26,
+      "toward_partner_ratio": 0.32
+    }
+  },
+  {
+    "session_id": "sess_003_2026-06-15",
+    "student_id": "demo_student_003",
+    "date": "2026-06-15",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 3.1
+      },
+      {
+        "label": "transition",
+        "start_min": 3.1,
+        "end_min": 9.8
+      },
+      {
+        "label": "walking",
+        "start_min": 9.8,
+        "end_min": 13.8
+      },
+      {
+        "label": "walking",
+        "start_min": 13.8,
+        "end_min": 16.8
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 16.8,
+        "end_min": 22.8
+      },
+      {
+        "label": "seated",
+        "start_min": 22.8,
+        "end_min": 27.8
+      },
+      {
+        "label": "walking",
+        "start_min": 27.8,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.52,
+    "face_detected_ratio": 0.62,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.6,
+      "fine_motor_activity_ratio": 0.34,
+      "toward_partner_ratio": 0.62
+    }
+  },
+  {
+    "session_id": "sess_003_2026-06-17",
+    "student_id": "demo_student_003",
+    "date": "2026-06-17",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 7.5
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 7.5,
+        "end_min": 12.9
+      },
+      {
+        "label": "transition",
+        "start_min": 12.9,
+        "end_min": 16.9
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 16.9,
+        "end_min": 22.4
+      },
+      {
+        "label": "playing",
+        "start_min": 22.4,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.61,
+    "face_detected_ratio": 0.63,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.5,
+      "fine_motor_activity_ratio": 0.56,
+      "toward_partner_ratio": 0.54
+    }
+  },
+  {
+    "session_id": "sess_003_2026-06-19",
+    "student_id": "demo_student_003",
+    "date": "2026-06-19",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 5.6
+      },
+      {
+        "label": "walking",
+        "start_min": 5.6,
+        "end_min": 10.5
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 10.5,
+        "end_min": 16.1
+      },
+      {
+        "label": "playing",
+        "start_min": 16.1,
+        "end_min": 22.1
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 22.1,
+        "end_min": 28.9
+      },
+      {
+        "label": "walking",
+        "start_min": 28.9,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.64,
+    "face_detected_ratio": 0.72,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.8,
+      "fine_motor_activity_ratio": 0.23,
+      "toward_partner_ratio": 0.57
+    }
+  },
+  {
+    "session_id": "sess_003_2026-06-22",
+    "student_id": "demo_student_003",
+    "date": "2026-06-22",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 5.0
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 5.0,
+        "end_min": 9.2
+      },
+      {
+        "label": "seated",
+        "start_min": 9.2,
+        "end_min": 17.3
+      },
+      {
+        "label": "seated",
+        "start_min": 17.3,
+        "end_min": 22.3
+      },
+      {
+        "label": "playing",
+        "start_min": 22.3,
+        "end_min": 29.2
+      }
+    ],
+    "movement_intensity": 0.61,
+    "face_detected_ratio": 0.83,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.2,
+      "fine_motor_activity_ratio": 0.44,
+      "toward_partner_ratio": 0.34
+    }
+  },
+  {
+    "session_id": "sess_003_2026-06-24",
+    "student_id": "demo_student_003",
+    "date": "2026-06-24",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 7.8
+      },
+      {
+        "label": "seated",
+        "start_min": 7.8,
+        "end_min": 16.3
+      },
+      {
+        "label": "writing",
+        "start_min": 16.3,
+        "end_min": 19.7
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 19.7,
+        "end_min": 27.6
+      },
+      {
+        "label": "seated",
+        "start_min": 27.6,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.5,
+    "face_detected_ratio": 0.88,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.6,
+      "fine_motor_activity_ratio": 0.59,
+      "toward_partner_ratio": 0.61
+    }
+  },
+  {
+    "session_id": "sess_003_2026-06-26",
+    "student_id": "demo_student_003",
+    "date": "2026-06-26",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 6.6
+      },
+      {
+        "label": "writing",
+        "start_min": 6.6,
+        "end_min": 10.6
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 10.6,
+        "end_min": 13.8
+      },
+      {
+        "label": "playing",
+        "start_min": 13.8,
+        "end_min": 20.1
+      },
+      {
+        "label": "writing",
+        "start_min": 20.1,
+        "end_min": 25.4
+      },
+      {
+        "label": "writing",
+        "start_min": 25.4,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.53,
+    "face_detected_ratio": 0.7,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.7,
+      "fine_motor_activity_ratio": 0.36,
+      "toward_partner_ratio": 0.72
+    }
+  },
+  {
+    "session_id": "sess_003_2026-06-29",
+    "student_id": "demo_student_003",
+    "date": "2026-06-29",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 6.7
+      },
+      {
+        "label": "transition",
+        "start_min": 6.7,
+        "end_min": 9.8
+      },
+      {
+        "label": "walking",
+        "start_min": 9.8,
+        "end_min": 15.1
+      },
+      {
+        "label": "seated",
+        "start_min": 15.1,
+        "end_min": 21.4
+      },
+      {
+        "label": "transition",
+        "start_min": 21.4,
+        "end_min": 24.8
+      },
+      {
+        "label": "playing",
+        "start_min": 24.8,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.47,
+    "face_detected_ratio": 0.93,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 0.6,
+      "fine_motor_activity_ratio": 0.63,
+      "toward_partner_ratio": 0.8
+    }
+  },
+  {
+    "session_id": "sess_004_2026-05-04",
+    "student_id": "demo_student_004",
+    "date": "2026-05-04",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 7.6
+      },
+      {
+        "label": "seated",
+        "start_min": 7.6,
+        "end_min": 14.6
+      },
+      {
+        "label": "seated",
+        "start_min": 14.6,
+        "end_min": 22.2
+      },
+      {
+        "label": "playing",
+        "start_min": 22.2,
+        "end_min": 28.7
+      },
+      {
+        "label": "transition",
+        "start_min": 28.7,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.5,
+    "face_detected_ratio": 0.68,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.4,
+      "fine_motor_activity_ratio": 0.2,
+      "toward_partner_ratio": 0.44
+    }
+  },
+  {
+    "session_id": "sess_004_2026-05-06",
+    "student_id": "demo_student_004",
+    "date": "2026-05-06",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "off-task movement",
+        "start_min": 0.0,
+        "end_min": 8.1
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 8.1,
+        "end_min": 16.8
+      },
+      {
+        "label": "transition",
+        "start_min": 16.8,
+        "end_min": 23.0
+      },
+      {
+        "label": "transition",
+        "start_min": 23.0,
+        "end_min": 29.5
+      }
+    ],
+    "movement_intensity": 0.62,
+    "face_detected_ratio": 0.87,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.1,
+      "fine_motor_activity_ratio": 0.68,
+      "toward_partner_ratio": 0.41
+    }
+  },
+  {
+    "session_id": "sess_004_2026-05-08",
+    "student_id": "demo_student_004",
+    "date": "2026-05-08",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "off-task movement",
+        "start_min": 0.0,
+        "end_min": 3.9
+      },
+      {
+        "label": "transition",
+        "start_min": 3.9,
+        "end_min": 7.0
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 7.0,
+        "end_min": 14.9
+      },
+      {
+        "label": "writing",
+        "start_min": 14.9,
+        "end_min": 21.7
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 21.7,
+        "end_min": 25.0
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 25.0,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.6,
+    "face_detected_ratio": 0.87,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.1,
+      "fine_motor_activity_ratio": 0.66,
+      "toward_partner_ratio": 0.53
+    }
+  },
+  {
+    "session_id": "sess_004_2026-05-11",
+    "student_id": "demo_student_004",
+    "date": "2026-05-11",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 6.8
+      },
+      {
+        "label": "walking",
+        "start_min": 6.8,
+        "end_min": 13.1
+      },
+      {
+        "label": "walking",
+        "start_min": 13.1,
+        "end_min": 16.5
+      },
+      {
+        "label": "transition",
+        "start_min": 16.5,
+        "end_min": 20.7
+      },
+      {
+        "label": "playing",
+        "start_min": 20.7,
+        "end_min": 28.2
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 28.2,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.73,
+    "face_detected_ratio": 0.78,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.4,
+      "fine_motor_activity_ratio": 0.29,
+      "toward_partner_ratio": 0.57
+    }
+  },
+  {
+    "session_id": "sess_004_2026-05-13",
+    "student_id": "demo_student_004",
+    "date": "2026-05-13",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 6.3
+      },
+      {
+        "label": "seated",
+        "start_min": 6.3,
+        "end_min": 9.7
+      },
+      {
+        "label": "walking",
+        "start_min": 9.7,
+        "end_min": 14.7
+      },
+      {
+        "label": "walking",
+        "start_min": 14.7,
+        "end_min": 18.2
+      },
+      {
+        "label": "walking",
+        "start_min": 18.2,
+        "end_min": 26.4
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 26.4,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.49,
+    "face_detected_ratio": 0.63,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 0.8,
+      "fine_motor_activity_ratio": 0.61,
+      "toward_partner_ratio": 0.78
+    }
+  },
+  {
+    "session_id": "sess_004_2026-05-15",
+    "student_id": "demo_student_004",
+    "date": "2026-05-15",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 6.6
+      },
+      {
+        "label": "playing",
+        "start_min": 6.6,
+        "end_min": 11.8
+      },
+      {
+        "label": "seated",
+        "start_min": 11.8,
+        "end_min": 16.4
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 16.4,
+        "end_min": 25.3
+      },
+      {
+        "label": "transition",
+        "start_min": 25.3,
+        "end_min": 29.7
+      }
+    ],
+    "movement_intensity": 0.58,
+    "face_detected_ratio": 0.68,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.1,
+      "fine_motor_activity_ratio": 0.58,
+      "toward_partner_ratio": 0.4
+    }
+  },
+  {
+    "session_id": "sess_004_2026-05-18",
+    "student_id": "demo_student_004",
+    "date": "2026-05-18",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "writing",
+        "start_min": 0.0,
+        "end_min": 6.3
+      },
+      {
+        "label": "playing",
+        "start_min": 6.3,
+        "end_min": 14.5
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 14.5,
+        "end_min": 19.8
+      },
+      {
+        "label": "seated",
+        "start_min": 19.8,
+        "end_min": 25.8
+      },
+      {
+        "label": "playing",
+        "start_min": 25.8,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.61,
+    "face_detected_ratio": 0.76,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.5,
+      "fine_motor_activity_ratio": 0.6,
+      "toward_partner_ratio": 0.37
+    }
+  },
+  {
+    "session_id": "sess_004_2026-05-20",
+    "student_id": "demo_student_004",
+    "date": "2026-05-20",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "writing",
+        "start_min": 0.0,
+        "end_min": 3.6
+      },
+      {
+        "label": "playing",
+        "start_min": 3.6,
+        "end_min": 6.6
+      },
+      {
+        "label": "transition",
+        "start_min": 6.6,
+        "end_min": 12.1
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 12.1,
+        "end_min": 15.6
+      },
+      {
+        "label": "walking",
+        "start_min": 15.6,
+        "end_min": 24.2
+      },
+      {
+        "label": "writing",
+        "start_min": 24.2,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.53,
+    "face_detected_ratio": 0.93,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.8,
+      "fine_motor_activity_ratio": 0.47,
+      "toward_partner_ratio": 0.57
+    }
+  },
+  {
+    "session_id": "sess_004_2026-05-22",
+    "student_id": "demo_student_004",
+    "date": "2026-05-22",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 5.4
+      },
+      {
+        "label": "writing",
+        "start_min": 5.4,
+        "end_min": 12.1
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 12.1,
+        "end_min": 18.3
+      },
+      {
+        "label": "walking",
+        "start_min": 18.3,
+        "end_min": 23.5
+      },
+      {
+        "label": "playing",
+        "start_min": 23.5,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.62,
+    "face_detected_ratio": 0.77,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.3,
+      "fine_motor_activity_ratio": 0.58,
+      "toward_partner_ratio": 0.59
+    }
+  },
+  {
+    "session_id": "sess_004_2026-05-25",
+    "student_id": "demo_student_004",
+    "date": "2026-05-25",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 4.5
+      },
+      {
+        "label": "walking",
+        "start_min": 4.5,
+        "end_min": 12.0
+      },
+      {
+        "label": "playing",
+        "start_min": 12.0,
+        "end_min": 15.2
+      },
+      {
+        "label": "walking",
+        "start_min": 15.2,
+        "end_min": 18.3
+      },
+      {
+        "label": "playing",
+        "start_min": 18.3,
+        "end_min": 22.4
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 22.4,
+        "end_min": 29.6
+      }
+    ],
+    "movement_intensity": 0.6,
+    "face_detected_ratio": 0.61,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.5,
+      "fine_motor_activity_ratio": 0.26,
+      "toward_partner_ratio": 0.47
+    }
+  },
+  {
+    "session_id": "sess_004_2026-05-27",
+    "student_id": "demo_student_004",
+    "date": "2026-05-27",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 3.0
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 3.0,
+        "end_min": 8.5
+      },
+      {
+        "label": "writing",
+        "start_min": 8.5,
+        "end_min": 16.8
+      },
+      {
+        "label": "writing",
+        "start_min": 16.8,
+        "end_min": 24.8
+      },
+      {
+        "label": "walking",
+        "start_min": 24.8,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.74,
+    "face_detected_ratio": 0.9,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.8,
+      "fine_motor_activity_ratio": 0.51,
+      "toward_partner_ratio": 0.44
+    }
+  },
+  {
+    "session_id": "sess_004_2026-05-29",
+    "student_id": "demo_student_004",
+    "date": "2026-05-29",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 8.5
+      },
+      {
+        "label": "seated",
+        "start_min": 8.5,
+        "end_min": 14.9
+      },
+      {
+        "label": "transition",
+        "start_min": 14.9,
+        "end_min": 22.3
+      },
+      {
+        "label": "walking",
+        "start_min": 22.3,
+        "end_min": 27.8
+      },
+      {
+        "label": "seated",
+        "start_min": 27.8,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.63,
+    "face_detected_ratio": 0.75,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.1,
+      "fine_motor_activity_ratio": 0.63,
+      "toward_partner_ratio": 0.67
+    }
+  },
+  {
+    "session_id": "sess_004_2026-06-01",
+    "student_id": "demo_student_004",
+    "date": "2026-06-01",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 5.1
+      },
+      {
+        "label": "playing",
+        "start_min": 5.1,
+        "end_min": 10.2
+      },
+      {
+        "label": "walking",
+        "start_min": 10.2,
+        "end_min": 14.0
+      },
+      {
+        "label": "playing",
+        "start_min": 14.0,
+        "end_min": 20.8
+      },
+      {
+        "label": "walking",
+        "start_min": 20.8,
+        "end_min": 24.9
+      },
+      {
+        "label": "playing",
+        "start_min": 24.9,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.73,
+    "face_detected_ratio": 0.81,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.1,
+      "fine_motor_activity_ratio": 0.53,
+      "toward_partner_ratio": 0.67
+    }
+  },
+  {
+    "session_id": "sess_004_2026-06-03",
+    "student_id": "demo_student_004",
+    "date": "2026-06-03",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 4.0
+      },
+      {
+        "label": "playing",
+        "start_min": 4.0,
+        "end_min": 7.8
+      },
+      {
+        "label": "transition",
+        "start_min": 7.8,
+        "end_min": 12.8
+      },
+      {
+        "label": "seated",
+        "start_min": 12.8,
+        "end_min": 15.8
+      },
+      {
+        "label": "seated",
+        "start_min": 15.8,
+        "end_min": 21.8
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 21.8,
+        "end_min": 27.7
+      },
+      {
+        "label": "writing",
+        "start_min": 27.7,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.57,
+    "face_detected_ratio": 0.72,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.1,
+      "fine_motor_activity_ratio": 0.7,
+      "toward_partner_ratio": 0.6
+    }
+  },
+  {
+    "session_id": "sess_004_2026-06-05",
+    "student_id": "demo_student_004",
+    "date": "2026-06-05",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 3.8
+      },
+      {
+        "label": "walking",
+        "start_min": 3.8,
+        "end_min": 12.8
+      },
+      {
+        "label": "playing",
+        "start_min": 12.8,
+        "end_min": 19.4
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 19.4,
+        "end_min": 27.3
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 27.3,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.6,
+    "face_detected_ratio": 0.68,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.5,
+      "fine_motor_activity_ratio": 0.44,
+      "toward_partner_ratio": 0.56
+    }
+  },
+  {
+    "session_id": "sess_004_2026-06-08",
+    "student_id": "demo_student_004",
+    "date": "2026-06-08",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 6.9
+      },
+      {
+        "label": "transition",
+        "start_min": 6.9,
+        "end_min": 13.7
+      },
+      {
+        "label": "transition",
+        "start_min": 13.7,
+        "end_min": 22.6
+      },
+      {
+        "label": "seated",
+        "start_min": 22.6,
+        "end_min": 28.9
+      },
+      {
+        "label": "walking",
+        "start_min": 28.9,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.56,
+    "face_detected_ratio": 0.92,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.1,
+      "fine_motor_activity_ratio": 0.36,
+      "toward_partner_ratio": 0.49
+    }
+  },
+  {
+    "session_id": "sess_004_2026-06-10",
+    "student_id": "demo_student_004",
+    "date": "2026-06-10",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "writing",
+        "start_min": 0.0,
+        "end_min": 6.8
+      },
+      {
+        "label": "walking",
+        "start_min": 6.8,
+        "end_min": 13.9
+      },
+      {
+        "label": "transition",
+        "start_min": 13.9,
+        "end_min": 22.3
+      },
+      {
+        "label": "writing",
+        "start_min": 22.3,
+        "end_min": 27.7
+      },
+      {
+        "label": "seated",
+        "start_min": 27.7,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.53,
+    "face_detected_ratio": 0.93,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 0.9,
+      "fine_motor_activity_ratio": 0.68,
+      "toward_partner_ratio": 0.74
+    }
+  },
+  {
+    "session_id": "sess_004_2026-06-12",
+    "student_id": "demo_student_004",
+    "date": "2026-06-12",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 6.5
+      },
+      {
+        "label": "seated",
+        "start_min": 6.5,
+        "end_min": 11.8
+      },
+      {
+        "label": "playing",
+        "start_min": 11.8,
+        "end_min": 17.0
+      },
+      {
+        "label": "walking",
+        "start_min": 17.0,
+        "end_min": 20.3
+      },
+      {
+        "label": "transition",
+        "start_min": 20.3,
+        "end_min": 24.7
+      },
+      {
+        "label": "seated",
+        "start_min": 24.7,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.5,
+    "face_detected_ratio": 0.65,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.4,
+      "fine_motor_activity_ratio": 0.38,
+      "toward_partner_ratio": 0.72
+    }
+  },
+  {
+    "session_id": "sess_004_2026-06-15",
+    "student_id": "demo_student_004",
+    "date": "2026-06-15",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "off-task movement",
+        "start_min": 0.0,
+        "end_min": 5.8
+      },
+      {
+        "label": "writing",
+        "start_min": 5.8,
+        "end_min": 13.7
+      },
+      {
+        "label": "seated",
+        "start_min": 13.7,
+        "end_min": 20.1
+      },
+      {
+        "label": "walking",
+        "start_min": 20.1,
+        "end_min": 26.8
+      },
+      {
+        "label": "playing",
+        "start_min": 26.8,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.56,
+    "face_detected_ratio": 0.9,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.8,
+      "fine_motor_activity_ratio": 0.69,
+      "toward_partner_ratio": 0.37
+    }
+  },
+  {
+    "session_id": "sess_004_2026-06-17",
+    "student_id": "demo_student_004",
+    "date": "2026-06-17",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 3.7
+      },
+      {
+        "label": "walking",
+        "start_min": 3.7,
+        "end_min": 7.2
+      },
+      {
+        "label": "walking",
+        "start_min": 7.2,
+        "end_min": 12.5
+      },
+      {
+        "label": "walking",
+        "start_min": 12.5,
+        "end_min": 16.0
+      },
+      {
+        "label": "walking",
+        "start_min": 16.0,
+        "end_min": 22.9
+      },
+      {
+        "label": "playing",
+        "start_min": 22.9,
+        "end_min": 26.8
+      },
+      {
+        "label": "playing",
+        "start_min": 26.8,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.6,
+    "face_detected_ratio": 0.73,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.9,
+      "fine_motor_activity_ratio": 0.38,
+      "toward_partner_ratio": 0.5
+    }
+  },
+  {
+    "session_id": "sess_004_2026-06-19",
+    "student_id": "demo_student_004",
+    "date": "2026-06-19",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 5.3
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 5.3,
+        "end_min": 9.7
+      },
+      {
+        "label": "playing",
+        "start_min": 9.7,
+        "end_min": 17.4
+      },
+      {
+        "label": "walking",
+        "start_min": 17.4,
+        "end_min": 25.7
+      },
+      {
+        "label": "transition",
+        "start_min": 25.7,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.74,
+    "face_detected_ratio": 0.85,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.1,
+      "fine_motor_activity_ratio": 0.44,
+      "toward_partner_ratio": 0.45
+    }
+  },
+  {
+    "session_id": "sess_004_2026-06-22",
+    "student_id": "demo_student_004",
+    "date": "2026-06-22",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 6.6
+      },
+      {
+        "label": "seated",
+        "start_min": 6.6,
+        "end_min": 15.3
+      },
+      {
+        "label": "writing",
+        "start_min": 15.3,
+        "end_min": 19.2
+      },
+      {
+        "label": "playing",
+        "start_min": 19.2,
+        "end_min": 24.1
+      },
+      {
+        "label": "walking",
+        "start_min": 24.1,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.49,
+    "face_detected_ratio": 0.77,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.9,
+      "fine_motor_activity_ratio": 0.28,
+      "toward_partner_ratio": 0.69
+    }
+  },
+  {
+    "session_id": "sess_004_2026-06-24",
+    "student_id": "demo_student_004",
+    "date": "2026-06-24",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "writing",
+        "start_min": 0.0,
+        "end_min": 5.7
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 5.7,
+        "end_min": 11.3
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 11.3,
+        "end_min": 18.3
+      },
+      {
+        "label": "playing",
+        "start_min": 18.3,
+        "end_min": 22.9
+      },
+      {
+        "label": "walking",
+        "start_min": 22.9,
+        "end_min": 27.0
+      },
+      {
+        "label": "seated",
+        "start_min": 27.0,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.56,
+    "face_detected_ratio": 0.72,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.9,
+      "fine_motor_activity_ratio": 0.33,
+      "toward_partner_ratio": 0.36
+    }
+  },
+  {
+    "session_id": "sess_004_2026-06-26",
+    "student_id": "demo_student_004",
+    "date": "2026-06-26",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 6.9
+      },
+      {
+        "label": "writing",
+        "start_min": 6.9,
+        "end_min": 12.5
+      },
+      {
+        "label": "seated",
+        "start_min": 12.5,
+        "end_min": 20.2
+      },
+      {
+        "label": "transition",
+        "start_min": 20.2,
+        "end_min": 27.3
+      },
+      {
+        "label": "seated",
+        "start_min": 27.3,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.57,
+    "face_detected_ratio": 0.86,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.8,
+      "fine_motor_activity_ratio": 0.32,
+      "toward_partner_ratio": 0.59
+    }
+  },
+  {
+    "session_id": "sess_004_2026-06-29",
+    "student_id": "demo_student_004",
+    "date": "2026-06-29",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 8.1
+      },
+      {
+        "label": "playing",
+        "start_min": 8.1,
+        "end_min": 12.9
+      },
+      {
+        "label": "writing",
+        "start_min": 12.9,
+        "end_min": 19.8
+      },
+      {
+        "label": "playing",
+        "start_min": 19.8,
+        "end_min": 23.1
+      },
+      {
+        "label": "transition",
+        "start_min": 23.1,
+        "end_min": 29.2
+      }
+    ],
+    "movement_intensity": 0.48,
+    "face_detected_ratio": 0.82,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.8,
+      "fine_motor_activity_ratio": 0.25,
+      "toward_partner_ratio": 0.68
+    }
+  },
+  {
+    "session_id": "sess_005_2026-05-04",
+    "student_id": "demo_student_005",
+    "date": "2026-05-04",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 5.9
+      },
+      {
+        "label": "seated",
+        "start_min": 5.9,
+        "end_min": 13.3
+      },
+      {
+        "label": "walking",
+        "start_min": 13.3,
+        "end_min": 17.5
+      },
+      {
+        "label": "playing",
+        "start_min": 17.5,
+        "end_min": 20.8
+      },
+      {
+        "label": "transition",
+        "start_min": 20.8,
+        "end_min": 28.0
+      },
+      {
+        "label": "playing",
+        "start_min": 28.0,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.47,
+    "face_detected_ratio": 0.68,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.7,
+      "fine_motor_activity_ratio": 0.32,
+      "toward_partner_ratio": 0.58
+    }
+  },
+  {
+    "session_id": "sess_005_2026-05-06",
+    "student_id": "demo_student_005",
+    "date": "2026-05-06",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 3.6
+      },
+      {
+        "label": "walking",
+        "start_min": 3.6,
+        "end_min": 9.8
+      },
+      {
+        "label": "playing",
+        "start_min": 9.8,
+        "end_min": 14.6
+      },
+      {
+        "label": "walking",
+        "start_min": 14.6,
+        "end_min": 18.5
+      },
+      {
+        "label": "walking",
+        "start_min": 18.5,
+        "end_min": 24.5
+      },
+      {
+        "label": "playing",
+        "start_min": 24.5,
+        "end_min": 28.3
+      },
+      {
+        "label": "playing",
+        "start_min": 28.3,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.51,
+    "face_detected_ratio": 0.84,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.5,
+      "fine_motor_activity_ratio": 0.49,
+      "toward_partner_ratio": 0.42
+    }
+  },
+  {
+    "session_id": "sess_005_2026-05-08",
+    "student_id": "demo_student_005",
+    "date": "2026-05-08",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 8.2
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 8.2,
+        "end_min": 15.0
+      },
+      {
+        "label": "walking",
+        "start_min": 15.0,
+        "end_min": 23.2
+      },
+      {
+        "label": "walking",
+        "start_min": 23.2,
+        "end_min": 27.5
+      },
+      {
+        "label": "playing",
+        "start_min": 27.5,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.41,
+    "face_detected_ratio": 0.62,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.0,
+      "fine_motor_activity_ratio": 0.3,
+      "toward_partner_ratio": 0.41
+    }
+  },
+  {
+    "session_id": "sess_005_2026-05-11",
+    "student_id": "demo_student_005",
+    "date": "2026-05-11",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 6.9
+      },
+      {
+        "label": "playing",
+        "start_min": 6.9,
+        "end_min": 11.7
+      },
+      {
+        "label": "writing",
+        "start_min": 11.7,
+        "end_min": 18.5
+      },
+      {
+        "label": "writing",
+        "start_min": 18.5,
+        "end_min": 22.0
+      },
+      {
+        "label": "walking",
+        "start_min": 22.0,
+        "end_min": 27.2
+      },
+      {
+        "label": "seated",
+        "start_min": 27.2,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.51,
+    "face_detected_ratio": 0.92,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.0,
+      "fine_motor_activity_ratio": 0.28,
+      "toward_partner_ratio": 0.72
+    }
+  },
+  {
+    "session_id": "sess_005_2026-05-13",
+    "student_id": "demo_student_005",
+    "date": "2026-05-13",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "off-task movement",
+        "start_min": 0.0,
+        "end_min": 3.4
+      },
+      {
+        "label": "writing",
+        "start_min": 3.4,
+        "end_min": 7.5
+      },
+      {
+        "label": "writing",
+        "start_min": 7.5,
+        "end_min": 12.3
+      },
+      {
+        "label": "transition",
+        "start_min": 12.3,
+        "end_min": 15.4
+      },
+      {
+        "label": "playing",
+        "start_min": 15.4,
+        "end_min": 20.5
+      },
+      {
+        "label": "transition",
+        "start_min": 20.5,
+        "end_min": 23.9
+      },
+      {
+        "label": "walking",
+        "start_min": 23.9,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.52,
+    "face_detected_ratio": 0.79,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.9,
+      "fine_motor_activity_ratio": 0.49,
+      "toward_partner_ratio": 0.3
+    }
+  },
+  {
+    "session_id": "sess_005_2026-05-15",
+    "student_id": "demo_student_005",
+    "date": "2026-05-15",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "playing",
+        "start_min": 0.0,
+        "end_min": 5.4
+      },
+      {
+        "label": "playing",
+        "start_min": 5.4,
+        "end_min": 13.5
+      },
+      {
+        "label": "writing",
+        "start_min": 13.5,
+        "end_min": 20.1
+      },
+      {
+        "label": "transition",
+        "start_min": 20.1,
+        "end_min": 25.8
+      },
+      {
+        "label": "walking",
+        "start_min": 25.8,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.44,
+    "face_detected_ratio": 0.9,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.3,
+      "fine_motor_activity_ratio": 0.66,
+      "toward_partner_ratio": 0.6
+    }
+  },
+  {
+    "session_id": "sess_005_2026-05-18",
+    "student_id": "demo_student_005",
+    "date": "2026-05-18",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 4.5
+      },
+      {
+        "label": "transition",
+        "start_min": 4.5,
+        "end_min": 10.3
+      },
+      {
+        "label": "playing",
+        "start_min": 10.3,
+        "end_min": 17.5
+      },
+      {
+        "label": "writing",
+        "start_min": 17.5,
+        "end_min": 25.2
+      },
+      {
+        "label": "seated",
+        "start_min": 25.2,
+        "end_min": 29.5
+      }
+    ],
+    "movement_intensity": 0.44,
+    "face_detected_ratio": 0.66,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.6,
+      "fine_motor_activity_ratio": 0.61,
+      "toward_partner_ratio": 0.53
+    }
+  },
+  {
+    "session_id": "sess_005_2026-05-20",
+    "student_id": "demo_student_005",
+    "date": "2026-05-20",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "writing",
+        "start_min": 0.0,
+        "end_min": 8.1
+      },
+      {
+        "label": "walking",
+        "start_min": 8.1,
+        "end_min": 16.3
+      },
+      {
+        "label": "writing",
+        "start_min": 16.3,
+        "end_min": 19.9
+      },
+      {
+        "label": "walking",
+        "start_min": 19.9,
+        "end_min": 23.3
+      },
+      {
+        "label": "walking",
+        "start_min": 23.3,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.48,
+    "face_detected_ratio": 0.82,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.7,
+      "fine_motor_activity_ratio": 0.29,
+      "toward_partner_ratio": 0.51
+    }
+  },
+  {
+    "session_id": "sess_005_2026-05-22",
+    "student_id": "demo_student_005",
+    "date": "2026-05-22",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 7.7
+      },
+      {
+        "label": "playing",
+        "start_min": 7.7,
+        "end_min": 13.4
+      },
+      {
+        "label": "playing",
+        "start_min": 13.4,
+        "end_min": 22.4
+      },
+      {
+        "label": "writing",
+        "start_min": 22.4,
+        "end_min": 27.4
+      },
+      {
+        "label": "walking",
+        "start_min": 27.4,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.4,
+    "face_detected_ratio": 0.92,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 0.6,
+      "fine_motor_activity_ratio": 0.4,
+      "toward_partner_ratio": 0.78
+    }
+  },
+  {
+    "session_id": "sess_005_2026-05-25",
+    "student_id": "demo_student_005",
+    "date": "2026-05-25",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 8.3
+      },
+      {
+        "label": "playing",
+        "start_min": 8.3,
+        "end_min": 15.3
+      },
+      {
+        "label": "playing",
+        "start_min": 15.3,
+        "end_min": 21.8
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 21.8,
+        "end_min": 27.9
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 27.9,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.6,
+    "face_detected_ratio": 0.69,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 0.9,
+      "fine_motor_activity_ratio": 0.41,
+      "toward_partner_ratio": 0.79
+    }
+  },
+  {
+    "session_id": "sess_005_2026-05-27",
+    "student_id": "demo_student_005",
+    "date": "2026-05-27",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 8.0
+      },
+      {
+        "label": "walking",
+        "start_min": 8.0,
+        "end_min": 14.1
+      },
+      {
+        "label": "transition",
+        "start_min": 14.1,
+        "end_min": 20.6
+      },
+      {
+        "label": "transition",
+        "start_min": 20.6,
+        "end_min": 27.4
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 27.4,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.4,
+    "face_detected_ratio": 0.75,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.5,
+      "fine_motor_activity_ratio": 0.33,
+      "toward_partner_ratio": 0.33
+    }
+  },
+  {
+    "session_id": "sess_005_2026-05-29",
+    "student_id": "demo_student_005",
+    "date": "2026-05-29",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 6.3
+      },
+      {
+        "label": "seated",
+        "start_min": 6.3,
+        "end_min": 11.4
+      },
+      {
+        "label": "writing",
+        "start_min": 11.4,
+        "end_min": 17.4
+      },
+      {
+        "label": "transition",
+        "start_min": 17.4,
+        "end_min": 24.9
+      },
+      {
+        "label": "seated",
+        "start_min": 24.9,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.48,
+    "face_detected_ratio": 0.83,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.4,
+      "fine_motor_activity_ratio": 0.31,
+      "toward_partner_ratio": 0.46
+    }
+  },
+  {
+    "session_id": "sess_005_2026-06-01",
+    "student_id": "demo_student_005",
+    "date": "2026-06-01",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 3.7
+      },
+      {
+        "label": "transition",
+        "start_min": 3.7,
+        "end_min": 11.9
+      },
+      {
+        "label": "seated",
+        "start_min": 11.9,
+        "end_min": 19.1
+      },
+      {
+        "label": "playing",
+        "start_min": 19.1,
+        "end_min": 24.3
+      },
+      {
+        "label": "walking",
+        "start_min": 24.3,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.54,
+    "face_detected_ratio": 0.9,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.6,
+      "fine_motor_activity_ratio": 0.25,
+      "toward_partner_ratio": 0.6
+    }
+  },
+  {
+    "session_id": "sess_005_2026-06-03",
+    "student_id": "demo_student_005",
+    "date": "2026-06-03",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "transition",
+        "start_min": 0.0,
+        "end_min": 6.0
+      },
+      {
+        "label": "transition",
+        "start_min": 6.0,
+        "end_min": 12.3
+      },
+      {
+        "label": "seated",
+        "start_min": 12.3,
+        "end_min": 15.5
+      },
+      {
+        "label": "walking",
+        "start_min": 15.5,
+        "end_min": 24.0
+      },
+      {
+        "label": "transition",
+        "start_min": 24.0,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.5,
+    "face_detected_ratio": 0.66,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.9,
+      "fine_motor_activity_ratio": 0.63,
+      "toward_partner_ratio": 0.56
+    }
+  },
+  {
+    "session_id": "sess_005_2026-06-05",
+    "student_id": "demo_student_005",
+    "date": "2026-06-05",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 3.5
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 3.5,
+        "end_min": 11.9
+      },
+      {
+        "label": "walking",
+        "start_min": 11.9,
+        "end_min": 15.0
+      },
+      {
+        "label": "walking",
+        "start_min": 15.0,
+        "end_min": 20.2
+      },
+      {
+        "label": "walking",
+        "start_min": 20.2,
+        "end_min": 25.2
+      },
+      {
+        "label": "walking",
+        "start_min": 25.2,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.6,
+    "face_detected_ratio": 0.7,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.5,
+      "fine_motor_activity_ratio": 0.58,
+      "toward_partner_ratio": 0.34
+    }
+  },
+  {
+    "session_id": "sess_005_2026-06-08",
+    "student_id": "demo_student_005",
+    "date": "2026-06-08",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 5.2
+      },
+      {
+        "label": "playing",
+        "start_min": 5.2,
+        "end_min": 14.2
+      },
+      {
+        "label": "playing",
+        "start_min": 14.2,
+        "end_min": 19.1
+      },
+      {
+        "label": "writing",
+        "start_min": 19.1,
+        "end_min": 27.5
+      },
+      {
+        "label": "playing",
+        "start_min": 27.5,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.41,
+    "face_detected_ratio": 0.62,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.5,
+      "fine_motor_activity_ratio": 0.64,
+      "toward_partner_ratio": 0.69
+    }
+  },
+  {
+    "session_id": "sess_005_2026-06-10",
+    "student_id": "demo_student_005",
+    "date": "2026-06-10",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 8.8
+      },
+      {
+        "label": "playing",
+        "start_min": 8.8,
+        "end_min": 12.1
+      },
+      {
+        "label": "playing",
+        "start_min": 12.1,
+        "end_min": 19.4
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 19.4,
+        "end_min": 24.2
+      },
+      {
+        "label": "seated",
+        "start_min": 24.2,
+        "end_min": 29.2
+      }
+    ],
+    "movement_intensity": 0.47,
+    "face_detected_ratio": 0.9,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.9,
+      "fine_motor_activity_ratio": 0.21,
+      "toward_partner_ratio": 0.6
+    }
+  },
+  {
+    "session_id": "sess_005_2026-06-12",
+    "student_id": "demo_student_005",
+    "date": "2026-06-12",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 4.7
+      },
+      {
+        "label": "transition",
+        "start_min": 4.7,
+        "end_min": 13.4
+      },
+      {
+        "label": "writing",
+        "start_min": 13.4,
+        "end_min": 20.6
+      },
+      {
+        "label": "playing",
+        "start_min": 20.6,
+        "end_min": 29.3
+      }
+    ],
+    "movement_intensity": 0.56,
+    "face_detected_ratio": 0.83,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.0,
+      "fine_motor_activity_ratio": 0.51,
+      "toward_partner_ratio": 0.79
+    }
+  },
+  {
+    "session_id": "sess_005_2026-06-15",
+    "student_id": "demo_student_005",
+    "date": "2026-06-15",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "writing",
+        "start_min": 0.0,
+        "end_min": 5.5
+      },
+      {
+        "label": "writing",
+        "start_min": 5.5,
+        "end_min": 13.6
+      },
+      {
+        "label": "seated",
+        "start_min": 13.6,
+        "end_min": 16.7
+      },
+      {
+        "label": "transition",
+        "start_min": 16.7,
+        "end_min": 19.9
+      },
+      {
+        "label": "walking",
+        "start_min": 19.9,
+        "end_min": 23.5
+      },
+      {
+        "label": "seated",
+        "start_min": 23.5,
+        "end_min": 29.2
+      }
+    ],
+    "movement_intensity": 0.38,
+    "face_detected_ratio": 0.68,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 0.8,
+      "fine_motor_activity_ratio": 0.35,
+      "toward_partner_ratio": 0.42
+    }
+  },
+  {
+    "session_id": "sess_005_2026-06-17",
+    "student_id": "demo_student_005",
+    "date": "2026-06-17",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 3.5
+      },
+      {
+        "label": "walking",
+        "start_min": 3.5,
+        "end_min": 11.0
+      },
+      {
+        "label": "walking",
+        "start_min": 11.0,
+        "end_min": 14.0
+      },
+      {
+        "label": "seated",
+        "start_min": 14.0,
+        "end_min": 19.5
+      },
+      {
+        "label": "playing",
+        "start_min": 19.5,
+        "end_min": 27.8
+      },
+      {
+        "label": "transition",
+        "start_min": 27.8,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.52,
+    "face_detected_ratio": 0.7,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.4,
+      "fine_motor_activity_ratio": 0.68,
+      "toward_partner_ratio": 0.5
+    }
+  },
+  {
+    "session_id": "sess_005_2026-06-19",
+    "student_id": "demo_student_005",
+    "date": "2026-06-19",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 8.3
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 8.3,
+        "end_min": 11.9
+      },
+      {
+        "label": "transition",
+        "start_min": 11.9,
+        "end_min": 19.9
+      },
+      {
+        "label": "walking",
+        "start_min": 19.9,
+        "end_min": 23.7
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 23.7,
+        "end_min": 29.5
+      }
+    ],
+    "movement_intensity": 0.46,
+    "face_detected_ratio": 0.78,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 0.7,
+      "fine_motor_activity_ratio": 0.28,
+      "toward_partner_ratio": 0.53
+    }
+  },
+  {
+    "session_id": "sess_005_2026-06-22",
+    "student_id": "demo_student_005",
+    "date": "2026-06-22",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 8.5
+      },
+      {
+        "label": "seated",
+        "start_min": 8.5,
+        "end_min": 16.1
+      },
+      {
+        "label": "walking",
+        "start_min": 16.1,
+        "end_min": 24.6
+      },
+      {
+        "label": "seated",
+        "start_min": 24.6,
+        "end_min": 29.4
+      }
+    ],
+    "movement_intensity": 0.56,
+    "face_detected_ratio": 0.94,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 1.5,
+      "fine_motor_activity_ratio": 0.38,
+      "toward_partner_ratio": 0.57
+    }
+  },
+  {
+    "session_id": "sess_005_2026-06-24",
+    "student_id": "demo_student_005",
+    "date": "2026-06-24",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "seated",
+        "start_min": 0.0,
+        "end_min": 6.7
+      },
+      {
+        "label": "seated",
+        "start_min": 6.7,
+        "end_min": 10.8
+      },
+      {
+        "label": "playing",
+        "start_min": 10.8,
+        "end_min": 17.2
+      },
+      {
+        "label": "writing",
+        "start_min": 17.2,
+        "end_min": 20.8
+      },
+      {
+        "label": "writing",
+        "start_min": 20.8,
+        "end_min": 24.9
+      },
+      {
+        "label": "seated",
+        "start_min": 24.9,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.57,
+    "face_detected_ratio": 0.66,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 0.6,
+      "fine_motor_activity_ratio": 0.27,
+      "toward_partner_ratio": 0.43
+    }
+  },
+  {
+    "session_id": "sess_005_2026-06-26",
+    "student_id": "demo_student_005",
+    "date": "2026-06-26",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "walking",
+        "start_min": 0.0,
+        "end_min": 3.6
+      },
+      {
+        "label": "transition",
+        "start_min": 3.6,
+        "end_min": 8.1
+      },
+      {
+        "label": "playing",
+        "start_min": 8.1,
+        "end_min": 13.5
+      },
+      {
+        "label": "seated",
+        "start_min": 13.5,
+        "end_min": 17.5
+      },
+      {
+        "label": "seated",
+        "start_min": 17.5,
+        "end_min": 25.7
+      },
+      {
+        "label": "transition",
+        "start_min": 25.7,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.62,
+    "face_detected_ratio": 0.77,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 2.9,
+      "fine_motor_activity_ratio": 0.52,
+      "toward_partner_ratio": 0.59
+    }
+  },
+  {
+    "session_id": "sess_005_2026-06-29",
+    "student_id": "demo_student_005",
+    "date": "2026-06-29",
+    "duration_minutes": 30.0,
+    "pose_engine": "mock",
+    "hands_engine": "mock",
+    "gaze_engine": "mock",
+    "activity_segments": [
+      {
+        "label": "writing",
+        "start_min": 0.0,
+        "end_min": 3.6
+      },
+      {
+        "label": "seated",
+        "start_min": 3.6,
+        "end_min": 8.4
+      },
+      {
+        "label": "seated",
+        "start_min": 8.4,
+        "end_min": 13.9
+      },
+      {
+        "label": "transition",
+        "start_min": 13.9,
+        "end_min": 17.7
+      },
+      {
+        "label": "off-task movement",
+        "start_min": 17.7,
+        "end_min": 22.8
+      },
+      {
+        "label": "seated",
+        "start_min": 22.8,
+        "end_min": 25.9
+      },
+      {
+        "label": "writing",
+        "start_min": 25.9,
+        "end_min": 30.0
+      }
+    ],
+    "movement_intensity": 0.58,
+    "face_detected_ratio": 0.78,
+    "summary": {
+      "posture_changes": 1,
+      "gesture_frequency_per_min": 3.9,
+      "fine_motor_activity_ratio": 0.5,
+      "toward_partner_ratio": 0.42
+    }
+  }
+]

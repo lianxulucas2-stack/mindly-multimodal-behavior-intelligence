@@ -1,0 +1,2306 @@
+[
+  {
+    "observation_id": "obs_001_c6d720",
+    "student_id": "demo_student_001",
+    "timestamp": "2026-05-19T17:00:00Z",
+    "date": "2026-05-19",
+    "observer_role": "provider",
+    "category": "calming_strategy",
+    "text": "Chose the calm corner and returned to the group on their own.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "observation_id": "obs_001_90fc05",
+    "student_id": "demo_student_001",
+    "timestamp": "2026-05-21T17:00:00Z",
+    "date": "2026-05-21",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Completed the full afternoon routine independently.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "observation_id": "obs_001_c0712c",
+    "student_id": "demo_student_001",
+    "timestamp": "2026-05-29T17:00:00Z",
+    "date": "2026-05-29",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Followed the visual schedule without reminders today.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "observation_id": "obs_001_046366",
+    "student_id": "demo_student_001",
+    "timestamp": "2026-05-30T17:00:00Z",
+    "date": "2026-05-30",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Escalated during a change in plans; recovered after a movement break.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "observation_id": "obs_001_8fab49",
+    "student_id": "demo_student_001",
+    "timestamp": "2026-06-06T17:00:00Z",
+    "date": "2026-06-06",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Completed the full afternoon routine independently.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "observation_id": "obs_001_58f169",
+    "student_id": "demo_student_001",
+    "timestamp": "2026-06-07T17:00:00Z",
+    "date": "2026-06-07",
+    "observer_role": "provider",
+    "category": "calming_strategy",
+    "text": "Used deep breathing independently to calm down \u2014 nice self-regulation.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "observation_id": "obs_001_b145d6",
+    "student_id": "demo_student_001",
+    "timestamp": "2026-06-09T17:00:00Z",
+    "date": "2026-06-09",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Became dysregulated mid-morning; cried and needed a break in the calm corner.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "observation_id": "obs_001_363004",
+    "student_id": "demo_student_001",
+    "timestamp": "2026-06-16T17:00:00Z",
+    "date": "2026-06-16",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Followed the visual schedule without reminders today.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "observation_id": "obs_001_0e846b",
+    "student_id": "demo_student_001",
+    "timestamp": "2026-06-19T17:00:00Z",
+    "date": "2026-06-19",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Escalated during a change in plans; recovered after a movement break.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "observation_id": "obs_001_603276",
+    "student_id": "demo_student_001",
+    "timestamp": "2026-06-22T17:00:00Z",
+    "date": "2026-06-22",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Difficult transition after recess; took several minutes to settle.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "observation_id": "obs_001_26d21a",
+    "student_id": "demo_student_001",
+    "timestamp": "2026-06-30T17:00:00Z",
+    "date": "2026-06-30",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Struggled to switch activities this afternoon; became upset at cleanup.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "observation_id": "obs_002_eb211b",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-03T17:00:00Z",
+    "date": "2026-05-03",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Hard transition from free play to table work; needed extra support.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_784dfa",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-04T17:00:00Z",
+    "date": "2026-05-04",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Big feelings today after an unexpected schedule change.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_b5179b",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-06T17:00:00Z",
+    "date": "2026-05-06",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Hard transition from free play to table work; needed extra support.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_c65e3f",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-06T17:00:00Z",
+    "date": "2026-05-06",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Became dysregulated mid-morning; cried and needed a break in the calm corner.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_a479d3",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-07T17:00:00Z",
+    "date": "2026-05-07",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Completed the full afternoon routine independently.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_884ecc",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-08T17:00:00Z",
+    "date": "2026-05-08",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Difficult transition after recess; took several minutes to settle.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_51694c",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-08T17:00:00Z",
+    "date": "2026-05-08",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Escalated during a change in plans; recovered after a movement break.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_ca637c",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-09T17:00:00Z",
+    "date": "2026-05-09",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Escalated during a change in plans; recovered after a movement break.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_ee9a55",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-10T17:00:00Z",
+    "date": "2026-05-10",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Completed the full afternoon routine independently.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_c7c113",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-11T17:00:00Z",
+    "date": "2026-05-11",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Followed the visual schedule without reminders today.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_a4dbe6",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-13T17:00:00Z",
+    "date": "2026-05-13",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Struggled to switch activities this afternoon; became upset at cleanup.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_55e39b",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-16T17:00:00Z",
+    "date": "2026-05-16",
+    "observer_role": "parent",
+    "category": "morning_routine_difficulty",
+    "text": "Morning routine took much longer than usual; lots of reminders needed.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_d0a4e9",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-16T17:00:00Z",
+    "date": "2026-05-16",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Struggled to switch activities this afternoon; became upset at cleanup.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_a392a5",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-16T17:00:00Z",
+    "date": "2026-05-16",
+    "observer_role": "parent",
+    "category": "sleep_note",
+    "text": "Parent reports a late bedtime and restless night.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_d8cb85",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-17T17:00:00Z",
+    "date": "2026-05-17",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Big feelings today after an unexpected schedule change.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_b2f188",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-18T17:00:00Z",
+    "date": "2026-05-18",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Big feelings today after an unexpected schedule change.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_c07f1f",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-20T17:00:00Z",
+    "date": "2026-05-20",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Struggled to switch activities this afternoon; became upset at cleanup.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_ff7ae7",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-22T17:00:00Z",
+    "date": "2026-05-22",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Struggled to switch activities this afternoon; became upset at cleanup.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_01f875",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-26T17:00:00Z",
+    "date": "2026-05-26",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Followed the visual schedule without reminders today.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_be6191",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-28T17:00:00Z",
+    "date": "2026-05-28",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Struggled to switch activities this afternoon; became upset at cleanup.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_6a6764",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-29T17:00:00Z",
+    "date": "2026-05-29",
+    "observer_role": "parent",
+    "category": "morning_routine_difficulty",
+    "text": "Slow to start today, resisted getting dressed and packing the bag.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_7f8933",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-29T17:00:00Z",
+    "date": "2026-05-29",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Big feelings today after an unexpected schedule change.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_43f828",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-29T17:00:00Z",
+    "date": "2026-05-29",
+    "observer_role": "parent",
+    "category": "sleep_note",
+    "text": "Parent reports a late bedtime and restless night.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_13294f",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-30T17:00:00Z",
+    "date": "2026-05-30",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Struggled to switch activities this afternoon; became upset at cleanup.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_1765aa",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-05-31T17:00:00Z",
+    "date": "2026-05-31",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Struggled to switch activities this afternoon; became upset at cleanup.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_a3a5ba",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-01T17:00:00Z",
+    "date": "2026-06-01",
+    "observer_role": "parent",
+    "category": "morning_routine_difficulty",
+    "text": "Slow to start today, resisted getting dressed and packing the bag.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_5b6b17",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-01T17:00:00Z",
+    "date": "2026-06-01",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Followed the visual schedule without reminders today.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_0adce8",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-02T17:00:00Z",
+    "date": "2026-06-02",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Hard transition from free play to table work; needed extra support.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_fe8539",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-02T17:00:00Z",
+    "date": "2026-06-02",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Big feelings today after an unexpected schedule change.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_562541",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-02T17:00:00Z",
+    "date": "2026-06-02",
+    "observer_role": "provider",
+    "category": "calming_strategy",
+    "text": "Chose the calm corner and returned to the group on their own.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_c14c3b",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-03T17:00:00Z",
+    "date": "2026-06-03",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Became dysregulated mid-morning; cried and needed a break in the calm corner.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_a764eb",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-05T17:00:00Z",
+    "date": "2026-06-05",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Escalated during a change in plans; recovered after a movement break.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_e5e153",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-07T17:00:00Z",
+    "date": "2026-06-07",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Difficult transition after recess; took several minutes to settle.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_9a876b",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-08T17:00:00Z",
+    "date": "2026-06-08",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Became dysregulated mid-morning; cried and needed a break in the calm corner.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_2615f7",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-11T17:00:00Z",
+    "date": "2026-06-11",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Escalated during a change in plans; recovered after a movement break.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_b55a88",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-11T17:00:00Z",
+    "date": "2026-06-11",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Completed the full afternoon routine independently.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_41faef",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-13T17:00:00Z",
+    "date": "2026-06-13",
+    "observer_role": "parent",
+    "category": "morning_routine_difficulty",
+    "text": "Slow to start today, resisted getting dressed and packing the bag.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_adcea9",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-13T17:00:00Z",
+    "date": "2026-06-13",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Hard transition from free play to table work; needed extra support.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_1b393e",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-13T17:00:00Z",
+    "date": "2026-06-13",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Big feelings today after an unexpected schedule change.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_96ded4",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-13T17:00:00Z",
+    "date": "2026-06-13",
+    "observer_role": "parent",
+    "category": "sleep_note",
+    "text": "Parent reports a late bedtime and restless night.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_698c1f",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-15T17:00:00Z",
+    "date": "2026-06-15",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Struggled to switch activities this afternoon; became upset at cleanup.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_d281b9",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-16T17:00:00Z",
+    "date": "2026-06-16",
+    "observer_role": "parent",
+    "category": "morning_routine_difficulty",
+    "text": "Rough morning getting ready; needed several prompts to finish the routine.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_bdbc2d",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-16T17:00:00Z",
+    "date": "2026-06-16",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Struggled to switch activities this afternoon; became upset at cleanup.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_5bd847",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-19T17:00:00Z",
+    "date": "2026-06-19",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Difficult transition after recess; took several minutes to settle.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_fa8135",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-19T17:00:00Z",
+    "date": "2026-06-19",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Became dysregulated mid-morning; cried and needed a break in the calm corner.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_0db1e0",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-22T17:00:00Z",
+    "date": "2026-06-22",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Struggled to switch activities this afternoon; became upset at cleanup.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_c76dda",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-26T17:00:00Z",
+    "date": "2026-06-26",
+    "observer_role": "parent",
+    "category": "morning_routine_difficulty",
+    "text": "Slow to start today, resisted getting dressed and packing the bag.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_426974",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-26T17:00:00Z",
+    "date": "2026-06-26",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Hard transition from free play to table work; needed extra support.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_1ed40f",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-26T17:00:00Z",
+    "date": "2026-06-26",
+    "observer_role": "parent",
+    "category": "sleep_note",
+    "text": "Parent reports a late bedtime and restless night.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_147260",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-27T17:00:00Z",
+    "date": "2026-06-27",
+    "observer_role": "parent",
+    "category": "morning_routine_difficulty",
+    "text": "Rough morning getting ready; needed several prompts to finish the routine.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_f27a89",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-27T17:00:00Z",
+    "date": "2026-06-27",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Struggled to switch activities this afternoon; became upset at cleanup.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_12a19e",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-27T17:00:00Z",
+    "date": "2026-06-27",
+    "observer_role": "provider",
+    "category": "dysregulation_report",
+    "text": "Became dysregulated mid-morning; cried and needed a break in the calm corner.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_341fdd",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-27T17:00:00Z",
+    "date": "2026-06-27",
+    "observer_role": "parent",
+    "category": "sleep_note",
+    "text": "Parent reports a late bedtime and restless night.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_aa68f4",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-28T17:00:00Z",
+    "date": "2026-06-28",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Completed the full afternoon routine independently.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_002_9a48be",
+    "student_id": "demo_student_002",
+    "timestamp": "2026-06-30T17:00:00Z",
+    "date": "2026-06-30",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Completed the full afternoon routine independently.",
+    "tags": [
+      "daily_living"
+    ]
+  },
+  {
+    "observation_id": "obs_003_b5db09",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-02T17:00:00Z",
+    "date": "2026-05-02",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Watched peers play but did not join without an adult prompt.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_11aa23",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-03T17:00:00Z",
+    "date": "2026-05-03",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Interested in the game but needed support to enter play.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_e7f025",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-04T17:00:00Z",
+    "date": "2026-05-04",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Stayed on the edge of the group during recess games.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_635520",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-06T17:00:00Z",
+    "date": "2026-05-06",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Interested in the game but needed support to enter play.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_b317ce",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-07T17:00:00Z",
+    "date": "2026-05-07",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Watched peers play but did not join without an adult prompt.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_e79995",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-08T17:00:00Z",
+    "date": "2026-05-08",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Interested in the game but needed support to enter play.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_6c72d6",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-09T17:00:00Z",
+    "date": "2026-05-09",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Interested in the game but needed support to enter play.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_5dca5a",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-11T17:00:00Z",
+    "date": "2026-05-11",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Stayed on the edge of the group during recess games.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_6c08d9",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-12T17:00:00Z",
+    "date": "2026-05-12",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Stayed on the edge of the group during recess games.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_428bb3",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-12T17:00:00Z",
+    "date": "2026-05-12",
+    "observer_role": "provider",
+    "category": "calming_strategy",
+    "text": "Used deep breathing independently to calm down \u2014 nice self-regulation.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_e3fa7c",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-14T17:00:00Z",
+    "date": "2026-05-14",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Interested in the game but needed support to enter play.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_1525c8",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-15T17:00:00Z",
+    "date": "2026-05-15",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Interested in the game but needed support to enter play.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_ba2a1b",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-16T17:00:00Z",
+    "date": "2026-05-16",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Watched peers play but did not join without an adult prompt.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_3bb514",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-18T17:00:00Z",
+    "date": "2026-05-18",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Interested in the game but needed support to enter play.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_e9e888",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-20T17:00:00Z",
+    "date": "2026-05-20",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Stayed on the edge of the group during recess games.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_f6a3f7",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-21T17:00:00Z",
+    "date": "2026-05-21",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Stayed on the edge of the group during recess games.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_cc055e",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-21T17:00:00Z",
+    "date": "2026-05-21",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Completed the full afternoon routine independently.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_d53d21",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-22T17:00:00Z",
+    "date": "2026-05-22",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Watched peers play but did not join without an adult prompt.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_0e1c44",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-25T17:00:00Z",
+    "date": "2026-05-25",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Watched peers play but did not join without an adult prompt.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_c084fa",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-27T17:00:00Z",
+    "date": "2026-05-27",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Difficult transition after recess; took several minutes to settle.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_fe0836",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-28T17:00:00Z",
+    "date": "2026-05-28",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Watched peers play but did not join without an adult prompt.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_ed526f",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-29T17:00:00Z",
+    "date": "2026-05-29",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Difficult transition after recess; took several minutes to settle.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_e771a0",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-29T17:00:00Z",
+    "date": "2026-05-29",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Stayed on the edge of the group during recess games.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_8b4163",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-30T17:00:00Z",
+    "date": "2026-05-30",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Watched peers play but did not join without an adult prompt.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_4eb9b3",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-30T17:00:00Z",
+    "date": "2026-05-30",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Completed the full afternoon routine independently.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_08f05a",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-31T17:00:00Z",
+    "date": "2026-05-31",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Struggled to switch activities this afternoon; became upset at cleanup.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_096608",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-05-31T17:00:00Z",
+    "date": "2026-05-31",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Stayed on the edge of the group during recess games.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_945e9d",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-01T17:00:00Z",
+    "date": "2026-06-01",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Watched peers play but did not join without an adult prompt.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_dff790",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-02T17:00:00Z",
+    "date": "2026-06-02",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Stayed on the edge of the group during recess games.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_9e4fd4",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-03T17:00:00Z",
+    "date": "2026-06-03",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Interested in the game but needed support to enter play.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_8ff7a5",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-06T17:00:00Z",
+    "date": "2026-06-06",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Stayed on the edge of the group during recess games.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_e628ed",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-07T17:00:00Z",
+    "date": "2026-06-07",
+    "observer_role": "provider",
+    "category": "calming_strategy",
+    "text": "Used deep breathing independently to calm down \u2014 nice self-regulation.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_440e91",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-11T17:00:00Z",
+    "date": "2026-06-11",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Watched peers play but did not join without an adult prompt.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_e2358e",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-13T17:00:00Z",
+    "date": "2026-06-13",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Followed the visual schedule without reminders today.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_365083",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-14T17:00:00Z",
+    "date": "2026-06-14",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Interested in the game but needed support to enter play.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_b999ad",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-15T17:00:00Z",
+    "date": "2026-06-15",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Stayed on the edge of the group during recess games.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_8faa18",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-15T17:00:00Z",
+    "date": "2026-06-15",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Followed the visual schedule without reminders today.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_cf730a",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-16T17:00:00Z",
+    "date": "2026-06-16",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Hard transition from free play to table work; needed extra support.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_0f00c9",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-16T17:00:00Z",
+    "date": "2026-06-16",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Watched peers play but did not join without an adult prompt.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_9a8454",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-17T17:00:00Z",
+    "date": "2026-06-17",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Stayed on the edge of the group during recess games.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_0c7f11",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-19T17:00:00Z",
+    "date": "2026-06-19",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Watched peers play but did not join without an adult prompt.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_c6c150",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-21T17:00:00Z",
+    "date": "2026-06-21",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Interested in the game but needed support to enter play.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_c07cbe",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-23T17:00:00Z",
+    "date": "2026-06-23",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Stayed on the edge of the group during recess games.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_cee5ea",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-24T17:00:00Z",
+    "date": "2026-06-24",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Interested in the game but needed support to enter play.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_19e76e",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-26T17:00:00Z",
+    "date": "2026-06-26",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Stayed on the edge of the group during recess games.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_08f963",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-27T17:00:00Z",
+    "date": "2026-06-27",
+    "observer_role": "teacher",
+    "category": "play_note",
+    "text": "Watched peers play but did not join without an adult prompt.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_003_e3f1c7",
+    "student_id": "demo_student_003",
+    "timestamp": "2026-06-28T17:00:00Z",
+    "date": "2026-06-28",
+    "observer_role": "provider",
+    "category": "calming_strategy",
+    "text": "Chose the calm corner and returned to the group on their own.",
+    "tags": [
+      "socialization"
+    ]
+  },
+  {
+    "observation_id": "obs_004_11cada",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-02T17:00:00Z",
+    "date": "2026-05-02",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Difficulty with scissors during the craft activity.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_563960",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-03T17:00:00Z",
+    "date": "2026-05-03",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Difficulty with scissors during the craft activity.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_255d8c",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-04T17:00:00Z",
+    "date": "2026-05-04",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Difficulty with scissors during the craft activity.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_8c0c46",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-06T17:00:00Z",
+    "date": "2026-05-06",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_b2b0eb",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-08T17:00:00Z",
+    "date": "2026-05-08",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_1816d3",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-09T17:00:00Z",
+    "date": "2026-05-09",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Completed the full afternoon routine independently.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_199a07",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-10T17:00:00Z",
+    "date": "2026-05-10",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_06458a",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-11T17:00:00Z",
+    "date": "2026-05-11",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_0ecad1",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-16T17:00:00Z",
+    "date": "2026-05-16",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Difficulty with scissors during the craft activity.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_5d87b1",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-18T17:00:00Z",
+    "date": "2026-05-18",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Hard transition from free play to table work; needed extra support.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_da95c0",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-18T17:00:00Z",
+    "date": "2026-05-18",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_f460e8",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-19T17:00:00Z",
+    "date": "2026-05-19",
+    "observer_role": "provider",
+    "category": "calming_strategy",
+    "text": "Chose the calm corner and returned to the group on their own.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_8e9b35",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-22T17:00:00Z",
+    "date": "2026-05-22",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Followed the visual schedule without reminders today.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_efe3e8",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-23T17:00:00Z",
+    "date": "2026-05-23",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Difficulty with scissors during the craft activity.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_99c7ee",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-23T17:00:00Z",
+    "date": "2026-05-23",
+    "observer_role": "provider",
+    "category": "calming_strategy",
+    "text": "Used deep breathing independently to calm down \u2014 nice self-regulation.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_795582",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-24T17:00:00Z",
+    "date": "2026-05-24",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Difficulty with scissors during the craft activity.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_04fd69",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-28T17:00:00Z",
+    "date": "2026-05-28",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Difficult transition after recess; took several minutes to settle.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_b69c19",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-28T17:00:00Z",
+    "date": "2026-05-28",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Difficulty with scissors during the craft activity.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_145802",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-29T17:00:00Z",
+    "date": "2026-05-29",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_ec75b6",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-29T17:00:00Z",
+    "date": "2026-05-29",
+    "observer_role": "provider",
+    "category": "calming_strategy",
+    "text": "Chose the calm corner and returned to the group on their own.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_307903",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-05-30T17:00:00Z",
+    "date": "2026-05-30",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_ecfa67",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-01T17:00:00Z",
+    "date": "2026-06-01",
+    "observer_role": "provider",
+    "category": "calming_strategy",
+    "text": "Chose the calm corner and returned to the group on their own.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_ea883f",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-02T17:00:00Z",
+    "date": "2026-06-02",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Difficulty with scissors during the craft activity.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_3ad10b",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-04T17:00:00Z",
+    "date": "2026-06-04",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_d7999c",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-04T17:00:00Z",
+    "date": "2026-06-04",
+    "observer_role": "provider",
+    "category": "calming_strategy",
+    "text": "Used deep breathing independently to calm down \u2014 nice self-regulation.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_7b2efa",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-06T17:00:00Z",
+    "date": "2026-06-06",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_b2e6a2",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-07T17:00:00Z",
+    "date": "2026-06-07",
+    "observer_role": "provider",
+    "category": "calming_strategy",
+    "text": "Chose the calm corner and returned to the group on their own.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_fb28c7",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-09T17:00:00Z",
+    "date": "2026-06-09",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_654e0b",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-09T17:00:00Z",
+    "date": "2026-06-09",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Completed the full afternoon routine independently.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_5b8d0d",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-10T17:00:00Z",
+    "date": "2026-06-10",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_6ae974",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-11T17:00:00Z",
+    "date": "2026-06-11",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_575003",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-15T17:00:00Z",
+    "date": "2026-06-15",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Difficulty with scissors during the craft activity.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_f0cb7d",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-17T17:00:00Z",
+    "date": "2026-06-17",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Difficulty with scissors during the craft activity.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_b5c5b1",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-18T17:00:00Z",
+    "date": "2026-06-18",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Difficulty with scissors during the craft activity.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_e781e4",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-21T17:00:00Z",
+    "date": "2026-06-21",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_14059b",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-21T17:00:00Z",
+    "date": "2026-06-21",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Completed the full afternoon routine independently.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_018d90",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-22T17:00:00Z",
+    "date": "2026-06-22",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_ae139a",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-23T17:00:00Z",
+    "date": "2026-06-23",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_b99f2c",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-25T17:00:00Z",
+    "date": "2026-06-25",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_3ea5c1",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-27T17:00:00Z",
+    "date": "2026-06-27",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Followed the visual schedule without reminders today.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_004_9f9b49",
+    "student_id": "demo_student_004",
+    "timestamp": "2026-06-29T17:00:00Z",
+    "date": "2026-06-29",
+    "observer_role": "provider",
+    "category": "motor_note",
+    "text": "Fatigued quickly during writing; frequent hand shaking observed.",
+    "tags": [
+      "motor"
+    ]
+  },
+  {
+    "observation_id": "obs_005_206dc2",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-05-04T17:00:00Z",
+    "date": "2026-05-04",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_f2660a",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-05-12T17:00:00Z",
+    "date": "2026-05-12",
+    "observer_role": "provider",
+    "category": "calming_strategy",
+    "text": "Used deep breathing independently to calm down \u2014 nice self-regulation.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_b07421",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-05-13T17:00:00Z",
+    "date": "2026-05-13",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Strong focus and independence across all activities.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_19820d",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-05-14T17:00:00Z",
+    "date": "2026-05-14",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_771536",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-05-15T17:00:00Z",
+    "date": "2026-05-15",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_acc155",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-05-17T17:00:00Z",
+    "date": "2026-05-17",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Strong focus and independence across all activities.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_1349e8",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-05-19T17:00:00Z",
+    "date": "2026-05-19",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Strong focus and independence across all activities.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_7a2acf",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-05-22T17:00:00Z",
+    "date": "2026-05-22",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Strong focus and independence across all activities.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_ae3add",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-05-23T17:00:00Z",
+    "date": "2026-05-23",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_4d845f",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-05-23T17:00:00Z",
+    "date": "2026-05-23",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Followed the visual schedule without reminders today.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_fd7748",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-05-24T17:00:00Z",
+    "date": "2026-05-24",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_b735d2",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-05-27T17:00:00Z",
+    "date": "2026-05-27",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_df1a30",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-05-27T17:00:00Z",
+    "date": "2026-05-27",
+    "observer_role": "provider",
+    "category": "calming_strategy",
+    "text": "Chose the calm corner and returned to the group on their own.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_2db74b",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-05-29T17:00:00Z",
+    "date": "2026-05-29",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_215e4d",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-05-30T17:00:00Z",
+    "date": "2026-05-30",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Strong focus and independence across all activities.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_3ac035",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-01T17:00:00Z",
+    "date": "2026-06-01",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_43b731",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-02T17:00:00Z",
+    "date": "2026-06-02",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_8c7772",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-03T17:00:00Z",
+    "date": "2026-06-03",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Strong focus and independence across all activities.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_504255",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-04T17:00:00Z",
+    "date": "2026-06-04",
+    "observer_role": "teacher",
+    "category": "routine_note",
+    "text": "Followed the visual schedule without reminders today.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_71d212",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-05T17:00:00Z",
+    "date": "2026-06-05",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Strong focus and independence across all activities.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_6bf47a",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-07T17:00:00Z",
+    "date": "2026-06-07",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_ed7ecb",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-08T17:00:00Z",
+    "date": "2026-06-08",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Strong focus and independence across all activities.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_f3b461",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-09T17:00:00Z",
+    "date": "2026-06-09",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Strong focus and independence across all activities.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_d6636d",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-11T17:00:00Z",
+    "date": "2026-06-11",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_149ed6",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-12T17:00:00Z",
+    "date": "2026-06-12",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Strong focus and independence across all activities.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_3e84e8",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-13T17:00:00Z",
+    "date": "2026-06-13",
+    "observer_role": "provider",
+    "category": "calming_strategy",
+    "text": "Used deep breathing independently to calm down \u2014 nice self-regulation.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_c4e93f",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-18T17:00:00Z",
+    "date": "2026-06-18",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Strong focus and independence across all activities.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_fd2bed",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-19T17:00:00Z",
+    "date": "2026-06-19",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Strong focus and independence across all activities.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_2a76db",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-20T17:00:00Z",
+    "date": "2026-06-20",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_1ab9a2",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-21T17:00:00Z",
+    "date": "2026-06-21",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_9fa3c2",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-23T17:00:00Z",
+    "date": "2026-06-23",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_46db85",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-24T17:00:00Z",
+    "date": "2026-06-24",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Strong focus and independence across all activities.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_ecf602",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-25T17:00:00Z",
+    "date": "2026-06-25",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_504a6b",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-26T17:00:00Z",
+    "date": "2026-06-26",
+    "observer_role": "teacher",
+    "category": "transition_difficulty",
+    "text": "Hard transition from free play to table work; needed extra support.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_8da95e",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-26T17:00:00Z",
+    "date": "2026-06-26",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Strong focus and independence across all activities.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_a79db7",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-27T17:00:00Z",
+    "date": "2026-06-27",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_ece195",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-29T17:00:00Z",
+    "date": "2026-06-29",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Strong focus and independence across all activities.",
+    "tags": [
+      "control"
+    ]
+  },
+  {
+    "observation_id": "obs_005_5e47d2",
+    "student_id": "demo_student_005",
+    "timestamp": "2026-06-30T17:00:00Z",
+    "date": "2026-06-30",
+    "observer_role": "teacher",
+    "category": "positive_note",
+    "text": "Great day \u2014 led a group activity and helped a classmate.",
+    "tags": [
+      "control"
+    ]
+  }
+]
