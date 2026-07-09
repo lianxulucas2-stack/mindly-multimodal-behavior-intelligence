@@ -31,3 +31,6 @@ backend/data/uploads/*
 ios/**/xcuserdata/
 ios/**/*.xcworkspace
 DerivedData/
+
+# Internship deliverable materials (not part of the prototype)
+deliverable5/
