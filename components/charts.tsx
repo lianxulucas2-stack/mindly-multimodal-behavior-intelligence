@@ -58,7 +58,7 @@ export function TrendArea({
           label={yLabel ? { value: yLabel, angle: -90, position: "insideLeft", style: AXIS } : undefined} />
         <Tooltip contentStyle={{ fontSize: 12, borderRadius: 8, border: "1px solid #e2e8f0" }} />
         {refLine !== undefined && <ReferenceLine y={refLine} stroke="#94a3b8" strokeDasharray="4 4" />}
-        <Area type="monotone" dataKey={dataKey} stroke={color} strokeWidth={2} fill={`url(#grad-${dataKey})`} />
+        <Area isAnimationActive={false} type="monotone" dataKey={dataKey} stroke={color} strokeWidth={2} fill={`url(#grad-${dataKey})`} />
       </AreaChart>
     </ResponsiveContainer>
   );
@@ -82,7 +82,7 @@ export function MultiLine({
         <Tooltip contentStyle={{ fontSize: 12, borderRadius: 8, border: "1px solid #e2e8f0" }} />
         <Legend wrapperStyle={{ fontSize: 11 }} />
         {series.map((s) => (
-          <Line key={s.key} type="monotone" dataKey={s.key} name={s.name} stroke={s.color}
+          <Line isAnimationActive={false} key={s.key} type="monotone" dataKey={s.key} name={s.name} stroke={s.color}
             strokeWidth={2} dot={false} />
         ))}
       </LineChart>
@@ -111,7 +111,7 @@ export function BarGroup({
           cursor={{ fill: "#f1f5f9" }} />
         <Legend wrapperStyle={{ fontSize: 11 }} />
         {bars.map((b) => (
-          <Bar key={b.key} dataKey={b.key} name={b.name} fill={b.color} radius={[3, 3, 0, 0]} />
+          <Bar isAnimationActive={false} key={b.key} dataKey={b.key} name={b.name} fill={b.color} radius={[3, 3, 0, 0]} />
         ))}
       </BarChart>
     </ResponsiveContainer>
@@ -131,7 +131,7 @@ export function DomainRadar({
         <PolarGrid stroke={GRID} />
         <PolarAngleAxis dataKey="domain" tick={{ fontSize: 11, fill: "#475569" }} />
         <PolarRadiusAxis domain={[60, 105]} tick={{ fontSize: 10, fill: "#94a3b8" }} angle={90} />
-        <Radar dataKey="score" stroke="#4f46e5" fill="#6366f1" fillOpacity={0.3} strokeWidth={2} />
+        <Radar isAnimationActive={false} dataKey="score" stroke="#4f46e5" fill="#6366f1" fillOpacity={0.3} strokeWidth={2} />
         <Tooltip contentStyle={{ fontSize: 12, borderRadius: 8, border: "1px solid #e2e8f0" }} />
       </RadarChart>
     </ResponsiveContainer>
@@ -163,7 +163,7 @@ export function ScatterPlot({
           contentStyle={{ fontSize: 12, borderRadius: 8, border: "1px solid #e2e8f0" }}
           formatter={(v: any, n: any) => [v, n]}
           labelFormatter={() => ""} />
-        <Scatter data={data}>
+        <Scatter isAnimationActive={false} data={data}>
           {data.map((_, i) => (
             <Cell key={i} fill={palette[i % palette.length]} />
           ))}
