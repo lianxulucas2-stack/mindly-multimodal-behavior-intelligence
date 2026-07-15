@@ -33,4 +33,4 @@ ios/**/*.xcworkspace
 DerivedData/
 
 # Internship deliverable materials (not part of the prototype)
-deliverable5/
+deliverable*/
