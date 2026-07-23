@@ -191,11 +191,12 @@ def multimodal_insights(student_id: str, db: Session = Depends(get_db)):
 
 @router.get("/{student_id}/cross-modal-analysis")
 def cross_modal_analysis(student_id: str, db: Session = Depends(get_db)):
-    """Explicit statistics: within-person correlations + key lagged associations."""
+    """Explicit statistics: within-person correlations, the full Pearson
+    matrix, lagged associations, and scatter data for the analytics page."""
     _get_student(db, student_id)
     df = daily_frame(db, student_id)
     if df.empty:
-        return {"correlations": [], "lagged": []}
+        return {"correlations": [], "lagged": [], "matrix": None, "scatter": [], "kpis": {}}
 
     corrs = correlations.within_student_correlations(df)
 
@@ -218,9 +219,41 @@ def cross_modal_analysis(student_id: str, db: Session = Depends(get_db)):
             res["description"] = label
             lagged_out.append(res)
 
+    # Full Pearson matrix over this student's daily metrics.
+    from ..services.analysis_engine.cohort import MATRIX_METRICS
+
+    matrix = correlations.metric_matrix(df, MATRIX_METRICS)
+
+    # Scatter: previous-night sleep vs next-day difficulty events.
+    scatter = []
+    if "sleep_hours_prev" in df.columns:
+        difficulty = evt(df, "transition_difficulty") + evt(df, "morning_routine_difficulty")
+        for i, row in df.iterrows():
+            sp = row.get("sleep_hours_prev")
+            if sp is not None and sp == sp:  # skip NaN (first day)
+                scatter.append({
+                    "date": str(row["date"]),
+                    "x": round(float(sp), 1),
+                    "y": int(difficulty.loc[i]),
+                })
+
+    n_metrics = len(matrix.get("metrics", []))
+    kpis = {
+        "days_analyzed": int(len(df)),
+        "pairs_tested": n_metrics * (n_metrics - 1) // 2,
+        "notable_associations": sum(
+            1 for i in range(n_metrics) for j in range(i + 1, n_metrics)
+            if matrix["matrix"][i][j] is not None and abs(matrix["matrix"][i][j]) >= 0.25
+        ),
+        "lagged_tests": len(lagged_out),
+    }
+
     return {
         "correlations": corrs,
         "lagged": lagged_out,
+        "matrix": matrix,
+        "scatter": scatter,
+        "kpis": kpis,
         "method_note": (
             "Correlations are within-person Pearson/Spearman over daily data. Lagged associations "
             "compare event rates on days following a trigger vs other days. All associations are "

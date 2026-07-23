@@ -64,3 +64,26 @@ def within_student_correlations(df: pd.DataFrame, pairs=None) -> list[dict]:
         if r is not None:
             results.append(r)
     return results
+
+
+def metric_matrix(df: pd.DataFrame, metrics: list[tuple[str, str]]) -> dict:
+    """Full Pearson correlation matrix over one student's daily metrics.
+
+    Single-student data is within-person by construction, so no centering
+    is needed (unlike the pooled cohort matrix).
+    """
+    cols = [c for c, _ in metrics if c in df.columns and df[c].std() > 1e-9]
+    labels = [label for c, label in metrics if c in cols]
+    if len(cols) < 3:
+        return {"metrics": [], "labels": [], "matrix": [], "n_days": 0}
+    corr = df[cols].corr(method="pearson")
+    matrix = [[(round(float(corr.iloc[i, j]), 2) if pd.notna(corr.iloc[i, j]) else None)
+               for j in range(len(cols))] for i in range(len(cols))]
+    return {
+        "metrics": cols,
+        "labels": labels,
+        "matrix": matrix,
+        "n_days": int(len(df)),
+        "method": ("Pearson r on this student's daily data across all sources. "
+                   "Association only — not causation; demo data."),
+    }

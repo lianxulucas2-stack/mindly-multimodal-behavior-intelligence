@@ -22,6 +22,7 @@ const SECTIONS: { heading: string; links: { href: string; label: string; icon: s
       { href: "/transcript-analysis", label: "Transcript Analysis", icon: "❝" },
       { href: "/video-analysis", label: "Video Behavior", icon: "◇" },
       { href: "/apple-watch-context", label: "Apple Watch Context", icon: "♥" },
+      { href: "/analytics", label: "Analytics", icon: "∿" },
       { href: "/adaptive-assessment", label: "Adaptive Assessment", icon: "▨" },
       { href: "/multimodal-timeline", label: "Multimodal Timeline", icon: "≣" },
       { href: "/cross-modal-insights", label: "Cross-Modal Insights", icon: "✦" },

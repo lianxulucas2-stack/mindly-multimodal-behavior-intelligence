@@ -12,12 +12,32 @@ export class ApiError extends Error {
   }
 }
 
+/** Filename-safe key for the bundled demo snapshot of a GET path. */
+export function demoKey(path: string): string {
+  return path.replace(/^\//, "").replace(/[/?&=]/g, "_") + ".json";
+}
+
+async function demoFallback<T>(path: string): Promise<T> {
+  // Static snapshot bundled in public/demo/ — lets the whole UI render in
+  // preview environments (v0, Vercel) where the FastAPI backend isn't running.
+  const res = await fetch(`/demo/${demoKey(path)}`, { cache: "force-cache" });
+  if (!res.ok) throw new ApiError(503, `Backend unreachable and no demo snapshot for ${path}`);
+  return res.json();
+}
+
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
-  const res = await fetch(`${API_BASE}${path}`, {
-    ...init,
-    headers: { "Content-Type": "application/json", ...(init?.headers || {}) },
-    cache: "no-store",
-  });
+  let res: Response;
+  try {
+    res = await fetch(`${API_BASE}${path}`, {
+      ...init,
+      headers: { "Content-Type": "application/json", ...(init?.headers || {}) },
+      cache: "no-store",
+    });
+  } catch {
+    // Network error = no backend. GETs fall back to the bundled demo data.
+    if (!init?.method || init.method === "GET") return demoFallback<T>(path);
+    throw new ApiError(503, "Backend unreachable — demo mode is read-only (uploads and reviews need the FastAPI backend).");
+  }
   if (!res.ok) {
     let detail = res.statusText;
     try {
